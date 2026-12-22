@@ -17,6 +17,7 @@ Start with `python -X utf8 tools/cpkx.py recon`, which fills `work/`.
 | `containers.md` | disc files, CPK encryption, entry trailer, `pr.bin`, install copy, free space | verified except where marked |
 | `script.md` | scenario format, opcodes, message and entry tables, EBOOT strings | text format verified (also a prologue line and its speaker on screen); most opcode meanings guessed |
 | `font.md` | glyph order, both fonts, glyph blitter | glyphs verified; code read statically |
+| `debug.md` | game state in RAM, main modes, board, the debug tool `tools/debug/warp.py` | verified by its scenes |
 | `graphics.md` | picture format, set-offset tables, survey of all Japanese in pictures and movies | verified (static sweep) |
 
 Earlier work: no English patch, tool or format notes for this game turned up (web search 2026-12-23; tcrf.net has a page

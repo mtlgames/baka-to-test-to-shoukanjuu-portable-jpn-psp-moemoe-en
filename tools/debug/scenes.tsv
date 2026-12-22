@@ -1,0 +1,205 @@
+# name	base	route	expect	note (columns: tools/debug/warp.py)
+boot	cold	film:2600:100	mode!=0	logos and opening movie, one shot every 100 frames
+title	title		mode==2,title_step==6	title screen: press START
+title_menu	title	tap:start:90	mode==2,title_step!=6	title menu
+title_install	title	tap:start:90;tap:up:30;8 circle;film:360:60	mode!=0	title menu > Install: progress bar, back at the title
+load_empty	title	tap:start:90;tap:circle:240	mode==5	title menu > Continue without a save
+new_game	title	tap:start:90;tap:down:30;tap:circle:240	mode!=2	title menu > New game
+new_game_skip	title	unlock;tap:start:90;tap:down:30;tap:circle:240	mode!=0	New game when the prologue was seen: skip prompt
+extras	title	unlock;mode:15;until:omake_step==3:600;60 -	mode==15,omake_step==3	extras menu
+extras_album	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:circle:120	mode==15	extras: CG album
+extras_album_open	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:circle:120;tap:circle:120	mode!=2	extras: CG album, an entry opened
+extras_sound	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:right:60;tap:circle:120	mode==15	extras: sound list
+extras_sound_open	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:right:60;tap:circle:120;tap:circle:120	mode!=2	extras: sound list, an entry opened
+extras_scene	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:left:60;tap:left:60;tap:circle:120	mode==15	extras: scene replay list
+extras_scene_open	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:left:60;tap:left:60;tap:circle:120;tap:circle:120	mode!=2	extras: scene replay list, an entry opened
+extras_viewer	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:left:60;tap:circle:120	mode==15	extras: summon viewer
+extras_viewer_open	title	unlock;mode:15;until:omake_step==3:600;60 -;tap:left:60;tap:circle:120;tap:circle:120	mode!=2	extras: summon viewer, an entry opened
+profile_0	title	unlock;mode:20;300 -	mode==20	story mode character select, character 0
+profile_1	title	unlock;mode:20;300 -;tap:right:40	mode==20	story mode character select, character 1
+profile_2	title	unlock;mode:20;300 -;tap:right:40;tap:right:40	mode==20	story mode character select, character 2
+profile_3	title	unlock;mode:20;300 -;tap:down:40	mode==20	story mode character select, character 3
+profile_4	title	unlock;mode:20;300 -;tap:down:40;tap:right:40	mode==20	story mode character select, character 4
+profile_5	title	unlock;mode:20;300 -;tap:down:40;tap:right:40;tap:right:40	mode==20	story mode character select, character 5
+profile_6	title	unlock;mode:20;300 -;tap:down:40;tap:down:40	mode==20	story mode character select, character 6
+profile_7	title	unlock;mode:20;300 -;tap:down:40;tap:down:40;tap:right:40	mode==20	story mode character select, character 7
+profile_8	title	unlock;mode:20;300 -;tap:down:40;tap:down:40;tap:right:40;tap:right:40	mode==20	story mode character select, character 8
+options	title	mode:7;200 -	mode==7	options
+options_end	title	mode:7;200 -;tap:up:60	mode==7	options, last row
+options_voice	title	mode:7;200 -;tap:down:15;tap:down:15;tap:down:15;tap:down:15;tap:right:15;tap:right:15;tap:circle:300	mode==7	options: voice per character
+save	title	mode:4:3;300 -	mode==4	save list
+save_done	title	mode:4:3;300 -;tap:circle:120	mode==4	save written
+save_overwrite	title	mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300	mode==4	save list: overwrite prompt
+load_confirm	title	mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300;mode:5;300 -;tap:circle:120	mode==5	load list: load prompt on the save just written
+free	title	mode:21;300 -	mode==21	free play: number of players
+free_chars	title	mode:21;300 -;tap:circle:60;tap:circle:120	mode==21	free play: character select
+free_map	title	mode:21;300 -;tap:circle:60;tap:circle:120;tap:down;tap:circle:120;tap:circle:120	mode==21	free play: map select
+free_rules	title	mode:21;300 -;tap:circle:60;tap:circle:120;tap:down;tap:circle:120;tap:circle:120;tap:down:30;tap:circle:60;8 start;100 -	mode==21	free play: end condition
+story_menu	title	poke:speed=3;story:5;until:typed==1:600;20 start;60 -	mode==3	story menu
+story_log	title	poke:speed=3;story:5;until:typed==1:600;20 triangle;60 -	mode==3	backlog
+story_quicksave	title	poke:speed=3;story:5;until:typed==1:600;8 select;20 select+rtrigger;60 -	mode!=2	quick save
+story_to_title	title	poke:speed=3;story:5;until:typed==1:600;20 start;60 -;tap:up:30;tap:circle:60	mode==3	story menu > Return to title: prompt
+gameover	title	poke:flow=6;mode:24;400 -	mode==24	game over
+unlock_popup	title	poke:08aeebe3.b=2;poke:flow=17;mode:17;100 -	mode!=2	popup: character unlocked for free play
+credits	title	poke:speed=3;story:73;op:ffec;film:900:100	mode!=0	ending film started by the epilogue
+delete	title	mode:4:3;300 -;tap:circle:120;mode:6;300 -	mode==6	delete save (PSP system dialog)
+prompt_result	title	mode:8;300 -	mode==8	prompt: save the play results?
+prompt_load	title	mode:11;300 -	mode==11	prompt: load the data?
+prompt_save	title	mode:12;300 -	mode==12	prompt: save the play so far?
+turn_order	title	mode:23;300 -	mode==23	turn order draw before a match
+board_menu	board		mode==19,turn==4	turn menu
+board_cards	board	poke:card=0;tap:down:40;tap:circle:60	mode==19	turn menu > Card: held cards and description
+board_tile	board	tap:down:20;tap:down:20;tap:circle:60	mode==19	turn menu > Map: tile description
+board_auto	board	tap:down:20;tap:down:20;tap:down:20;tap:circle:30	mode==19	turn menu > Auto: message
+board_system	board	tap:up:20;tap:circle:90	mode==19	turn menu > System
+board_restart	board	tap:up:20;tap:circle:90;tap:up:20;tap:up:20;tap:circle:60	mode==19	turn menu > System > Restart: prompt
+board_to_title	board	tap:up:20;tap:circle:90;tap:up:20;tap:up:20;tap:up:20;tap:circle:60	mode==19	turn menu > System > Return to title: prompt
+card_00	board	poke:card=0;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 0: description, target, effect
+card_01	board	poke:card=1;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 1: description, target, effect
+card_02	board	poke:card=2;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 2: description, target, effect
+card_03	board	poke:card=3;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 3: description, target, effect
+card_04	board	poke:card=4;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 4: description, target, effect
+card_05	board	poke:card=5;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 5: description, target, effect
+card_06	board	poke:card=6;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 6: description, target, effect
+card_07	board	poke:card=7;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 7: description, target, effect
+card_08	board	poke:card=8;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 8: description, target, effect
+card_09	board	poke:card=9;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 9: description, target, effect
+card_10	board	poke:card=10;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 10: description, target, effect
+card_11	board	poke:card=11;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 11: description, target, effect
+card_12	board	poke:card=12;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 12: description, target, effect
+card_13	board	poke:card=13;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 13: description, target, effect
+card_14	board	poke:card=14;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 14: description, target, effect
+card_15	board	poke:card=15;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 15: description, target, effect
+card_16	board	poke:card=16;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 16: description, target, effect
+card_17	board	poke:card=17;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 17: description, target, effect
+card_18	board	poke:card=18;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 18: description, target, effect
+card_19	board	poke:card=19;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 19: description, target, effect
+card_20	board	poke:card=20;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 20: description, target, effect
+card_21	board	poke:card=21;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 21: description, target, effect
+card_22	board	poke:card=22;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 22: description, target, effect
+card_23	board	poke:card=23;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 23: description, target, effect
+card_24	board	poke:card=24;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 24: description, target, effect
+card_25	board	poke:card=25;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 25: description, target, effect
+card_26	board	poke:card=26;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 26: description, target, effect
+card_27	board	poke:card=27;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 27: description, target, effect
+card_28	board	poke:card=28;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 28: description, target, effect
+card_29	board	poke:card=29;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 29: description, target, effect
+card_30	board	poke:card=30;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 30: description, target, effect
+card_31	board	poke:card=31;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 31: description, target, effect
+card_32	board	poke:card=32;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 32: description, target, effect
+card_33	board	poke:card=33;tap:down:40;tap:circle:60;shot:text;tap:circle:60;shot:target;tap:circle:10;film:150:50	mode==19	card 33: description, target, effect
+board_start	board	fill:08aef6a4:4:1;land:0;30 -;shot:a;60 -;shot:b;tap:circle:60	mode==19	start tile with all checkpoints: lap bonus
+board_exam_1	board	land:1;300 -;shot:ask;tap:circle:60;film:600:100	mode==19	checkpoint 1: prompt, then the exam
+board_exam_2	board	land:2;300 -;shot:ask;tap:circle:60;film:600:100	mode==19	checkpoint 2: prompt, then the exam
+board_exam_3	board	land:3;300 -;shot:ask;tap:circle:60;film:600:100	mode==19	checkpoint 3: prompt, then the exam
+board_exam_4	board	land:4;300 -;shot:ask;tap:circle:60;film:600:100	mode==19	checkpoint 4: prompt, then the exam
+board_card	board	land:5;90 -;shot:b;tap:circle:60	mode==19	card tile
+board_rest	board	land:6;60 -;shot:a;140 -	mode==19	rest tile
+board_jump	board	land:7;30 -;shot:a;260 -	mode==19	jump tile
+board_force	board	land:9;30 -;shot:a;60 -;shot:b;tap:circle:60	mode==19	forced move tile
+board_buy	board	land:10;150 -	mode==19	free equipment tile: buy prompt
+board_rent	board	land:10:1;until:deal==6:900;60 -	mode==19,deal==6	a rival's tile: pay or battle prompt
+board_battle	board	land:10:1;until:deal==6:900;60 -;tap:down:30;tap:circle:90;shot:vs;until:deal==13:900:circle;900 -;shot:a;500 -;shot:b;400 -	mode==19	summon battle
+board_result	board	poke:turn=9;60 -;shot:end;until:mode==22:900;300 -	mode==22	match end: result screen
+board_result_pages	board	poke:turn=9;until:mode==22:900;300 -;tap:circle:100;shot:a;tap:circle:100;shot:b;tap:circle:100;shot:c;tap:circle:100;shot:d;60 -	mode!=2	result screen, every page, then the story
+match_0_0	title	poke:speed=3;poke:flow=6;poke:char=0;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==0,match==0	route of character 0, match 0: turn menu
+match_0_1	title	poke:speed=3;poke:flow=9;poke:char=0;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==0,match==1	route of character 0, match 1: turn menu
+match_0_2	title	poke:speed=3;poke:flow=12;poke:char=0;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==0,match==2	route of character 0, match 2: turn menu
+match_1_0	title	poke:speed=3;poke:flow=6;poke:char=1;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==1,match==0	route of character 1, match 0: turn menu
+match_1_1	title	poke:speed=3;poke:flow=9;poke:char=1;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==1,match==1	route of character 1, match 1: turn menu
+match_1_2	title	poke:speed=3;poke:flow=12;poke:char=1;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==1,match==2	route of character 1, match 2: turn menu
+match_2_0	title	poke:speed=3;poke:flow=6;poke:char=2;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==2,match==0	route of character 2, match 0: turn menu
+match_2_1	title	poke:speed=3;poke:flow=9;poke:char=2;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==2,match==1	route of character 2, match 1: turn menu
+match_2_2	title	poke:speed=3;poke:flow=12;poke:char=2;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==2,match==2	route of character 2, match 2: turn menu
+match_3_0	title	poke:speed=3;poke:flow=6;poke:char=3;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==3,match==0	route of character 3, match 0: turn menu
+match_3_1	title	poke:speed=3;poke:flow=9;poke:char=3;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==3,match==1	route of character 3, match 1: turn menu
+match_3_2	title	poke:speed=3;poke:flow=12;poke:char=3;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==3,match==2	route of character 3, match 2: turn menu
+match_4_0	title	poke:speed=3;poke:flow=6;poke:char=4;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==4,match==0	route of character 4, match 0: turn menu
+match_4_1	title	poke:speed=3;poke:flow=9;poke:char=4;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==4,match==1	route of character 4, match 1: turn menu
+match_4_2	title	poke:speed=3;poke:flow=12;poke:char=4;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==4,match==2	route of character 4, match 2: turn menu
+match_5_0	title	poke:speed=3;poke:flow=6;poke:char=5;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==5,match==0	route of character 5, match 0: turn menu
+match_5_1	title	poke:speed=3;poke:flow=9;poke:char=5;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==5,match==1	route of character 5, match 1: turn menu
+match_5_2	title	poke:speed=3;poke:flow=12;poke:char=5;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==5,match==2	route of character 5, match 2: turn menu
+match_6_0	title	poke:speed=3;poke:flow=6;poke:char=6;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==6,match==0	route of character 6, match 0: turn menu
+match_6_1	title	poke:speed=3;poke:flow=9;poke:char=6;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==6,match==1	route of character 6, match 1: turn menu
+match_6_2	title	poke:speed=3;poke:flow=12;poke:char=6;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==6,match==2	route of character 6, match 2: turn menu
+match_7_0	title	poke:speed=3;poke:flow=6;poke:char=7;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==7,match==0	route of character 7, match 0: turn menu
+match_7_1	title	poke:speed=3;poke:flow=9;poke:char=7;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==7,match==1	route of character 7, match 1: turn menu
+match_7_2	title	poke:speed=3;poke:flow=12;poke:char=7;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==7,match==2	route of character 7, match 2: turn menu
+match_8_0	title	poke:speed=3;poke:flow=6;poke:char=8;poke:match=0;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==8,match==0	route of character 8, match 0: turn menu
+match_8_1	title	poke:speed=3;poke:flow=9;poke:char=8;poke:match=1;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==8,match==1	route of character 8, match 1: turn menu
+match_8_2	title	poke:speed=3;poke:flow=12;poke:char=8;poke:match=2;mode:17;until:mode==19:900;until:board==4:3000:circle;until:turn==4:3000:circle;60 -	mode==19,char==8,match==2	route of character 8, match 2: turn menu
+story_00	title	poke:speed=3;story:0;until:typed==1:1800	mode==3,file==0	scenario file 0, first message
+story_01	title	poke:speed=3;story:1;until:typed==1:1800	mode==3,file==1	scenario file 1, first message
+story_02	title	poke:speed=3;story:2;until:typed==1:1800	mode==3,file==2	scenario file 2, first message
+story_03	title	poke:speed=3;story:3;until:typed==1:1800	mode==3,file==3	scenario file 3, first message
+story_04	title	poke:speed=3;story:4;until:typed==1:1800	mode==3,file==4	scenario file 4, first message
+story_05	title	poke:speed=3;story:5;until:typed==1:1800	mode==3,file==5	scenario file 5, first message
+story_06	title	poke:speed=3;story:6;until:typed==1:1800	mode==3,file==6	scenario file 6, first message
+story_07	title	poke:speed=3;story:7;until:typed==1:1800	mode==3,file==7	scenario file 7, first message
+story_08	title	poke:speed=3;story:8;until:typed==1:1800	mode==3,file==8	scenario file 8, first message
+story_09	title	poke:speed=3;story:9;until:typed==1:1800	mode==3,file==9	scenario file 9, first message
+story_10	title	poke:speed=3;story:10;until:typed==1:1800	mode==3,file==10	scenario file 10, first message
+story_11	title	poke:speed=3;story:11;until:typed==1:1800	mode==3,file==11	scenario file 11, first message
+story_12	title	poke:speed=3;story:12;until:typed==1:1800	mode==3,file==12	scenario file 12, first message
+story_13	title	poke:speed=3;story:13;until:typed==1:1800	mode==3,file==13	scenario file 13, first message
+story_14	title	poke:speed=3;story:14;until:typed==1:1800	mode==3,file==14	scenario file 14, first message
+story_15	title	poke:speed=3;story:15;until:typed==1:1800	mode==3,file==15	scenario file 15, first message
+story_16	title	poke:speed=3;story:16;until:typed==1:1800	mode==3,file==16	scenario file 16, first message
+story_17	title	poke:speed=3;story:17;until:typed==1:1800	mode==3,file==17	scenario file 17, first message
+story_18	title	poke:speed=3;story:18;until:typed==1:1800	mode==3,file==18	scenario file 18, first message
+story_19	title	poke:speed=3;story:19;until:typed==1:1800	mode==3,file==19	scenario file 19, first message
+story_20	title	poke:speed=3;story:20;until:typed==1:1800	mode==3,file==20	scenario file 20, first message
+story_21	title	poke:speed=3;story:21;until:typed==1:1800	mode==3,file==21	scenario file 21, first message
+story_22	title	poke:speed=3;story:22;until:typed==1:1800	mode==3,file==22	scenario file 22, first message
+story_23	title	poke:speed=3;story:23;until:typed==1:1800	mode==3,file==23	scenario file 23, first message
+story_24	title	poke:speed=3;story:24;until:typed==1:1800	mode==3,file==24	scenario file 24, first message
+story_25	title	poke:speed=3;story:25;until:typed==1:1800	mode==3,file==25	scenario file 25, first message
+story_26	title	poke:speed=3;story:26;until:typed==1:1800	mode==3,file==26	scenario file 26, first message
+story_27	title	poke:speed=3;story:27;until:typed==1:1800	mode==3,file==27	scenario file 27, first message
+story_28	title	poke:speed=3;story:28;until:typed==1:1800	mode==3,file==28	scenario file 28, first message
+story_29	title	poke:speed=3;story:29;until:typed==1:1800	mode==3,file==29	scenario file 29, first message
+story_30	title	poke:speed=3;story:30;until:typed==1:1800	mode==3,file==30	scenario file 30, first message
+story_31	title	poke:speed=3;story:31;until:typed==1:1800	mode==3,file==31	scenario file 31, first message
+story_32	title	poke:speed=3;story:32;until:typed==1:1800	mode==3,file==32	scenario file 32, first message
+story_33	title	poke:speed=3;story:33;until:typed==1:1800	mode==3,file==33	scenario file 33, first message
+story_34	title	poke:speed=3;story:34;until:typed==1:1800	mode==3,file==34	scenario file 34, first message
+story_35	title	poke:speed=3;story:35;until:typed==1:1800	mode==3,file==35	scenario file 35, first message
+story_36	title	poke:speed=3;story:36;until:typed==1:1800	mode==3,file==36	scenario file 36, first message
+story_37	title	poke:speed=3;story:37;until:typed==1:1800	mode==3,file==37	scenario file 37, first message
+story_38	title	poke:speed=3;story:38;until:typed==1:1800	mode==3,file==38	scenario file 38, first message
+story_39	title	poke:speed=3;story:39;until:typed==1:1800	mode==3,file==39	scenario file 39, first message
+story_40	title	poke:speed=3;story:40;until:typed==1:1800	mode==3,file==40	scenario file 40, first message
+story_41	title	poke:speed=3;story:41;until:typed==1:1800	mode==3,file==41	scenario file 41, first message
+story_42	title	poke:speed=3;story:42;until:typed==1:1800	mode==3,file==42	scenario file 42, first message
+story_43	title	poke:speed=3;story:43;until:typed==1:1800	mode==3,file==43	scenario file 43, first message
+story_44	title	poke:speed=3;story:44;until:typed==1:1800	mode==3,file==44	scenario file 44, first message
+story_45	title	poke:speed=3;story:45;until:typed==1:1800	mode==3,file==45	scenario file 45, first message
+story_46	title	poke:speed=3;story:46;until:typed==1:1800	mode==3,file==46	scenario file 46, first message
+story_47	title	poke:speed=3;story:47;until:typed==1:1800	mode==3,file==47	scenario file 47, first message
+story_48	title	poke:speed=3;story:48;until:typed==1:1800	mode==3,file==48	scenario file 48, first message
+story_49	title	poke:speed=3;story:49;until:typed==1:1800	mode==3,file==49	scenario file 49, first message
+story_50	title	poke:speed=3;story:50;until:typed==1:1800	mode==3,file==50	scenario file 50, first message
+story_51	title	poke:speed=3;story:51;until:typed==1:1800	mode==3,file==51	scenario file 51, first message
+story_52	title	poke:speed=3;story:52;until:typed==1:1800	mode==3,file==52	scenario file 52, first message
+story_53	title	poke:speed=3;story:53;until:typed==1:1800	mode==3,file==53	scenario file 53, first message
+story_54	title	poke:speed=3;story:54;until:typed==1:1800	mode==3,file==54	scenario file 54, first message
+story_55	title	poke:speed=3;story:55;until:typed==1:1800	mode==3,file==55	scenario file 55, first message
+story_56	title	poke:speed=3;story:56;until:typed==1:1800	mode==3,file==56	scenario file 56, first message
+story_57	title	poke:speed=3;story:57;until:typed==1:1800	mode==3,file==57	scenario file 57, first message
+story_58	title	poke:speed=3;story:58;until:typed==1:1800	mode==3,file==58	scenario file 58, first message
+story_59	title	poke:speed=3;story:59;until:typed==1:1800	mode==3,file==59	scenario file 59, first message
+story_60	title	poke:speed=3;story:60;until:typed==1:1800	mode==3,file==60	scenario file 60, first message
+story_61	title	poke:speed=3;story:61;until:typed==1:1800	mode==3,file==61	scenario file 61, first message
+story_62	title	poke:speed=3;story:62;until:typed==1:1800	mode==3,file==62	scenario file 62, first message
+story_63	title	poke:speed=3;story:63;until:typed==1:1800	mode==3,file==63	scenario file 63, first message
+story_64	title	poke:speed=3;story:64;until:typed==1:1800	mode==3,file==64	scenario file 64, first message
+story_65	title	poke:speed=3;story:65;until:typed==1:1800	mode==3,file==65	scenario file 65, first message
+story_66	title	poke:speed=3;story:66;until:typed==1:1800	mode==3,file==66	scenario file 66, first message
+story_67	title	poke:speed=3;story:67;until:typed==1:1800	mode==3,file==67	scenario file 67, first message
+story_68	title	poke:speed=3;story:68;until:typed==1:1800	mode==3,file==68	scenario file 68, first message
+story_69	title	poke:speed=3;story:69;until:typed==1:1800	mode==3,file==69	scenario file 69, first message
+story_70	title	poke:speed=3;story:70;until:typed==1:1800	mode==3,file==70	scenario file 70, first message
+story_71	title	poke:speed=3;story:71;until:typed==1:1800	mode==3,file==71	scenario file 71, first message
+story_72	title	poke:speed=3;story:72;until:typed==1:1800	mode==3,file==72	scenario file 72, first message
+story_73	title	poke:speed=3;story:73;until:typed==1:1800	mode==3,file==73	scenario file 73, first message

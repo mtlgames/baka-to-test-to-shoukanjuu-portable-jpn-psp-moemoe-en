@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`  -> build/bakatest_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_skill.py emu.py build/bakatest_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (`run_skill.py` runs any skill script from any shell)
+- Scenes:   `python -X utf8 tools/debug/warp.py regen --jobs 6 --states work/states/scenes [--iso ISO] [--only "board_*"]` (debug tool: any scene, menu, message or chatter line from a cold boot; `docs/re/debug.md`). Never ask the user for a save.
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
