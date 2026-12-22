@@ -1,0 +1,4 @@
+# Cold boot -> title screen ("press START button"); Start skips the opening movie.
+1500 -
+6 start
+240 -
