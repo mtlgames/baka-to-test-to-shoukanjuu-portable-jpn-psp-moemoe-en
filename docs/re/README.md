@@ -8,8 +8,16 @@ proven, so a later session doesn't build on a guess:
 - **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
   before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. EBOOT: "file offset" is in the decrypted ELF
+(`work/eboot.elf`), "vaddr" is the module address; code file offset = vaddr + 0xC0, RAM = vaddr + 0x08804000.
+Start with `python -X utf8 tools/cpkx.py recon`, which fills `work/`.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `containers.md` | disc files, CPK encryption, entry trailer, `pr.bin`, install copy, free space | verified except where marked |
+| `script.md` | scenario format, opcodes, message and entry tables, EBOOT strings | text format verified (also a prologue line and its speaker on screen); most opcode meanings guessed |
+| `font.md` | glyph order, both fonts, glyph blitter | glyphs verified; code read statically |
+| `graphics.md` | picture format, set-offset tables, survey of all Japanese in pictures and movies | verified (static sweep) |
+
+Earlier work: no English patch, tool or format notes for this game turned up (web search 2026-12-23; tcrf.net has a page
+but is off limits). Developer: Vridge; engine middleware: CRI ADX and CPK.
