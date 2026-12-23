@@ -134,15 +134,15 @@ def cover():
 
     page = Image.new("RGBA", (180, 60), (0, 0, 0, 0))
     ink, edge = (66, 45, 22, 255), [(1.3, (255, 244, 214, 255))]
-    for s, pt, y, h in [("You, Me, and the", 14, 0, 18), ("Storm of First Love!", 17, 18, 22),
-                        ("Golden Memories Edition", 11, 42, 16)]:
+    for s, pt, y, h in [("You, Me, and the", 12, 3, 18), ("Storm of First Love!", 14, 18, 22),
+                        ("Golden Memories Edition", 9.5, 39, 16)]:
         t = text((180, h), s, "ui-black.ttf", pt, ink, "c", edge)
         a = t[..., 3:]
         im = Image.fromarray(np.uint8(np.concatenate([t[..., :3] / np.maximum(a, 1e-6), a], 2).clip(0, 1) * 255), "RGBA")
         page.alpha_composite(im, (0, y))
     r = np.asarray(page.rotate(27, Image.BICUBIC, expand=True), float) / 255
     r = np.concatenate([r[..., :3] * r[..., 3:], r[..., 3:]], 2)
-    put(img, r, 292 - r.shape[1] // 2, 180 - r.shape[0] // 2)
+    put(img, r, 296 - r.shape[1] // 2, 180 - r.shape[0] // 2)
     save(pic, img, changed_from(pic, img))
 
 

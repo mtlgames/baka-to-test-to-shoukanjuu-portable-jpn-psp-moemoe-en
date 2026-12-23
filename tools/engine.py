@@ -18,7 +18,7 @@ FLAGS = ("-target mipsel-linux-musl -mcpu=mips2 -msoft-float -fno-pic -mno-abica
 
 # replaced or never called: the new code goes here. The first address of a STUBS entry becomes a jump
 FREE = [(0x6C8C, 0x6CD4), (0x6D58, 0x6DE0), (0x82BA0, 0x82C9C), (0xA218, 0xA4A0), (0x6E84, 0x702C), (0x82834, 0x82A24),
-        (0x82548, 0x827DC), (0x538FC, 0x53B88), (0x81F54, 0x82260), (0x741FC, 0x74294)]
+        (0x82344, 0x823E8), (0x82420, 0x827DC), (0x538FC, 0x53B88), (0x81F54, 0x82260), (0x741FC, 0x74294)]
 STUBS = {0x81F54: "entry_copy"}   # 15 callers
 CALLS = {0x14158: "load_strings", 0x2CEC:"type_glyphs", 0x2D24: "type_glyphs", 0x83018: "story_glyph", 0x2C0: "clear_name",
          0x82814:"story_name", 0x82F18: "story_name",
@@ -28,10 +28,10 @@ CALLS = {0x14158: "load_strings", 0x2CEC:"type_glyphs", 0x2D24: "type_glyphs", 0
          0x7534C: "first_row", 0x790B8: "first_row", 0x790DC: "first_row"}
 DEAD_CALLS = [0x2AB4, 0x10528, 0x105B4]   # to freed functions (choices, pop-ups), only from opcodes no script has
 GAME = {"section": 0x889D4, "board_string": 0x534B8, "wrap": 0x82B38, "record": 0x64E00, "record_newline": 0x64DC0,
-        "fit": 0x82420, "draw_texture": 0x82260, "cursor": 0x1578B0, "typed": 0x2EAB14, "message_pc": 0x2E9EB4,
+        "draw_texture": 0x82260, "cursor": 0x1578B0, "typed": 0x2EAB14, "message_pc": 0x2E9EB4,
         "font18": 0x2EAFE8, "work": 0x2EAFF0,"chat": 0x30BEA0, "load_files": 0x13D78, "module": 0}
 STRINGS, LT_SIZE = 0x4E7B0, 0x57800   # (LT_SIZE: 0x50000 + at most 0x7800) lt.bin: the English EBOOT strings start behind the glyphs; the file's new size
-VARS = {"pen_story": 2, "pen_chat": 2, "board": 1}   # bytes, at the start of the first free range
+VARS = {"pen_story": 2, "pen_chat": 2, "last": 2, "first": 2, "board": 1}   # bytes, at the start of the first free range
 WORDS = {   # vaddr: (original instruction, new one)
     0x15C7C: (0x2484E800, 0x24840000 | LT_SIZE & 0xFFFF), 0x153E98: (0x4E800, LT_SIZE), 0x153E9C: (157, LT_SIZE // 2048),   # lt.bin's buffer, load size
     0x5847C: (0xA2040000, 0xA2030000),   # sb a0 -> sb v1: chat_name's cells, not the name's length
@@ -58,6 +58,10 @@ WORDS = {   # vaddr: (original instruction, new one)
     0x3E41C: (0x34040009, 0x3404007E), 0x3E424: (0x00042900, 0), 0x3E428: (0x00A42823, 0), 0x3E42C: (0x00A42023, 0),
     # window_longest() and window_row() give cells + pixels << 8: frame width, middle and centred rows go by pixels
     0x53F1C: (0x305700FF, 0x0040B821), 0x53F4C: (0x00002812, 0x00172A02), 0x53FC8: (0x00004012, 0x00174202), 0x54068: (0x00002812, 0x00052A03),
+    # first_row() gives pixels: a profile's first line centred in 108 + 3 px, a stage's in 168 + 3 (was (9 or 14 - cells) * 12);
+    # the 3 px put the ink's middle where the original's is, measured
+    0x75354: (0x34040009, 0x3404006F), 0x790B4: (0x3411000E, 0x341100AB),
+    **{v: (old, 0) for at in (0x7535C, 0x790C4, 0x790E8) for v, old in ((at, 0x00842821), (at + 4, 0x00852021), (at + 8, 0x00042080))},
     # exam score box: "5000pt -> 3720pt" at 50 + (14 - characters) * 4, under the centred first row (was 10 + ... * 7)
     0x3BC64: (0x000428C0, 0x00042880), 0x3BC68: (0x00A42023, 0x00A02021), 0x3BC78: (0x2484000A, 0x24840032),
     # save and load: ":wed" 8 px left, where the day sign was
@@ -104,7 +108,7 @@ def compile_c():
 
 
 def place(code):
-    """{symbol: vaddr}: largest function first into the first free range that holds it."""
+    """{symbol: vaddr}: largest function first into the smallest free range that holds it."""
     room, at = [[a + (8 if a in STUBS else 0), b] for a, b in FREE], dict(GAME)
     for name, size in VARS.items():
         at[name] = room[0][0]
@@ -112,7 +116,7 @@ def place(code):
     room[0][0] = room[0][0] + 3 & ~3
     for name in sorted(code, key=lambda k: -len(code[k][0])):
         size = len(code[name][0])
-        r = next((r for r in room if r[1] - r[0] >= size), None)
+        r = min((r for r in room if r[1] - r[0] >= size), key=lambda r: r[1] - r[0], default=None)
         if r is None:
             sys.exit(f"no free range holds {name} ({size} bytes): {room}")
         at[name] = r[0]

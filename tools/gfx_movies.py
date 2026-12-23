@@ -66,6 +66,9 @@ def rules(old):
                 lines.append(line)
                 line = ""
             line = f"{line} {word}".strip()
+        if " " not in line and lines:   # no lone last word
+            lines[-1], _, word = lines[-1].rpartition(" ")
+            line = f"{word} {line}"
         lines.append(line)
     pitch = 2447 / len(lines)
     assert pitch >= 21, f"{len(lines)} lines: too many for the length of the movie"

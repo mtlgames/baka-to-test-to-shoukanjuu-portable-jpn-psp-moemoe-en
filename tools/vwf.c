@@ -17,14 +17,14 @@ extern u8 *section(u32 n);                                      /* pr.bin sectio
 extern const u16 *board_string(u32 table, u32 index);
 extern void wrap(u32 max_col, u32 max_row);                     /* cursor past the last column -> next row */
 extern void record(u32 glyph), record_newline(void);            /* text for the quick save list */
-extern int fit(u32 mode, u32 max_cells, u32 cells, u32 what);   /* name plate: offset or step */
 extern u8 cursor[];                                             /* +0 column, +1 row, +2/+3 limits, +12 u16 wait, +16 record */
 extern u8 typed[];                                              /* column, row of the message being typed */
 extern const u16 *message_pc;
 extern const u8 *font18;
-extern u8 chat[];                                               /* +0xD column, +0xE row, +0x48 texture */
+extern u8 *work;
+extern u8 chat[];                                              /* +0xD column, +0xE row, +0x48 texture */
 /* own variables */
-extern u16 pen_story, pen_chat;
+extern u16 pen_story, pen_chat, last, first;                    /* last: the glyph drawn before; first: see first_row() */
 extern u8 board;                                                /* 1: cells are shown SIZE px apart */
 
 __attribute__((noinline)) u32 advance(u32 g, const u8 *font, u32 size, u32 step) {
@@ -44,8 +44,9 @@ u32 cells(int pen, u32 step) {
 /* returns the new pen */
 u32 draw(u32 g, const u8 *font, u8 *dst, u32 pen, u32 colour, u32 stride, u32 size, u32 step) {
     u32 kern = size == 18 ? 3 : 2, next, cell = 0, x, y;
-    if (g == LETTER_J && pen > kern)   /* its hook goes under the letter before it, else "Hime ji" */
+    if (g == LETTER_J && pen > kern && last)   /* its hook goes under the letter before it (not a space, 0), else "Hime ji" */
         pen -= kern;
+    last = g;
     next = pen + advance(g, font, size, step);
     if (g >= GLYPHS)
         return next;
@@ -126,9 +127,10 @@ u32 story_name(const u16 *p, u32 colour, u8 *d) {
         clear_name(0, 0, d);
     else {
         d[0] = 1;
-        d[1] = pen = cells(pen, 16);
-        *(u16 *)(d + 4) = fit(d[8], d[10], pen, 0);
-        *(u16 *)(d + 6) = fit(d[8], d[10], pen, 1);
+        int room = d[10] * 16 - pen;   /* modes: 0 left, 1 right, 2 centred, 3 spread out (centred here), by pixels */
+        d[1] = cells(pen, 16);
+        *(u16 *)(d + 4) = room < 0 || !d[8] ? 0 : d[8] == 1 ? room : room >> 1;
+        *(u16 *)(d + 6) = 16;
         if (cursor[16] == 1)
             record_newline();
     }
@@ -189,6 +191,8 @@ u16 *copy(u8 *w, u16 *dst, const u16 *s, u32 cap, u32 mode) {
         *dst++ = *s;
         if (*s == NEWLINE) {
             n = cells(pen, step);
+            if (rows == 0 && w == work + 0x48000)
+                first = pen;
             if (w[0] < n)
                 w[0] = n;
             if (w[1] < 21) {
@@ -201,6 +205,8 @@ u16 *copy(u8 *w, u16 *dst, const u16 *s, u32 cap, u32 mode) {
     }
     n = cells(pen, step);
     if (rows == 0) {
+        if (w == work + 0x48000)
+            first = pen;
         w[0] = w[4] = n;
         w[1] = 1;
     }
@@ -259,11 +265,10 @@ u32 title_width(u32 table, u32 index) {
     return pen;
 }
 
-/* called for 0x741FC and 0x74248, which count the letters of a profile's or stage's first line to centre it: its cells, as
-   copy() noted them */
-extern const u8 *work;
+/* called for 0x741FC and 0x74248, which count the letters of a profile's or stage's first line to centre it: its pixels, as
+   copy() noted them (engine.py) */
 u32 first_row(void) {
-    return work[0x48004];
+    return first;
 }
 
 /* called for 0x13D78, the boot loader's step: when the fonts are in memory, point the string tables at the English strings

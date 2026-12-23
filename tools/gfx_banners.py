@@ -99,7 +99,7 @@ def board():
     # そこまで！
     whole((184, 58), (232, 56), "Time's Up!", 40, **silver)
     # 一回休み
-    banner(idx, pal, (184, 116), (48, 48), 50, 50, [("Sk", "r"), "ip  a ", ("Tu", "r"), ("rn", "l")], "ui-black.ttf", 33, 5,
+    banner(idx, pal, (184, 116), (48, 48), 50, 50, [("Ski", "r"), ("p  a ", "l"), (" Tu", "r"), ("rn", "l")], "ui-black.ttf", 25, 5,
            fill=[(225, 232, 255, 255), (195, 208, 250, 255), (145, 162, 215, 255)], outline=EDGED)
     # 周達成！ (follows the lap digits)
     banner(idx, pal, (54, 166), (54, 54), 56, 54, ["-La", "p C", "lea", ("r!", "l")], "ui-black.ttf", 36, 4,
@@ -112,7 +112,7 @@ def board():
     banner(idx, pal, (0, 306), (38, 38), 38, 38, ["Sum", "moner", " Test", " War ", "Begi", ("ns!", "l")], "ui-black.ttf", 19, 3,
            fill=SILVER, outline=[(2.5, (10, 25, 65, 255))])
     # カードGET!!
-    banner(idx, pal, (228, 306), (38, 38), 40, 28, ["C", "A", "R", ("D", "l"), ("G", "r"), "E", "T!!"], "ui-black.ttf", 27, 3,
+    banner(idx, pal, (228, 306), (38, 38), 40, 28, ["C", "A", "R", ("D", "l"), ("G", "r"), "E", "T!"], "ui-black.ttf", 27, 3,
            fill=[W, (225, 225, 232, 255), (140, 100, 190, 255), (100, 60, 145, 255)],
            outline=[(1.5, (45, 20, 50, 255)), (3, (250, 240, 140, 255))], slant=0.2)
     # 即時発動カード

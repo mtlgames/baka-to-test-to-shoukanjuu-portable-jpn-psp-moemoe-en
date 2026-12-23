@@ -82,7 +82,7 @@ CENTRE = [
 def width(text, size):
     """Pixels of one line."""
     w, text = enfont.widths(size), re.sub(r"\[[^\]]*\]", "", text)
-    return sum(w.get(c, size - 2) for c in text) - text[1:].count("j") * enfont.KERN_J[size]
+    return sum(w.get(c, size - 2) for c in text) - len(re.findall("(?<=[^ ])j", text)) * enfont.KERN_J[size]
 
 
 def limits(limit, n):
@@ -96,7 +96,8 @@ def greedy(part, size, limit, hyphens=True):
     so each fits limit; a longer word stays whole."""
     out, line = [], ""
     hyphen = r"|(?<=\w{3})-(?!(?:san|ku+n|chan|sama+|sensei|senpai)\b)" if hyphens else ""
-    for word in re.findall(rf"[^ ]+?(?:—{hyphen})(?=\w)|[^ ]+ *| +", part):
+    glued = r"Class [A-F]\b[^ ]* *|(?<=[.?!] )I [^ ]+ *"   # "Class / F" and a sentence's "I" left behind read badly
+    for word in re.findall(rf"{glued}|[^ ]+?(?:—{hyphen})(?=\w)|[^ ]+ *| +", part):
         if line and width((line + word).rstrip(), size) > limit:
             out.append(line.rstrip())
             line = word.lstrip()

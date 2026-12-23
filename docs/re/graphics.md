@@ -28,7 +28,7 @@ marker tour (phase 5) must confirm that nothing else stays Japanese. `Set` = str
 |---|---|---|---|
 | P1 | `pr.bin` 0x0 (rows of 16 px) | system-message fragments joined at run time: セーブ ロード オプション スクリーンショット タイトル おまけ / は いいえ クイック この名前で しました を行います よろしいです / セーブして ゲームを終了しますか？ これで に戻ります に戻る / 名前を入力してください プロローグを スキップしますか？ + 9 character names / メモリースティック UMD digits 記録メディア / をチェックしています … が完了しました 作成しますか？ / 既にデータが存在します 上書きしますか？ 空き容量が不足しています / 指定の データを ここまでの の抜き差しを行ったり には保存されません 新規 / ロードできるデータがありません セーブされていないデータは する場合は / データが壊れているためロードできませんでした プレイ結果を保存 / データのセーブには 以上の空き容量が必要です MB KB されます / このままゲームを始めますか？ 済みです 現在の を削除し 再度 / ゲームデータのインストールには チェックを中止 が使用可能になりました / 電源を切ったりしないでください 失われます ゲームをやりなおしますか？ | every save/load/confirm box. English word order needs the fragment tables in the EBOOT changed, or whole sentences drawn |
 | P2 | `pr.bin` 0xF000 | ○決定 ×終了 | quick-save window |
-| P3 | `pr.bin` 0x19000 (gzip strip set, 256x192, 8bpp, swizzled) | ○撮影 △ウインドウ 表示 消去 ×終了 □スキップ 次へ | button prompts: screenshot mode, skipping (screens are a guess) |
+| P3 | `pr.bin` 0x19000 (gzip strip set, 256x192, 8bpp, swizzled) | ○撮影 △ウインドウ 表示 消去 ×終了 □スキップ 次へ | button prompts: screenshot mode shows 撮影 and 終了 (sprite numbers at 0x132300-0x132320; scenes `story_screenshot`, `board_screenshot`, the others forced by `prompts`), the match result pages スキップ and 次へ |
 | P4 | same texture, rows 0-15 and 160-175 | © 2011 Kenji Inoue／PUBLISHED BY ENTERBRAIN.INC.／バカとテストと召喚獣2製作委員会 ©Kenji Inoue／角川書店, in two halves | title screen, bottom line |
 | 1072 | set 0 | rules text, 7 lines (各個人に仮想通貨が与えられ、…) | prologue overlay |
 | 1073 | set 0 | 賞品については、実現可能な限り学生の希望を尊重する | prologue overlay |

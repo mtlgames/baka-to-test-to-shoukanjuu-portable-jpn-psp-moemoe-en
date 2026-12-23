@@ -35,7 +35,8 @@ the row lengths in characters at the start of its work buffer (+0 longest, +1 ro
 - The game still shows texture cells of SIZE texels, STEP px apart (18/16; 14/12 in chatter and free play; no overlap in
   board windows, the sound list and the quick-save strip). The new code draws a line pixel by pixel into the cell that
   shows each pixel, so no display code changed and counts are still counts of cells: `ceil(pixels / STEP)`.
-- Centred text is centred in whole cells, so it can sit up to half a cell off. Profiles and stages centre their first line by
+- Board windows, card titles and tile names are centred by pixels: `window_longest`, `window_row` and `title_width` give them,
+  the patches at 0x53F1C, 0x54C20, 0x570F8 and 0x3E41C use them. The letter j hangs under the one before it (`KERN_J`). Profiles and stages centre their first line by
   counting letters (0x741FC, 0x74248): `first_row` gives the cells instead.
 - Prompts and banners stand at a fixed x that suited the Japanese: `CENTRE` in `tools/english.py` sets each from the English width.
 - A stage text's second line is never drawn: keep its `[n][n]` after the title. The effect window has room for 4 lines, the stage

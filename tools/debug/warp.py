@@ -370,10 +370,10 @@ def view(d, unit, states):
             seen.append(f"{arg}_{i:03d}")
         else:
             d.route(talk(arg, i), unit)
-            code = struct.unpack("<256H", d.r.ws.mem(d.get("talk_pc"), 512))
-            pages = code[:code.index(0xFFFD)].count(0xFFF0) if 0xFFFD in code and code[0] not in (0xFFF7, 0xFFFF) else 0
-            if not pages:
+            code = struct.unpack("<1024H", d.r.ws.mem(d.get("talk_pc"), 2048))
+            if code[0] in (0xFFF7, 0xFFFF):   # unused slot
                 continue
+            pages = code[:code.index(0xFFFD)].count(0xFFF0)
             for p in range(pages):
                 if p:
                     d.tap("circle", 20)

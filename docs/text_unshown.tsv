@@ -1,0 +1,50 @@
+board_048	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_051	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_063	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_065	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_066	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_067	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_068	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_069	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_070	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_071	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_072	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_076	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_077	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_078	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_079	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_080	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_088	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_089	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_090	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_091	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_092	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_093	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_094	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_095	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_096	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_097	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_098	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+board_103	no code draws this number (callers of 0x53758 and 0x536D8, docs/re/text-engine.md); the word on screen is a picture
+sys_137EA8	the console menu shows it, not the game
+sys_13AE90	the console menu shows it, not the game
+sys_13AEC8	the console menu shows it, not the game
+sys_13AEE0	the console menu shows it, not the game
+sys_13AF20	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13AFF0	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B058	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B1F8	the console menu shows it, not the game
+sys_13B230	the console menu shows it, not the game
+sys_13B248	the console menu shows it, not the game
+sys_13B31C	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B3F0	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B4C0	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B51C	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B550	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B584	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B5B8	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B5E8	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B648	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B6A8	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sys_13B6F0	a PSP system dialog draws it in the console's own font, only after a failed save, load or install; length checked by english.py
+sfo_title	the console menu shows it, not the game

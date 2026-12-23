@@ -38,10 +38,9 @@ GROUPS = [
     (r"story_\d\d", None, None, 0, 0, 0),             # the first message again
     (r"(film_\w+?|boot|credits|prologue_movie|title_install)(_f\d+)?", r"\1", FULL, 1, 2, 6),
     (r"subjects_\d\d", "subjects", (270, 150, 400, 236), 3, 4, 6),
-    (r"match_\d_\d", "match",FULL, 1, 2, 6),
     (r"card_\d\d_text", "card_text", (84, 36, 396, 250), 2, 2, 4),
     (r"card_\d\d.*", "card_use", FULL, 1, 2, 6),
-    (r"(board|extras|free|profile|options|save|load|story|prompt|title|cg).*", r"\1", FULL, 2, 1, 3),
+    (r"(board|match|extras|free|profile|options|save|load|story|prompt|title|cg).*", r"\1", FULL, 2, 1, 3),
     (r".*", "other", FULL, 2, 1, 3),
 ]
 

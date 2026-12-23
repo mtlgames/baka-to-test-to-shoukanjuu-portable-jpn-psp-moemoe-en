@@ -56,7 +56,7 @@ def test_string_draws_what_the_lint_measures(marked, base):
     unicorn = pytest.importorskip("unicorn")
     from unicorn import mips_const as r
     faulthandler.disable()   # it reports the access violations Unicorn raises and handles itself on Windows
-    text = "Quick brown fox, jumps[n]over: 23 lazy dogs?"
+    text = "Quick brown fox, jumps[n]over: 23 just dogs?"
     uc = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 + unicorn.UC_MODE_LITTLE_ENDIAN)
     uc.mem_map(0x08800000, 0x1800000)
     uc.mem_write(base, loaded(marked[build.EBOOT, None], base))
@@ -75,9 +75,9 @@ def test_string_draws_what_the_lint_measures(marked, base):
             for row, line in enumerate(text.split("[n]")):
                 want = {}   # pixel on screen -> value, from the glyph sheet
                 x = 0
-                for c in line:
+                for before, c in zip(" " + line, line):
                     adv, glyph = enfont.sheet(size)[c]
-                    x -= enfont.KERN_J[size] if c == "j" and x else 0
+                    x -= enfont.KERN_J[size] if c == "j" and before != " " else 0
                     want.update({(x + dx, y): v for y, g in enumerate(glyph) for dx, v in enumerate(g) if v})
                     x += adv
                 assert x == english.width(line, size)

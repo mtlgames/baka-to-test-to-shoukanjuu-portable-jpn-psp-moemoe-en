@@ -12,6 +12,11 @@ boot. Everything here is verified by those scenes (flags and proof shots) unless
 | one-off route | `run "story:5;msg:3" --out work/qa/x [--state F] [--save-state F]` |
 | every string in the game's own box | `view --only "story:5,talk:3,text:*"` (units: `story:0-73`, `talk:0-9`, `text:TABLE`; `msg:0-4` = the 50 system messages, ten each) |
 
+The visual QA tour is `tools/tour.py`: `run` shoots every scene and text of the build (`--jp`: of the original disc), `sheets`
+makes the reviewers' contact sheets and the originals beside them, `cover` lists the texts no screen showed
+(`docs/text_unshown.tsv` holds the accepted ones). Forcing the save list from the title leaves a stray "0" behind STORY PART:
+no story is loaded there, so go through `story:N`.
+
 States hold code and data of the build that made them: rerun `regen` with `--iso` after a rebuild.
 
 ## Main mode
