@@ -6,7 +6,7 @@ STYLES = {
     "hud8": dict(font="ui-bold.ttf", size=8.5, fill=W),
     "hud10": dict(font="ui-bold.ttf", size=10, fill=W),
     "hud11": dict(font="ui-bold.ttf", size=11.5, fill=W),
-    "hud-squares": dict(font="ui-black.ttf", size=14, fill=[W, (215, 215, 215, 255)], outline=[(1.6, (16, 16, 16, 255))], squeeze=0.75),
+    "hud-squares": dict(font="ui-black.ttf", size=12, fill=[W, (215, 215, 215, 255)], outline=[(1.6, (16, 16, 16, 255))], squeeze=0.75),
     "hud-equip": dict(font="ui-bold.ttf", size=11.5, fill=W, outline=[(1.2, (40, 40, 40, 255))]),
     "hud-score": dict(font="ui-bold.ttf", size=10, fill=(74, 74, 74, 255)),
     "hud-points": dict(font="ui-bold.ttf", size=12, fill=(74, 74, 74, 255)),

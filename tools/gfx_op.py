@@ -70,6 +70,66 @@ def apart(f, a, b):
     return np.abs(f - a - k[..., None] * d).max(2)
 
 
+# per card (by its first frame): first, end, and a frame between them with (next to) nothing in front of the letters
+CLEAN = {1: ((5, 48, 16),), 83: ((83, 133, 84),), 173: ((173, 186, 184), (186, 218, 217))}
+
+
+def moved(clean, frame):
+    """The matrix that lays `clean` over `frame`: the letters shake and pulse."""
+    pad, best = 12, (-1,)
+    edges = [cv2.GaussianBlur(cv2.Canny(x, 60, 160).astype(np.float32), (5, 5), 0) for x in (clean, frame)]
+    for zoom in np.arange(0.9, 1.12, 0.005):
+        grow = np.float32([[zoom, 0, (1 - zoom) * W / 2], [0, zoom, (1 - zoom) * H / 2]])
+        part = cv2.warpAffine(edges[0], grow, (W, H))[pad:H - pad, pad:W - pad]
+        _, score, _, (x, y) = cv2.minMaxLoc(cv2.matchTemplate(edges[1], part, cv2.TM_CCORR_NORMED))
+        if score > best[0]:
+            best = score, grow + np.float32([[0, 0, x - pad], [0, 0, y - pad]])
+    return best[1]
+
+
+def in_front(shot, clean):
+    """Per frame of a card, the mask of what covers the old letters: where it is not `clean` in the frame's place and colours."""
+    moves = [moved(clean, f) for f in shot]
+    back = np.stack([cv2.warpAffine(f, m, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)
+                     for f, m in zip(shot, moves)]).astype(np.float32)
+    # the letters change colour every few frames; most pixels show them, so a change moves the median
+    jump = [np.median(np.abs(a - b).max(2)) > 12 for a, b in zip(back, back[1:])]
+    runs = np.split(np.arange(len(shot)), np.flatnonzero(jump) + 1)
+    # pixels of one colour in a band of rows of the clean frame share one colour in every other frame too
+    key = (clean.astype(int) // 24 * (1, 11, 121)).sum(2) + np.arange(H)[:, None] // 8 * 1331
+    order = np.argsort(key, axis=None)
+    parts = np.split(order, np.flatnonzero(np.diff(key.ravel()[order])) + 1)
+    masks = []
+    for run in runs:
+        seen, want = back[run].reshape(len(run), -1, 3), np.zeros((H, W, 3), np.float32)
+        free = np.ones(seen.shape[:2], bool)
+        for _ in range(3):   # again without the pixels found covered, and a little around them
+            for part in parts:
+                some = seen[:, part][free[:, part]]
+                want.reshape(-1, 3)[part] = np.median(some if len(some) > 5 else seen[:, part].reshape(-1, 3), 0)
+            free = np.stack([cv2.dilate((np.abs(f - want).max(2) > 40).astype(np.uint8), np.ones((5, 5))).ravel() == 0 for f in back[run]])
+        for t in run:
+            plate, f = cv2.warpAffine(want, moves[t], (W, H), borderMode=cv2.BORDER_REPLICATE), shot[t].astype(np.float32)
+            # an outline may sit two pixels off: compare with the range of the 5x5 pixels around
+            low, high = cv2.erode(plate, np.ones((5, 5))), cv2.dilate(plate, np.ones((5, 5)))
+            off = (np.maximum(low - f, f - high).max(2) > 26).astype(np.uint8)
+            off = cv2.morphologyEx(off, cv2.MORPH_OPEN, np.ones((2, 2)))
+            # the characters: large, no thin seams; parts coloured like the letters are inside their outline
+            body = cv2.morphologyEx(cv2.morphologyEx(off, cv2.MORPH_CLOSE, np.ones((5, 5))), cv2.MORPH_OPEN, np.ones((9, 9)))
+            body = cv2.morphologyEx(body, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17)))
+            outline, _ = cv2.findContours(body, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+            cv2.drawContours(body, [o for o in outline if cv2.contourArea(o) > 260], -1, 1, -1)
+            n, lab, st, _ = cv2.connectedComponentsWithStats(off & (1 - body), connectivity=8)
+            bits = np.isin(lab, [i for i in range(1, n) if st[i, 4] >= 5 and max(st[i, 2:4]) < 17 and min(st[i, 2:4]) > 2])
+            mask = body | bits.astype(np.uint8)
+            # beyond the clean frame's edge nothing tells the old letters: a piece mostly there is one of them
+            known = cv2.erode(cv2.warpAffine(np.ones((H, W), np.uint8), moves[t], (W, H)), np.ones((7, 7)), borderValue=1)
+            n, lab, st, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+            inside = np.bincount(lab.ravel(), known.ravel(), n)
+            masks.append(mask * (inside[lab] > st[lab, 4] / 2).astype(np.uint8))
+    return masks
+
+
 def giants(old, new):
     ys, xs = np.mgrid[0:H, 0:W]
     row = np.floor(ys / 7.5).astype(int)
@@ -82,6 +142,7 @@ def giants(old, new):
         dark = np.median(still.max(3), 0) < 165
         fill = cv2.erode((~white & ~dark).astype(np.uint8), np.ones((5, 5))).astype(bool)
         body, edge = letters(text)
+        covers = {a + i: m for a, b, c in CLEAN[lo] for i, m in enumerate(in_front(old[a:b], old[c]))}
         looks = []
         for t in range(lo, hi):
             f = old[max(t, 5) if lo == 1 else t].astype(float)
@@ -129,6 +190,8 @@ def giants(old, new):
             front = np.isin(lab, [i for i in range(1, n) if st[i, 4] >= 5 and (st[i, 4] > max(250, 8 * max(st[i, 2:4])) or max(st[i, 2:4]) < 17)]).astype(np.uint8)
             if lo == 1 and t < 5:
                 solid |= cv2.morphologyEx((f.max(2) < 14).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9)))
+            if t in covers:   # not the first frames, which open from black
+                front, solid = covers[t], 0
             mask = cv2.GaussianBlur((front | solid).astype(np.float32), (3, 3), 0)[..., None]
             scene = np.full((H, W, 3), 255.0)
             scene += (rim - scene) * edge[..., None]

@@ -25,3 +25,4 @@ One line each: reference file it belongs in, then the fact.
 - `assets/release.py`: xdelta3 `-C 8,1,4,65536,8192,1024,1024` had written 1.8 MB of this 400 MB PSP disc after 15 minutes of CPU; plain `-9` takes one minute and passes `patchaudit.py`.
 - `assets/release.py`: a zip README under `docs/release/` is caught by the template's `release/` ignore rule and never committed; this repo uses `docs/zip/`.
 - `emulator-qa.md` §Agent playtest (PSP, no cheat hook): poke the near-win into RAM once with the warp tool, save a state per match, and start one `play.py` session from each: the route from every match's end to the next board plays without pokes.
+- `emulator-qa.md` §Agent playtest: playtesters running side by side share one scratchpad and overwrote each other's helper script four times; tell each to keep helpers in its own session folder.

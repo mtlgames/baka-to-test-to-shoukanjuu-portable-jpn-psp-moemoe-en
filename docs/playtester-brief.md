@@ -63,10 +63,12 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
 ## This game
 - Commands start with `python -X utf8 tools/run_skill.py play.py SESSION ...` (`run_skill.py` finds the skill). A line
   "waiting for a free emulator slot" is normal: give each command a 10-minute timeout and just wait.
-- Circle confirms, cross cancels. The start states use instant text. In stories circle advances one page; triangle opens the story menu.
-  A cutscene line often moves the picture first, so a page needs about 40-60 frames.
-- Read a story in batches: `circle circle circle circle circle circle circle circle --gap 60 --every 32`, then read the sheets.
-  A page that fell between two frames: `--back 1`, smaller `--every`.
+- Circle confirms, cross cancels. The start states use instant text. In stories circle advances one page, triangle opens the back log,
+  start the menu. Yes/No prompts in menus start on No.
+- Read a story in batches: `circle circle circle circle circle circle circle circle --gap 120 --every 56`, then read the sheets.
+  A scene change needs 150-200 frames and swallows a press. A page that fell between two frames: `--back 1`, smaller `--every`.
+- Helper scripts go into your own session folder: the scratchpad is shared, and testers overwrote each other's `p.sh` there.
+- Exit 124 or "debugger port never opened": the machine is busy, not a freeze. Send the same call again.
 - A route = opening story, then three times (story before the match, turn order, match, result pages, story after it), then the
   ending, the unlock popup or credits. The text of each route file is `script/sc/scNN.json` (`en`, `speaker`): use it to check that no
   page was skipped or shows another line than the script's next one.

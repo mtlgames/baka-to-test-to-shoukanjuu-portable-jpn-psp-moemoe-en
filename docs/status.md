@@ -2,10 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started).
-- **Next:** write `tools/release.py` from the skill's `assets/release.py`, fill the README, and play every chapter turn by turn with
-  `play.py` on the release candidate (skill: `references/emulator-qa.md` §Agent playtest; not done yet). Then
-  `python -X utf8 tools/release.py --version X.Y` must exit 0. Never publish.
+- **Phase:** 9. Release in progress: no zip yet. Playtest fixes are in; the re-tour of the fixed build is running.
+- **Next:** `tour.py sheets`, `qa_gate.py init`/`todo`, `vqa.py` on what changed, then `python -X utf8 tools/release.py --version 1.0`.
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -47,6 +45,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     build/bakatest_en.iso` (the default glob misses these sheets), `todo --out-dir`, and one `vqa.py` run per chunk side by side
     (one run prepares its images one by one: 335 sheets take over 20 minutes before the first answer). Scenes and text views
     can be shot at the same time (`tour.py run --only "*"` beside `warp.py view --out work/qa/tour/en/view`).
+  - Phase 9, release: `tools/release.py` gates, patches, re-applies and audits (movies are encoded so that the patch carries under
+    16 MB, D11). All nine routes, a new player's start, the finale and Japanese saves were played by agents with `play.py`; findings
+    and rulings in `docs/bugs.md`. These sessions ran on a build before the last wording and picture fixes.
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

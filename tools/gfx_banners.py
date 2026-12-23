@@ -96,8 +96,8 @@ def board():
     def whole(at, cell, text, size, font="ui-black.ttf", pad=6, **st):
         banner(idx, pal, at, cell, 0, cell[0], [text], font, size, pad, **st)
 
-    # そこまで！
-    whole((184, 58), (232, 56), "Time's Up!", 40, **silver)
+    # そこまで！ (at the turn limit and when somebody reaches the target GP)
+    whole((184, 58), (232, 56), "Match Over!", 40, **silver)
     # 一回休み
     banner(idx, pal, (184, 116), (48, 48), 50, 50, [("Ski", "r"), ("p  a ", "l"), (" Tu", "r"), ("rn", "l")], "ui-black.ttf", 25, 5,
            fill=[(225, 232, 255, 255), (195, 208, 250, 255), (145, 162, 215, 255)], outline=EDGED)

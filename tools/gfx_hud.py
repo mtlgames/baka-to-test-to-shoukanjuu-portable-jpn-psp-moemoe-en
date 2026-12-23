@@ -9,15 +9,16 @@ import gfx
 
 # rect, English, style[, align]; on the transparent ground
 LABELS = [
-    # turn count: "Move" [N] "more"
-    ("360,0,36,20", "Move", "hud-squares"), ("396,0,36,20", "more", "hud-squares"),
+    # turn count: "Move" [N] "more"; a second digit reaches into the left of "more"
+    ("360,0,36,20", "Move", "hud-squares"), ("396,0,36,20", "more", "hud-squares", "r"),
     # roulette menu, rows of 12 (the game steps down from sprite 8)
-    *[(f"130,{36 + 12 * i},68,12", t, "hud11") for i, t in enumerate(
+    # its System menu is smaller: Back to Title filled the whole button
+    *[(f"130,{36 + 12 * i},68,12", t, "hud11" if i < 5 else "hud10") for i, t in enumerate(
         ["Roulette", "Card", "Check Map", "Auto Play", "System", "Options", "Save", "Load", "Back to Title", "Restart",
          "Screenshot"])],
     ("374,58,24,8", "Turn", "hud8"), ("406,82,68,12", "End Turn", "hud11"), ("412,103,22,12", "Map", "hud10"),
-    ("226,130,56,12", "Yes", "hud11"), ("282,130,56,12", "No", "hud11"), ("338,130,56,12", "Buy Out", "hud11"),
-    ("394,130,56,12", "Battle", "hud11"), ("450,130,56,12", "Do Nothing", "hud11"),
+    ("226,130,56,12", "Yes", "hud11"), ("282,130,56,12", "No", "hud11"), ("338,130,56,12", "Buy Out", "hud10"),
+    ("394,130,56,12", "Battle", "hud10"), ("450,130,56,12", "Do Nothing", "hud10"),
     ("394,142,30,10", "Area", "hud10"), ("424,142,40,10", "Equipment", "hud10"), ("464,142,30,10", "Sale", "hud10"),
     ("494,142,18,10", "GP", "hud10"),
     ("394,152,34,10", "Stage", "hud10", "r"), ("428,152,32,10", "Menu", "hud10"),
@@ -30,7 +31,7 @@ LABELS = [
     ("448,182,36,10", "System", "hud10"), ("484,182,20,10", "Back", "hud10"),
     ("409,226,38,14", "Answered", "hud-score"), ("447,226,38,14", "Correct", "hud-score"),
     ("397,240,40,10", "Money", "hud10"), ("437,240,40,10", "Total GP", "hud10"),
-    ("450,212,60,14", "Exam Results", "hud11"), ("468,192,20,20", "pts", "hud-points"),
+    ("450,212,60,14", "Exam Results", "hud11"), ("468,192,20,20", "pt", "hud-points"),   # the game's own text says "5000pt"
 ]
 # the player cards' baked-in rank counter (digit is drawn before it): no suffix fits all four ranks, so it goes
 CARD_RANK = [(53 + 72 * i, 187, 11, 11) for i in range(4)]

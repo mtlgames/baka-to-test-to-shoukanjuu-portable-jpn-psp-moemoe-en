@@ -1,4 +1,4 @@
-The trial run of this system will take place on eight stages in all: the new building courtyard, the old building courtyard, the rooftop, the hallway, the sports field, the pool, the server room and the front gate.
+The trial run of this system will take place on eight stages in all: the new building courtyard, the old building courtyard, the rooftop, the hallways, the sports field, the pool, the server room and the school gate.
 Until now, the Summoner Test War has been a team battle between classes. Under this system, students form groups of four and compete individually for first place within the group.
 With fewer or more than four participants, irregular processing may place a heavy load on the system, so please adjust your numbers. Settle this by discussion.
 Once four people have gathered, the trial run begins. The system lays out squares holding equipment at each location, and participating students move along these squares in turn.

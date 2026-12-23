@@ -704,21 +704,21 @@
   "box": "exam_score",
   "ptr": "157298",
   "jp": "試験前より点数が下がりました",
-  "en": "Your score went down"
+  "en": "The score went down"
  },
  {
   "id": "board_101",
   "box": "exam_score",
   "ptr": "15729C",
   "jp": "試験前より点数が上がりました",
-  "en": "Your score went up"
+  "en": "The score went up"
  },
  {
   "id": "board_102",
   "box": "exam_score",
   "ptr": "1572A0",
   "jp": "試験前と同じ点数です",
-  "en": "Your score stayed the same"
+  "en": "The score stayed the same"
  },
  {
   "id": "board_103",
@@ -739,161 +739,161 @@
   "box": "banner",
   "ptr": "1572AC",
   "jp": "【高校・国語】",
-  "en": "High School: Japanese"
+  "en": "High School Japanese"
  },
  {
   "id": "board_106",
   "box": "banner",
   "ptr": "1572B0",
   "jp": "【高校・英語】",
-  "en": "High School: English"
+  "en": "High School English"
  },
  {
   "id": "board_107",
   "box": "banner",
   "ptr": "1572B4",
   "jp": "【高校・数学】",
-  "en": "High School: Math"
+  "en": "High School Math"
  },
  {
   "id": "board_108",
   "box": "banner",
   "ptr": "1572B8",
   "jp": "【高校・古典】",
-  "en": "High School: Classics"
+  "en": "High School Classics"
  },
  {
   "id": "board_109",
   "box": "banner",
   "ptr": "1572BC",
   "jp": "【高校・生物】",
-  "en": "High School: Biology"
+  "en": "High School Biology"
  },
  {
   "id": "board_110",
   "box": "banner",
   "ptr": "1572C0",
   "jp": "【高校・物理】",
-  "en": "High School: Physics"
+  "en": "High School Physics"
  },
  {
   "id": "board_111",
   "box": "banner",
   "ptr": "1572C4",
   "jp": "【高校・化学】",
-  "en": "High School: Chemistry"
+  "en": "High School Chemistry"
  },
  {
   "id": "board_112",
   "box": "banner",
   "ptr": "1572C8",
   "jp": "【高校・現代社会】",
-  "en": "High School: Modern Society"
+  "en": "High School Modern Society"
  },
  {
   "id": "board_113",
   "box": "banner",
   "ptr": "1572CC",
   "jp": "【高校・世界史】",
-  "en": "High School: World History"
+  "en": "High School World History"
  },
  {
   "id": "board_114",
   "box": "banner",
   "ptr": "1572D0",
   "jp": "【高校・日本史】",
-  "en": "High School: Japanese History"
+  "en": "High School Japanese History"
  },
  {
   "id": "board_115",
   "box": "banner",
   "ptr": "1572D4",
   "jp": "【高校・地理】",
-  "en": "High School: Geography"
+  "en": "High School Geography"
  },
  {
   "id": "board_116",
   "box": "banner",
   "ptr": "1572D8",
   "jp": "【高校・政治経済】",
-  "en": "High School: Politics & Economics"
+  "en": "High School Politics & Economics"
  },
  {
   "id": "board_117",
   "box": "banner",
   "ptr": "1572DC",
   "jp": "【高校・保健体育】",
-  "en": "High School: Health & P.E."
+  "en": "High School Health & P.E."
  },
  {
   "id": "board_118",
   "box": "banner",
   "ptr": "1572E0",
   "jp": "【中学校・国語】",
-  "en": "Middle School: Japanese"
+  "en": "Middle School Japanese"
  },
  {
   "id": "board_119",
   "box": "banner",
   "ptr": "1572E4",
   "jp": "【中学校・英語】",
-  "en": "Middle School: English"
+  "en": "Middle School English"
  },
  {
   "id": "board_120",
   "box": "banner",
   "ptr": "1572E8",
   "jp": "【中学校・数学】",
-  "en": "Middle School: Math"
+  "en": "Middle School Math"
  },
  {
   "id": "board_121",
   "box": "banner",
   "ptr": "1572EC",
   "jp": "【中学校・理科】",
-  "en": "Middle School: Science"
+  "en": "Middle School Science"
  },
  {
   "id": "board_122",
   "box": "banner",
   "ptr": "1572F0",
   "jp": "【中学校・社会】",
-  "en": "Middle School: Social Studies"
+  "en": "Middle School Social Studies"
  },
  {
   "id": "board_123",
   "box": "banner",
   "ptr": "1572F4",
   "jp": "【中学校・保健体育】",
-  "en": "Middle School: Health & P.E."
+  "en": "Middle School Health & P.E."
  },
  {
   "id": "board_124",
   "box": "banner",
   "ptr": "1572F8",
   "jp": "【小学校・国語】",
-  "en": "Elementary School: Japanese"
+  "en": "Elementary School Japanese"
  },
  {
   "id": "board_125",
   "box": "banner",
   "ptr": "1572FC",
   "jp": "【小学校・算数】",
-  "en": "Elementary School: Arithmetic"
+  "en": "Elementary School Arithmetic"
  },
  {
   "id": "board_126",
   "box": "banner",
   "ptr": "157300",
   "jp": "【小学校・理科】",
-  "en": "Elementary School: Science"
+  "en": "Elementary School Science"
  },
  {
   "id": "board_127",
   "box": "banner",
   "ptr": "157304",
   "jp": "【小学校・社会】",
-  "en": "Elementary School: Social Studies"
+  "en": "Elementary School Social Studies"
  },
  {
   "id": "board_128",

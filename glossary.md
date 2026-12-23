@@ -105,7 +105,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 達成率 | Progress | | album, scene replay (picture only) | |
 | ＳＤ観賞 | Chibi Viewer | | extras menu (picture only) | |
 | 一回休み、休み | Skip a Turn / Skip | | the tag on the board has room for "Skip"; 休み as a chibi's pose is "Rest" | |
-| そこまで！ | Time's Up! / That's Enough! | | Time's Up! on the board (the turn limit is reached); That's Enough! when the teacher stops a battle | |
+| そこまで！ | Match Over! / That's Enough! | | Match Over! on the board (turn limit, or somebody reaches the target GP); That's Enough! when the teacher stops a battle | |
 | 優待券 | complimentary ticket / complimentary tickets | | for Kisaragi Highland | |
 | 小型衛星 | miniature satellite / mini satellite | | | |
 | パートナー制度 | partner system | | | |

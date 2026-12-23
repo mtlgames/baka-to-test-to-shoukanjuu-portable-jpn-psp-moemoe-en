@@ -28,7 +28,7 @@ DIGITS, YES, NO = 17, 18, 19     # sprites the code uses by number
 PLAYABLE, COMPLETE, MEDIA, CHECKING, DELETE = " is now playable!", " complete.", "storage media", "Checking the ", "Delete the current "
 RETURN, SAVE = ("Return to ", "the title screen?"), "Save the game?"
 FULL, START = "Not enough free space.", "Start the game anyway?"
-STOP = "Stop checking the data?"
+STOP = "Stop checking for data?"
 
 MESSAGES = [
     RETURN, RETURN, ("Return to ", "Extras?"), "Please enter a name.", "Use this name?", "Is this OK?",                        # 0-5
@@ -41,7 +41,7 @@ MESSAGES = [
     "Skip the prologue?",                                                                                                     # 39
     *((n, PLAYABLE) for n in ("Akihisa Yoshii", "Mizuki Himeji", "Minami Shimada", "Yuji Sakamoto", "Hideyoshi Kinoshita",
                               "Kota Tsuchiya", "Shoko Kirishima", "Yuko Kinoshita", "Miharu Shimizu")),                       # 40-48
-    "Start the game over?",                                                                                                   # 49
+    "Start the match over?",                                                                                                  # 49
 ]
 PAUSE = ["Save", "Load", "Options", "Screenshot", "Back to Title", "Back to Extras"]
 # extra lines: [(address of "ori a0, zero, SPRITE", the Japanese sprite, English or None)], [(address of "ori rN, zero, x", old x)], lines
@@ -102,7 +102,7 @@ def messages(b, elf):
 
     def place(k, text, wide=None):
         m, adv = mask(text, "ui.ttf", SIZE)
-        w = wide or int(adv) + 2
+        w = wide or max(int(adv) + 1, np.flatnonzero(m.any(0))[-1] + 1)   # wider shows as a gap between two pieces of a line
         if wide:
             m = np.pad(m, ((0, 0), (round((wide - adv) / 2), 0)))
         for row in sorted(range(15), key=lambda r: min((e - s for s, e in free[r] if e - s >= w), default=9999)):

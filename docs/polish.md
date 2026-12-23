@@ -386,3 +386,43 @@
 - [x] *Not checked:** pixel widths of the suggestions, because the measuring script was denied permission to run. **Left:** D10
 - [x] `s75_070` - がんばらなきゃ！ふぁい、おーっ！, a soft little self-cheer. "Go, fight, win!" sounds like a cheerleading squad, not shy, polite Mizuki. "Do my/our best" also appears in `s75_010` and `s75_072`, and the style reference says to vary 頑張る. Suggested EN: `I must give it my all! I can do it, yeah!` **Left:** D10
 - [x] `s75_058` - その前におまえは補習だ、木下。, which undercuts Yuko's "next time". "There's remedial class before that" is limp for the drill sergeant, and the parallel `s75_054` ("Remedial class comes first!") hits harder. Suggested EN: `Before any of that, remedial class for you, Kinoshita!` **Left:** D10
+- [x] `s36_003` - だったらウチたちとやらない？秀吉を入れたら４人 - Minami says "Hideyoshi" here, then "Kinoshita" at s36_008 and s37_007. She calls him "Kinoshita" in every other chapter that names him. It's a one-off in the JP, but reads as an EN slip - `Then how about playing with us? With you in, Kinoshita, that makes four.`
+- [x] `s33_042` - 同感。秀吉が特定の誰かと付き合うのは気に入らない - "dating one specific person does not sit well with me" is stiff and long for telegraphic Kota, and blunts the gag - `...Agreed. Hideyoshi, going out with one particular person... I do not like it.` **Left:** D10
+- [x] `s33_017` - 皆に貢献するために黒金の腕輪を頼んだと正直に話すのは… - "asked for the Black Gold Bracelet to be of use" misreads as the bracelet being useful. This line sets up the whole misunderstanding, so it should be clear at first read - `(...Hmm. To admit I want the Black Gold Bracelet so as to help everyone... Even with Sister, I fear that is rather embarrassing...)`
+- [x] `s40_046` - そいつがおかしいのは、元からだ - "from the start" can read as the start of this incident, not "always"; also repeats Hideyoshi's "from the very start" (s40_038) - `Leave him be. That guy's always been wrong in the head.` **Left:** D10
+- [x] Checked, all hold: **Left:** D10
+- [x] "Little ring-shaped thing" (s33_019) fits both ring and bracelet, and pays off at s40_028 to s40_035. **Left:** D10
+- [x] Chest mix-up (s38_007 to s38_012) and its callback "what I'm lacking" (s39_007). **Left:** D10
+- [x] "Who cares?" / "I care" (s35_010, s35_011), echoed at s38_020 to s38_022. **Left:** D10
+- [x] "Hideyoshi's mine, and I'm Hideyoshi's" / "Have you not got that muddled?" (s37_010, s37_011). **Left:** D10
+- [x] Extra joints gag (s39_009 to s39_012). **Left:** D10
+- [x] "All is settled" (s40_027), echoed at s40_041. **Left:** D10
+- [x] `s81_078` - これでこの種類の備品は全部アタシの物ね (she now owns all equipment *of this type*) - "the complete equipment set" drops "this type", so it reads as if she owns everything on the board. "Every last one" also has nothing to refer to. - **That completes this set. Every last piece is mine now.**
+- [x] `s81_005` - ちょっと！何の話！？ - the comeback to the "have you grown" jab is a bit literal and mild for Minami's brisk temper. - **Hey! What's that supposed to mean!?** **Left:** D10
+- [x] `s81_039` - 戦死者になったからには補習だぞ - "now you're a casualty, it's..." is clumsy for Nishimura's bark. - **Himeji, you're a casualty now. That means remedial class!** **Left:** D10
+- [x] `s81_043` - お前も強くなれ！補習で鍛えてやる！ - "You get tough too!" is stilted. The echo of Minami's "You really are tough" should stay. - **Then get tough yourself! Remedial class will toughen you up!** **Left:** D10
+- [x] `board_102` - 試験前と同じ点数です (same score as before the exam) - Missed when its siblings were fixed. `board_100` and `board_101` became "The score went down / up" because they also show when a rival takes the exam (`docs/bugs.md:13`), but this one still says "Your score". It will point at the wrong person on a rival's turn, and the three no longer match. The `docs/polish.md:380` entry that suggested this wording is marked "Left: D10", but the later playtest fix overrides that reason. It is shorter than the current text, so it fits. - `The score stayed the same`
+- [x] `board_085` - 備品マス： (label for an equipment square) - The Japanese has a colon, like `board_084` "Area:" and `board_086` "Owner:", but the English drops it. I couldn't tell from the files whether this is deliberate: it uses the wider `tile_name` box, the one for square names, not `tile_label`. Change it only if a value follows it on screen. - `Equipment Square:` **Left:** D10
+- [x] **Split prompts:** `board_073` + `board_049`, `board_058` + `board_059`, and `board_104` + subject + `board_128` read correctly once joined. So do the suffixes `board_050` and `board_054`. **Left:** D10
+- [x] **Cards and effects:** card names suit their effects by list order, and durations, targets and rounding match the Japanese. **Left:** D10
+- [x] **Terms:** equipment, buy out, summon battle, checkpoint, jump square, exam subjects and class names follow the glossary throughout. **Left:** D10
+- [x] **Names:** given names are the same on name plates, board and owner labels. Full names in the scene list use Western order. **Left:** D10
+- [x] **Profiles:** they match the synopsis. **Left:** D10
+- [x] **System messages:** the save, load and install errors are clear, and the two free-space messages keep their difference ("more free space" / "free space"). **Left:** D10
+- [x] **Settled earlier, not raised again:** `name_16` "Both", `card_033` "Principal's Goal", `album_016` "A Widening Daydream", `profile_003` "Shoko adores him". **Left:** D10
+- [x] `s38_005` - 俺もいる。秀吉、見損なった…… (I'm here too; I've lost respect for you) - "I thought better of you" can be read as praise, which blurs the accusation Hideyoshi reacts to in `s38_006`. - suggested EN: `...I am here as well. Hideyoshi, you disappoint me...` **Left:** D10
+- [x] `s81_005` - ちょっと！何の話！？ - "What are we talking about here!?" is wordy; Minami's comeback to the "haven't grown" jab loses snap - `Hey! What's that supposed to mean!?` **Left:** D10
+- [x] `s81_017` - 嫌だと言っても…無理だよね。 - stiff for breezy Akihisa; also repeats the trailing "huh" of his `s81_001` - `I'd say no, but... I'm not getting out of this, am I?` **Left:** D10
+- [x] `s81_059` - 霧島、わかってるな。戦死者は補習だぞ。 - 62 letters, over the 60 chatter limit; catchphrase must stay whole - `You know it, Kirishima. Casualties go to remedial class.` **Left:** D10
+- [x] `s81_078` - これでこの種類の備品は全部アタシの物ね。 - 64 letters, over the limit; says the same thing twice - `Now every piece of this equipment set is mine.` **Left:** D10
+- [x] None new. I left out points already ticked or marked "Left" in `docs/polish.md`: `name_16`, `card_033`, `album_016`, `profile_003`, `board_085`. **Left:** D10
+- [x] *Checked, all hold (316 entries, read to END):** **Left:** D10
+- [x] **Split prompts:** `board_073`+`049`, `board_058`+`059`, `board_104`+subject+`128` read right once joined. So do suffixes `board_050` and `board_054`. **Left:** D10
+- [x] **Exam results:** `board_100` to `102` now match and point at nobody in particular. **Left:** D10
+- [x] **Cards and effects:** by list order, names suit effects; targets, durations, rounding match JP. `effect_033` seems to serve all three Principal cards. **Left:** D10
+- [x] **Terms:** equipment, buy out, summon battle, roulette, lap, checkpoint, jump square, subjects, classes follow glossary. **Left:** D10
+- [x] **Names:** same given names on name plates and board/owner labels. Scene list uses full names, Western order. **Left:** D10
+- [x] **Profiles:** match synopsis. `profile_005` and `profile_007` are mild, per ruling. **Left:** D10
+- [x] **Album titles:** suit the stories they seem to belong to. Order is inferred; pictures not seen. **Left:** D10
+- [x] **System messages:** clear, consistent, `%dKB` intact. "More free space" / "free space" difference kept. **Left:** D10
+- [x] *Not checked:** pixel widths, on-screen look. My one script (looking up limits and notes in `script/eboot.json`) was denied permission. **Left:** D10
