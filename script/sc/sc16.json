@@ -53,7 +53,7 @@
   "box": "story",
   "speaker": "吉井明久",
   "jp": "何でそんなに平然としてるの！？[n]姫路さんが勝ったんだよ！？[n]また料理を作ってくるんだよ！？",
-  "en": "How can you be so calm!? Himeji-san won, you know!? She's going to cook for us again, you know!?"
+  "en": "How can you be so calm!? Himeji-san won! She's going to cook for us again!"
  },
  {
   "id": "s16_008",
@@ -67,7 +67,7 @@
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そうか、１人で全部食べてしまえば[n]残りの３人は食べなくていい。[n]最小限の犠牲で残りの皆を助ける作戦だね。",
-  "en": "Oh, if one person eats it all, the other three don't have to. The plan is to save everyone else with minimal casualties."
+  "en": "Oh, if one person eats it all, the other three don't have to. We save everyone else with one small sacrifice. Good plan."
  },
  {
   "id": "s16_010",
@@ -200,7 +200,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………骨は拾う。",
-  "en": "...I will gather your bones."
+  "en": "...I will see to your remains."
  },
  {
   "id": "s16_029",
@@ -256,7 +256,7 @@
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "そ、それはだめです！[n]ちゃんとした物を食べないと、体に悪いですよ？",
-  "en": "Y-You mustn't do that! It's bad for you if you don't eat proper food, you know?"
+  "en": "Y-You mustn't do that! It's bad for your health not to eat proper food!"
  },
  {
   "id": "s16_037",
@@ -305,7 +305,7 @@
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "もちろん坂本くんたちの分もありますよ。[n]遠慮せずに食べてくださいね。",
-  "en": "Of course, there's some for Sakamoto-kun and the others too. Please don't be shy and eat up."
+  "en": "Of course, there's some for Sakamoto-kun and the others too. Please don't be shy. Eat up!"
  },
  {
   "id": "s16_044",
@@ -382,7 +382,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……承知……向こうで会おう。",
-  "en": "...Understood... We shall meet on the other side."
+  "en": "...Understood... See you on the other side."
  },
  {
   "id": "s16_055",

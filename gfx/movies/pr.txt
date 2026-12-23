@@ -1,0 +1,20 @@
+The trial run of this system will take place on eight stages in all: the new building courtyard, the old building courtyard, the rooftop, the hallway, the sports field, the pool, the server room and the front gate.
+Until now, the Summoner Test War has been a team battle between classes. Under this system, students form groups of four and compete individually for first place within the group.
+With fewer or more than four participants, irregular processing may place a heavy load on the system, so please adjust your numbers. Settle this by discussion.
+Once four people have gathered, the trial run begins. The system lays out squares holding equipment at each location, and participating students move along these squares in turn.
+To reduce the load on the system, the distance you can move at one time is limited. That distance is decided fairly by a roulette.
+Participants are also given virtual currency as they go. If you are lucky enough to stop on a square with equipment, use that currency to buy it.
+Each piece of equipment has a value called "GP", shown by its number of stars, and participants compete on the total GP of the equipment they own. The winner is the first student to reach the target GP set for the stage, or the student with the highest total GP when the time limit runs out.
+The GP of a piece of equipment does not normally change, but owning all the equipment in one area, or collecting equipment of the same kind, may add bonus GP. Be careful: if even one piece is taken from you, the bonus disappears with it.
+If you stop on an equipment square that someone else has already bought, you must pay the usage fee for that equipment. If you have no money, you will have to give up equipment you own, so always keep track of your money.
+When you stop on another student's equipment square, you can also pay the set price to buy the equipment out by force. If you have money to spare, buying out actively leads to victory. Be careful, however: the price of the equipment goes up with every buyout. (The GP does not change even if the price goes up.)
+You can also take another student's equipment by force by winning a battle with the avatar you call up through the Summoner Test System. If you lose the battle, however, you must take a recovery exam as usual, and you cannot act on your next turn.
+If a battle is not settled within a set time, it ends in a draw at that point. This is a measure to keep the trial run moving efficiently. In a draw, no equipment changes hands and both sides have simply used up points.
+As this is also a trial run, the summoning field can be deployed not only on the academy grounds but also, as an experiment, on the stage in front of the gate.
+Battles between avatars use your exam scores, as always. If a battle has lowered your score, you can raise it again by taking a recovery exam. The new score overwrites the old one, however, so a bad result will lower the score you have.
+Recovery exams can be taken at the four checkpoints on each stage. The subject changes every time someone takes an exam, so it is efficient to aim for the moment when your best subject comes up.
+If you complete a lap after passing all four checkpoints, money is added as a lap bonus. Early on, it is a good idea to run efficient laps, build up your money and buy equipment.
+There are also squares where you can draw a card. Some cards can be kept and used whenever you like, and others take effect automatically the moment you draw them. Their effects vary widely, and with luck and good use they can turn the tables.
+There are also squares that make you skip a turn and squares that warp you to a certain place, so your choice of route and your luck with the roulette will be important.
+A student who wins three stages in a row during the trial run will receive a prize from the Principal. Within the bounds of common sense, the winning student is free to decide what it will be. It may be something that benefits the class or something that satisfies a personal desire.
+Make full use of the results of your daily studies, and win the prize you have your eye on.

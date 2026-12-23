@@ -25,7 +25,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ああ。成績と応相談だがね。",
-  "en": "Aye. Depending on your grades, mind you."
+  "en": "That's right. Depending on your results, mind you."
  },
  {
   "id": "s25_004",
@@ -60,14 +60,14 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "そうじゃない！　もう捺印してあるヤツだ。[n]強引に押させられたんだ……！",
-  "en": "Not like that! This one's already been stamped. I was forced to put my seal on it...!"
+  "en": "Not like that! This one's already been stamped. I was forced to do it...!"
  },
  {
   "id": "s25_009",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "そういうことかい。[n]なら、そのまま結婚しちまったらどうさね？",
-  "en": "So that's how it is. Then why not go ahead and get married?"
+  "en": "So that's how it is. Then why not just go ahead and marry the girl, eh?"
  },
  {
   "id": "s25_010",
@@ -95,7 +95,7 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "俺の成績次第なんだろ？　それはわかってる。[n]とにかく約束したぞ？　後で反故にすんなよ？",
-  "en": "Provided my grades are good enough, right? I know. Anyway, that's a promise. Don't go back on it later, got it?"
+  "en": "Provided my results are good enough, right? I know. Anyway, that's a promise. Don't go back on it later, got it?"
  },
  {
   "id": "s25_014",
@@ -109,7 +109,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……と言っていた。",
-  "en": "...Is what they said."
+  "en": "...End of report."
  },
  {
   "id": "s25_016",
@@ -221,7 +221,7 @@
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……とにかく、目的を果たすためなら[n]吉井達と手を組んでもいい。",
-  "en": "...In any case, if it helps me achieve my goal, I am willing to join forces with you, Yoshii."
+  "en": "...In any case, if it helps me achieve my goal, I am willing to join forces with you and Tsuchiya, Yoshii."
  },
  {
   "id": "s25_032",

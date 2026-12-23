@@ -74,7 +74,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……ん？[n]そういえば……心なしかさっきの子の方が[n]華奢だったような……",
-  "en": "...Hm? Come to think of it... I fancy the one before was a bit daintier..."
+  "en": "...Hm? Come to think of it... that girl just now seemed a bit daintier, somehow..."
  },
  {
   "id": "s64_011",
@@ -172,7 +172,7 @@
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "あ、姉上、落ち着くのじゃ！[n]何故両手両足を――ひい！？　後生じゃ！[n]せめて利き手だけは残してあああああああ！",
-  "en": "C-Calm yourself, Sister! Why both my arms and legs-- Eek!? Have mercy! At least spare my good haaaaaaand!"
+  "en": "C-Calm yourself, Sister! Why are you seizing my arms and le-- Eek!? Have mercy! At least spare my good haaaaaaand!"
  },
  {
   "id": "s64_025",
@@ -221,7 +221,7 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "どうするもなにも、バレちまった以上[n]諦めるしかないだろう。",
-  "en": "What do you mean, what? She caught us, so all we can do is give up."
+  "en": "What CAN we do? She caught us. Nothing left but to give up."
  },
  {
   "id": "s64_032",
@@ -249,7 +249,7 @@
   "box": "story",
   "speaker": "吉井明久",
   "jp": "その袋の中身の話だ！",
-  "en": "About what's in that bag!"
+  "en": "What's in that bag, that's what!"
  },
  {
   "id": "s64_036",
@@ -284,14 +284,14 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "あ、いや……その、だめよ。[n]これは絶対に見せられないわ！",
-  "en": "Oh, no... Um, you can't. I absolutely cannot show you this!"
+  "en": "Ah, well... I mean, you can't. I absolutely cannot show you this!"
  },
  {
   "id": "s64_041",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ケチ！[n]食べたいって言ってるわけじゃないのに、[n]見せてくれたっていいじゃないか！",
-  "en": "Stingy! I'm not even asking to eat it! You could at least let us see it!"
+  "en": "Don't be so stingy! I'm not even asking to eat it! You could at least let us see it!"
  },
  {
   "id": "s64_042",

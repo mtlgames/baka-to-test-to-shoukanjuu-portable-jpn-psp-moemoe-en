@@ -46,14 +46,14 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "失礼ね！これからの作[n]戦を考えてるだけよ。",
-  "en": "How rude! I'm just planning my next move!"
+  "en": "Excuse you! I'm just planning my next move!"
  },
  {
   "id": "s78_007",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "雄二か、こんな所で奇[n]遇じゃの。",
-  "en": "Yuji, is it? Fancy meeting you in such a place."
+  "en": "Ah, Yuji. Fancy meeting you in such a place."
  },
  {
   "id": "s78_008",
@@ -88,7 +88,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "霧島か。姉上でなくて[n]ほっとしたのじゃ。",
-  "en": "Kirishima, is it? I'm relieved you are not my sister."
+  "en": "Ah, Kirishima. What a relief that you are not my sister."
  },
  {
   "id": "s78_013",
@@ -116,7 +116,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "何よ…アタシがいちゃ[n]迷惑なわけ？",
-  "en": "What... Is it a problem for you that I'm here?"
+  "en": "What? Is my being here such a nuisance to you?"
  },
  {
   "id": "s78_017",
@@ -263,7 +263,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "吉井、積もる話は補[n]習室で聞いてやる！",
-  "en": "Yoshii, I'll hear your long story in the remedial classroom!"
+  "en": "We'll have a nice long chat in remedial class, Yoshii!"
  },
  {
   "id": "s78_038",
@@ -382,7 +382,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…無念。",
-  "en": "...Regrettable."
+  "en": "...Bitter defeat."
  },
  {
   "id": "s78_055",
@@ -396,7 +396,7 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…残念。",
-  "en": "...Too bad."
+  "en": "...How unfortunate."
  },
  {
   "id": "s78_057",
@@ -417,7 +417,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "姉上に勝った…勝った[n]のじゃーっ！",
-  "en": "I beat my sister... I actually beat heeeer!"
+  "en": "I beat my sister... I have truly beaten heeeer!"
  },
  {
   "id": "s78_060",
@@ -438,7 +438,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "うう…秀吉、覚えてな[n]さい！",
-  "en": "Ooh... You'll pay for this, Hideyoshi!"
+  "en": "Ugh... You'll pay for this, Hideyoshi!"
  },
  {
   "id": "s78_063",
@@ -459,7 +459,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "だが、戦死したのは事[n]実だ。補習ーっ！",
-  "en": "You're still a casualty, and that's a fact! Remedial claaass!"
+  "en": "You're still a casualty, and that's a fact! Remedial class!"
  },
  {
   "id": "s78_066",
@@ -536,7 +536,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "ぬあっ！？今のは少々[n]取り過ぎであろう…",
-  "en": "Nwah!? I daresay that was a little too much to take..."
+  "en": "Nwah!? Surely that fee was a trifle steep..."
  },
  {
   "id": "s78_077",
@@ -557,7 +557,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "なんじゃと！？",
-  "en": "What did you say!?"
+  "en": "Good heavens, how can this be!?"
  },
  {
   "id": "s78_080",
@@ -592,7 +592,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "急がば回れじゃ。しば[n]し休むとするかのう。",
-  "en": "More haste, less speed. I shall rest here a while."
+  "en": "Haste makes waste. I shall rest here a while."
  },
  {
   "id": "s78_085",
@@ -606,7 +606,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "秀吉…アタシに断りも[n]無くまた胸が…",
-  "en": "Hideyoshi... Your chest, again, without asking me first..."
+  "en": "Hideyoshi... You've outgrown me again, and without asking..."
  },
  {
   "id": "s78_087",
@@ -627,7 +627,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "むう、この点数は…普[n]段以上に厳しいのう。",
-  "en": "Hmm, this score... is even harsher than usual."
+  "en": "Hmm, this score... is even more dire than usual."
  },
  {
   "id": "s78_090",

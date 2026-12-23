@@ -1,0 +1,48 @@
+# select: stage/character select (1157_01), result screen (1158_01), summon battle (1161_01). 1157_04: tools/gfx_select.py
+1157_01	136,34,68,18	Akihisa	sel-name	c
+1157_01	136,52,68,18	Mizuki	sel-name	c
+1157_01	136,70,68,18	Minami	sel-name	c
+1157_01	136,88,68,18	Yuji	sel-name	c
+1157_01	136,106,68,18	Hideyoshi	sel-name	c
+1157_01	136,124,68,18	Kota	sel-name	c
+1157_01	136,142,68,18	Shoko	sel-name	c
+1157_01	136,160,68,18	Yuko	sel-name	c
+1157_01	136,178,68,18	Miharu	sel-name	c
+1157_01	380,112,66,10	Start Square	sel-square	l
+1157_01	380,122,66,10	Checkpoint	sel-square	l
+1157_01	380,132,66,10	Jump	sel-square	l
+1157_01	380,142,66,10	Skip a Turn	sel-square	l
+1157_01	380,152,66,10	Card	sel-square	l
+1157_01	380,162,66,10	Forced Move	sel-square	l
+1157_01	412,184,20,20	P	sel-players	c
+1157_01	314,190,46,14	Turns	sel-count	c
+1157_01	314,204,46,14	GP	sel-count	c
+1158_01	0,0,88,22	Akihisa Yoshii	sel-result	c
+1158_01	88,0,88,22	Mizuki Himeji	sel-result	c
+1158_01	176,0,88,22	Minami Shimada	sel-result	c
+1158_01	0,22,88,22	Yuji Sakamoto	sel-result	c
+1158_01	88,22,88,22	Hideyoshi Kinoshita	sel-result	c
+1158_01	176,22,88,22	Kota Tsuchiya	sel-result	c
+1158_01	0,44,88,22	Shoko Kirishima	sel-result	c
+1158_01	88,44,88,22	Yuko Kinoshita	sel-result	c
+1158_01	176,44,88,22	Miharu Shimizu	sel-result	c
+1158_01	264,0,72,18	Akihisa Yoshii	sel-result-small	c
+1158_01	336,0,72,18	Mizuki Himeji	sel-result-small	c
+1158_01	408,0,72,18	Minami Shimada	sel-result-small	c
+1158_01	264,18,72,18	Yuji Sakamoto	sel-result-small	c
+1158_01	336,18,72,18	Hideyoshi Kinoshita	sel-result-small	c
+1158_01	408,18,72,18	Kota Tsuchiya	sel-result-small	c
+1158_01	264,36,72,18	Shoko Kirishima	sel-result-small	c
+1158_01	336,36,72,18	Yuko Kinoshita	sel-result-small	c
+1158_01	408,36,72,18	Miharu Shimizu	sel-result-small	c
+1161_01	134,134,54,24	Dodge!	sel-dodge	c
+1161_01	4,162,52,14	Akihisa	sel-battle-name	c
+1161_01	4,176,52,14	Mizuki	sel-battle-name	c
+1161_01	4,190,52,14	Minami	sel-battle-name	c
+1161_01	4,204,52,14	Yuji	sel-battle-name	c
+1161_01	4,218,52,14	Hideyoshi	sel-battle-name	c
+1161_01	4,232,52,14	Kota	sel-battle-name	c
+1161_01	4,246,52,14	Shoko	sel-battle-name	c
+1161_01	4,260,52,14	Yuko	sel-battle-name	c
+1161_01	4,274,52,14	Miharu	sel-battle-name	c
+1161_01	0,336,158,32	That's Enough!	sel-stop	c

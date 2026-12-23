@@ -95,7 +95,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "それなり、ね。負ける[n]気はしないけど。",
-  "en": "Fair enough. Not that I feel like I'm going to lose."
+  "en": "Not bad, I suppose. I don't see myself losing, though."
  },
  {
   "id": "s80_014",
@@ -256,7 +256,7 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…紙一重だったけど、[n]私の勝ち。",
-  "en": "...It was a close call, but I win."
+  "en": "...It was very close, but I win."
  },
  {
   "id": "s80_037",
@@ -270,7 +270,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "ならば克己せよ！戦死[n]者は補習だ、姫路！",
-  "en": "Then conquer yourself! Casualties go to remedial class, Himeji!"
+  "en": "Surpass yourself! Casualties go to remedial class, Himeji!"
  },
  {
   "id": "s80_039",
@@ -298,7 +298,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "だが、次こそ勝利を！[n]補習だ補習ー！",
-  "en": "But next time, victory! Remedial class! Remedial claaass!"
+  "en": "But next time, victory! Now remedial class! Remedial class!"
  },
  {
   "id": "s80_043",
@@ -354,7 +354,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "ならば実力をつけろ！[n]木下、補習だーっ！",
-  "en": "Then build up your strength! Kinoshita, remedial claaass!"
+  "en": "Then build up your strength! Kinoshita, remedial class!"
  },
  {
   "id": "s80_051",
@@ -375,14 +375,14 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…屈辱は次で晴らす。",
-  "en": "...This disgrace will be avenged next time."
+  "en": "...Humiliating. Will settle the score next time."
  },
  {
   "id": "s80_054",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "しかし、その前に戦死[n]者は補習だー！",
-  "en": "But before that, casualties go to remedial claaass!"
+  "en": "But before that, casualties go to remedial class!"
  },
  {
   "id": "s80_055",
@@ -438,7 +438,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "潔く負けを認めろ！そ[n]して戦死者は補習だ！",
-  "en": "Accept defeat with grace! And casualties go to remedial class!"
+  "en": "Lose with grace! Casualties go to remedial class!"
  },
  {
   "id": "s80_063",
@@ -466,14 +466,14 @@
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "刺激が足りないようだ[n]ね。任せておきな。",
-  "en": "Not enough excitement here, it seems. Leave it to me."
+  "en": "Hmph, looks a bit dull out here. Leave it to me."
  },
  {
   "id": "s80_067",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…何をしたかったの。",
-  "en": "...What was she trying to do."
+  "en": "...What was she trying to do?"
  },
  {
   "id": "s80_068",
@@ -578,14 +578,14 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…何回休みでもいい。[n]雄二と一緒なら。",
-  "en": "...I can skip any number of turns. If I am with Yuji."
+  "en": "...I can skip any number of turns, if I am with Yuji."
  },
  {
   "id": "s80_083",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "俺は一回でも嫌だ！",
-  "en": "I don't want to skip even one!"
+  "en": "Like hell! I don't wanna skip even one!"
  },
  {
   "id": "s80_084",
@@ -613,14 +613,14 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…残念。",
-  "en": "...Too bad."
+  "en": "...That is a shame."
  },
  {
   "id": "s80_088",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…傍若無人過ぎる。",
-  "en": "...That is far too outrageous."
+  "en": "...She does exactly as she pleases. It is too much."
  },
  {
   "id": "s80_089",

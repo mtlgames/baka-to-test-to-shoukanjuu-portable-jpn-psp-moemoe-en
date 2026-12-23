@@ -53,7 +53,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "誰も待っておらぬ。と[n]んだ勘違いじゃ。",
-  "en": "I wait for no one. You are gravely mistaken."
+  "en": "I was waiting for nobody. You are gravely mistaken."
  },
  {
   "id": "s74_008",
@@ -207,7 +207,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "飛んで火に入る夏の虫[n]ってとこかしら。",
-  "en": "Like a moth to the flame, I see."
+  "en": "Like a moth to the flame, aren't you?"
  },
  {
   "id": "s74_030",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい。宜しくお願いし[n]ます。",
-  "en": "Yes, sir. I'll be in your care."
+  "en": "Yes, sir. Thank you for having me."
  },
  {
   "id": "s74_036",
@@ -298,21 +298,21 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習ー！",
-  "en": "Casualties go to remedial claaass!"
+  "en": "Casualties go to remedial class!"
  },
  {
   "id": "s74_043",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "くそっ…こんなところ[n]で時間を食うとは。",
-  "en": "Damn... Can't believe I'm wasting time here."
+  "en": "Damn... Of all the places to get held up."
  },
  {
   "id": "s74_044",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "秀吉、ここの備品はも[n]らったよ！",
-  "en": "Hideyoshi, I'll be taking this equipment!"
+  "en": "Hideyoshi, the equipment here belongs to me now!"
  },
  {
   "id": "s74_045",
@@ -326,7 +326,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習ー！",
-  "en": "Casualties go to remedial claaass!"
+  "en": "Casualties go to remedial class!"
  },
  {
   "id": "s74_047",
@@ -473,7 +473,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "さんざん好きなことを[n]して帰って行ったよ…",
-  "en": "She did whatever she pleased and then went home..."
+  "en": "She did whatever she pleased, and then she just left..."
  },
  {
   "id": "s74_068",
@@ -501,7 +501,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "この勝負も、あと少し[n]で終わりか…",
-  "en": "So this match is almost over too..."
+  "en": "So this match is almost over, huh..."
  },
  {
   "id": "s74_072",
@@ -613,7 +613,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "わ、私も、明久くんと[n]一緒なら…",
-  "en": "I-If I'm with you, Akihisa-kun, then I also..."
+  "en": "I-If I'm with you, Akihisa-kun, I don't mind either..."
  },
  {
   "id": "s74_088",

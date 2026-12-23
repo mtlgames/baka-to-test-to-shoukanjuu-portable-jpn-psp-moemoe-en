@@ -11,7 +11,7 @@
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……残念。",
-  "en": "...Too bad."
+  "en": "...I lost. That is a shame."
  },
  {
   "id": "s63_002",
@@ -46,7 +46,7 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "それはもちろん、イベント限定のビー……",
-  "en": "Why, the event-exclusive B..., of course."
+  "en": "Why, what else but the event-exclusive B..."
  },
  {
   "id": "s63_007",
@@ -207,7 +207,7 @@
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "別に脱ぐのはいいのじゃが……ここでは[n]皆が見ておるからのう。",
-  "en": "I don't mind getting undressed as such, but... everyone is watching here, you know."
+  "en": "I've no objection to undressing, but... here, with everyone watching? That would never do."
  },
  {
   "id": "s63_030",

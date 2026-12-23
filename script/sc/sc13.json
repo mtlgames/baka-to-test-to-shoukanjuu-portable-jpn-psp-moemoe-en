@@ -18,7 +18,7 @@
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……運も実力のうち。[n]今回は負けを認めるけど、次は負けない。",
-  "en": "...Luck is also a skill. I accept defeat this time, but I will not lose the next one."
+  "en": "...Luck is part of skill. I accept defeat this time, but I will not lose the next one."
  },
  {
   "id": "s13_003",
@@ -46,7 +46,7 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "姫路さんに負けるわけにはいかないなんて[n]大口を叩いておいて、結局負けてるじゃないの！",
-  "en": "You talked so big about how you must not lose to Himeji-san, and in the end you lost anyway!"
+  "en": "All that big talk about how you can't lose to Himeji-san, and you went and lost anyway!"
  },
  {
   "id": "s13_007",
@@ -81,7 +81,7 @@
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "霧島さん、[n]坂本くんの所へ行ったのかしら？[n]いいなあ……",
-  "en": "Did Kirishima-san go to see Sakamoto-kun, I wonder? How nice..."
+  "en": "Did Kirishima-san go to see Sakamoto-kun, I wonder? I'm a little jealous..."
  },
  {
   "id": "s13_012",

@@ -17,6 +17,8 @@ import eboot
 import enfont
 import engine
 import gametext
+import gfx
+import sysmsg
 
 # box -> font size, pixels per line (or: of the first line, of the others), lines.
 # Measured in the game with the marker build: docs/boxes.tsv
@@ -195,6 +197,8 @@ def edits(marked=False, override=None, script=None):
             for v in sites:
                 assert x >= 0 and elf[v + gametext.V + 3] == 0x34, f"{v:06x}: not ori rt, zero, x"
                 struct.pack_into("<H", elf, v + gametext.V, x)
+    out |= gfx.edits(elf)
+    out["pr.bin", None] = sysmsg.insert(enfont.insert(disc[build.DATA + "pr.bin"], 14), elf)
     out[build.EBOOT, None] = bytes(elf)
 
     table, text = [], b""
@@ -207,7 +211,6 @@ def edits(marked=False, override=None, script=None):
     lt += struct.pack(f"<{len(table) + 1}I", len(table) // 2, *table) + text
     assert len(lt) <= engine.LT_SIZE - 16, "the EBOOT strings outgrow lt.bin: raise engine.LT_SIZE"
     out["lt.bin", None] = lt.ljust(engine.LT_SIZE, b"\0")
-    out["pr.bin", None] = enfont.insert(disc[build.DATA + "pr.bin"], 14)
     return out
 
 

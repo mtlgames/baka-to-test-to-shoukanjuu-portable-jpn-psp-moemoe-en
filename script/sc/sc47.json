@@ -32,14 +32,14 @@
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "姉上、落ち着くのじゃ！[n]冷静にならんと勝てるものも勝てぬ。",
-  "en": "Calm yourself, Sister! Unless you keep a cool head, you cannot win even what is there to be won."
+  "en": "Calm yourself, Sister! Unless you keep a cool head, you will lose even the matches you ought to win."
  },
  {
   "id": "s47_005",
   "box": "story",
   "speaker": "木下優子",
   "jp": "アタシのどこが冷静じゃないっていうの！",
-  "en": "And just what part of me isn't cool!?"
+  "en": "And just what part of me isn't cool-headed!?"
  },
  {
   "id": "s47_006",
@@ -95,7 +95,7 @@
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "あああ姉上！　耳を貸す必要はないのじゃ！[n]たとえ身体つきがそうであっても、[n]わしが男で姉上が女であることには変わらん！",
-  "en": "S-S-Sister! Pay him no heed! Even if my build is so, it does not change that I am a boy and you are a girl!"
+  "en": "S-S-Sister! Pay him no heed! Even were my figure as he says, I would still be a boy and you a girl!"
  },
  {
   "id": "s47_014",

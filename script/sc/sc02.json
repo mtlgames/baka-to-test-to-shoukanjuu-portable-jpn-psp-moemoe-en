@@ -4,7 +4,7 @@
   "box": "story",
   "speaker": "清水美春",
   "jp": "やりましたわ！[n]Ｆクラスのバカが相手です！[n]この勝負、勝ったも同然です！",
-  "en": "We've done it! Our opponent is an idiot from Class F! This match is as good as won!"
+  "en": "Hooray! My opponent is an idiot from Class F! This match is as good as won!"
  },
  {
   "id": "s02_001",
@@ -39,14 +39,14 @@
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "あう……ご、ごめんなさい。[n]正々堂々戦いましょう。",
-  "en": "Awww... I-I'm sorry. Let's have a fair and square match."
+  "en": "Awww... I-I'm sorry. Let's fight fair and square."
  },
  {
   "id": "s02_006",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そんなこと言わずに手を組もうよ！[n]勝つためにはどんな手段でも使わないと……[n]勝負の世界は厳しいんだよ！？",
-  "en": "Don't say that, let's team up! You've got to use every trick there is to win... The world of competition is harsh, you know!?"
+  "en": "Don't say that, let's team up! You've got to use every trick there is to win... It's a cruel world out there, you know!?"
  },
  {
   "id": "s02_007",
@@ -81,7 +81,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……勝負の世界は厳しい。",
-  "en": "...The world of competition is harsh."
+  "en": "...It is a cruel world out there."
  },
  {
   "id": "s02_012",

@@ -25,7 +25,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "確か２年Ｆクラスの土屋康太だったね？[n]……ふむ、確かに。[n]で、何が欲しいんだい？　言ってみな。",
-  "en": "Kota Tsuchiya from Class 2-F, was it? ...Hm, so they are. Well, what do you want? Out with it."
+  "en": "Kota Tsuchiya from Class 2-F, was it? ...Hm, your results check out. Well, what do you want? Out with it."
  },
  {
   "id": "s48_004",
@@ -67,7 +67,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "バカも休み休み言いな！[n]生徒に衛星をやる学園が[n]どこにあるんだい！？",
-  "en": "Don't talk rubbish! What kind of school hands out satellites to its students!?"
+  "en": "Don't talk nonsense! What kind of school hands out satellites to its students!?"
  },
  {
   "id": "s48_010",
@@ -130,7 +130,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "退学届にサインしな。",
-  "en": "Sign this withdrawal form. You're leaving school."
+  "en": "Sign this school withdrawal form."
  },
  {
   "id": "s48_019",
@@ -235,7 +235,7 @@
   "box": "story",
   "speaker": "吉井明久",
   "jp": "エエエエエエ！？[n]僕だけ仲間外れにしないでよ！！",
-  "en": "Whaaaaaat!? Don't leave me out all on my own!!"
+  "en": "Whaaaaaat!? Don't make me the only one left out!!"
  },
  {
   "id": "s48_034",

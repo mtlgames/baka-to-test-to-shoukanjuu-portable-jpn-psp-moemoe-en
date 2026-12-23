@@ -67,7 +67,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…交渉不許可。今は敵[n]同士。",
-  "en": "...Negotiation denied. We are enemies now."
+  "en": "...Negotiation denied. Enemies for now."
  },
  {
   "id": "s77_010",
@@ -172,7 +172,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "これはわしの物じゃ。[n]絶対に渡さんぞ。",
-  "en": "This belongs to me. I shall never hand it over."
+  "en": "Nay, this is mine! I shall never hand it over."
  },
  {
   "id": "s77_025",
@@ -186,7 +186,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…持ち主は一人だけ。",
-  "en": "...It has only one owner."
+  "en": "...There can be only one owner."
  },
  {
   "id": "s77_027",
@@ -235,7 +235,7 @@
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "明久、やっぱり俺の勝[n]ちだったな。",
-  "en": "Guess I was gonna win all along, Akihisa."
+  "en": "Just like I figured, Akihisa. I win."
  },
  {
   "id": "s77_034",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "しかし、実力は無し！[n]つまりは補習だ！",
-  "en": "But you've got no ability! And that means remedial class!"
+  "en": "Confidence, but no ability! That means remedial class!"
  },
  {
   "id": "s77_036",
@@ -284,7 +284,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい、宜しくお願いし[n]ます。",
-  "en": "Yes, sir. I'll be in your care."
+  "en": "Yes, sir. Thank you for having me."
  },
  {
   "id": "s77_041",
@@ -312,7 +312,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "それも分かってます！[n]はあ…最低…",
-  "en": "I know that, too! Haah... This is the worst..."
+  "en": "I know that, too! Haah... This stinks..."
  },
  {
   "id": "s77_045",
@@ -354,7 +354,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…不覚。だが、すぐに[n]奪い返す。",
-  "en": "...Blunder. But I will soon take it back."
+  "en": "...Careless of me. Will take it back soon."
  },
  {
   "id": "s77_051",
@@ -431,7 +431,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "分かってます！うう…[n]絶対に復讐してやる！",
-  "en": "I know! Ooh... I will have my revenge, just you wait!"
+  "en": "I know! Ugh... I will have my revenge, just you wait!"
  },
  {
   "id": "s77_062",
@@ -445,7 +445,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "わざわざ言わなくても[n]分かってます！",
-  "en": "I know that without you going and saying it!"
+  "en": "I know that! You needn't bother saying it!"
  },
  {
   "id": "s77_064",
@@ -536,7 +536,7 @@
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "俺としたことが…最悪[n]だぜ！",
-  "en": "Me, of all people... This is the worst!"
+  "en": "How'd I let this happen...? Damn it all!"
  },
  {
   "id": "s77_077",
@@ -557,7 +557,7 @@
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "よし、この種類は全て[n]掌握したぜ！",
-  "en": "All right, I've got every one of this type!"
+  "en": "All right, I've got this whole set locked down!"
  },
  {
   "id": "s77_080",

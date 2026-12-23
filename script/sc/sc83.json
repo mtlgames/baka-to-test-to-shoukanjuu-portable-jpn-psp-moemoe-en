@@ -25,7 +25,7 @@
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "備品を交換してみるか[n]ね。",
-  "en": "Let's try swapping some equipment around."
+  "en": "Maybe I'll swap some equipment around."
  },
  {
   "id": "s83_004",
@@ -53,7 +53,7 @@
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "所持金を減らしてみよ[n]うかね。",
-  "en": "Let's try trimming your money a bit."
+  "en": "I think I'll lighten your wallet a bit."
  },
  {
   "id": "s83_008",
@@ -67,7 +67,7 @@
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "ちょっと場所を移動さ[n]せてみるかね。",
-  "en": "Let's try moving you somewhere else."
+  "en": "How about I shift you someplace else?"
  },
  {
   "id": "s83_010",
@@ -95,7 +95,7 @@
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "おや？この備品はもっ[n]と高くすべきだね。",
-  "en": "Oh? This equipment ought to cost a good deal more."
+  "en": "Oho? This equipment ought to cost a good deal more."
  },
  {
   "id": "s83_014",

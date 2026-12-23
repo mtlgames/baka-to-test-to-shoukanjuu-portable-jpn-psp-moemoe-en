@@ -1,0 +1,15 @@
+# title menu: white (selected) and brown labels, sprites 18:4-15. The menu calls the free play mode by the name on its own screen (FREE PLAY)
+1147_01	64,3,180,35	BAKA AND TEST	logo-top	c		64,3,180,69
+1147_01	64,35,180,33	Summon the Beasts	logo-low	c
+1147_01	284,0,92,16	New Game	title	l
+1147_01	284,16,92,16	Continue	title	l
+1147_01	284,32,92,16	Options	title	l
+1147_01	284,48,92,16	Extras	title	l
+1147_01	284,64,92,16	Install	title	l
+1147_01	284,80,92,16	Free Play	title	l
+1147_01	376,0,92,16	New Game	title-brown	l
+1147_01	376,16,92,16	Continue	title-brown	l
+1147_01	376,32,92,16	Options	title-brown	l
+1147_01	376,48,92,16	Extras	title-brown	l
+1147_01	376,64,92,16	Install	title-brown	l
+1147_01	376,80,92,16	Free Play	title-brown	l

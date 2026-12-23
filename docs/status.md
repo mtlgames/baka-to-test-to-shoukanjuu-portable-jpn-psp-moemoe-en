@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). Last build: marker ROM, every scene reached (2026-12-23).
+- **Phase:** 7. Insert, fit, check (graphics drawn; movies and the emulator pass over the pictures left).
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -24,11 +24,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   does each picture set inside an entry: `cpkx.seal()` (`docs/re/containers.md`, `docs/re/graphics.md`). `build.pack()` seals
   whole entries; whoever edits a set inside one seals that set. A stale one is a black screen. Scenario files may grow by
   whole sectors; pictures must keep their sector count (`build.py` asserts both).
-- **Next:** phase 6: glossary, briefs, then batches. For the translators: lines may come unwrapped (the build wraps at spaces);
-  quotes are straight; story 3 lines of 352 px (about 47 letters each), chatter 2 of 216 px (about 36). Tight ones:
-  tile owner 72 px and chatter name plate 70 px (given names), goal 84, yes/no 48. `banner_verb` needs its leading space
-  ("'s turn" excepted); stage texts keep the `[n][n]` after the title; exam scores already read "5000pt".
-- **`tools/batches.py`:** text format and pixel widths are set. Still to set: `HONORIFICS`, `story()` for the story pass (phase 6).
+  - Phase 6, translate: all 3,071 texts, each batch reviewed, all 23 chapters read by a story reviewer
+    (`work/qa/story/`), findings merged; `docs/polish.md` ticked. Fix text with a TSV and `tools/batches.py fix FILE`.
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

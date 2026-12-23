@@ -1,0 +1,77 @@
+# options screen: brown label, its white twin 16 px below (12 for the small ones). Rows are joined from parts: "Message" + "Auto" + "Speed"
+1149_01	0,0,64,16	Message	opt-brown	l
+1149_01	0,16,64,16	Message	opt	l
+1149_01	64,0,64,16	Volume	opt-brown	l
+1149_01	64,16,64,16	Volume	opt	l
+1149_01	128,0,52,16	System	opt-brown	l
+1149_01	128,16,52,16	System	opt	l
+1149_01	180,0,38,16	Voice	opt-brown	l
+1149_01	180,16,38,16	Voice	opt	l
+1149_01	218,0,38,16	Output	opt-brown	l
+1149_01	218,16,38,16	Output	opt	l
+1149_01	0,32,112,16	Installed Data	opt-brown	l
+1149_01	0,48,112,16	Installed Data	opt	l
+1149_01	112,32,54,16	Skip	opt-brown	l
+1149_01	112,48,54,16	Skip	opt	l
+1149_01	166,32,50,16	Speed	opt-brown	l
+1149_01	166,48,50,16	Speed	opt	l
+1149_01	216,32,38,16	Auto	opt-brown	l
+1149_01	216,48,38,16	Auto	opt	l
+# BGM and SE (sprites 12:20,21 are 36 and 24 wide, Volume follows at once): 5 px kept free at the right
+1149_01	0,64,31,16	BGM	opt-brown	l		0,64,36,16
+1149_01	0,80,31,16	BGM	opt	l		0,80,36,16
+1149_01	36,64,19,16	SE	opt-brown	l		36,64,24,16
+1149_01	36,80,19,16	SE	opt	l		36,80,24,16
+# names (voice settings)
+1149_01	60,64,196,32
+1149_01	0,96,256,32
+1149_01	0,128,214,32
+1149_01	60,64,51,16	Akihisa	opt-brown	c
+1149_01	60,80,51,16	Akihisa	opt	c
+1149_01	112,64,51,16	Mizuki	opt-brown	c
+1149_01	112,80,51,16	Mizuki	opt	c
+1149_01	164,64,51,16	Minami	opt-brown	c
+1149_01	164,80,51,16	Minami	opt	c
+1149_01	216,64,40,16	Akira	opt-brown	c
+1149_01	216,80,40,16	Akira	opt	c
+1149_01	0,96,51,16	Yuji	opt-brown	c
+1149_01	0,112,51,16	Yuji	opt	c
+1149_01	52,96,52,16	Hideyoshi	opt-brown	c
+1149_01	52,112,52,16	Hideyoshi	opt	c
+1149_01	104,96,62,16	Principal	opt-brown	c
+1149_01	104,112,62,16	Principal	opt	c
+1149_01	168,96,50,16	Hazuki	opt-brown	c
+1149_01	168,112,50,16	Hazuki	opt	c
+1149_01	218,96,38,16	Other	opt-brown	c
+1149_01	218,112,38,16	Other	opt	c
+1149_01	0,128,51,16	Kota	opt-brown	c
+1149_01	0,144,51,16	Kota	opt	c
+1149_01	52,128,53,16	Shoko	opt-brown	c
+1149_01	52,144,53,16	Shoko	opt	c
+1149_01	106,128,53,16	Yuko	opt-brown	c
+1149_01	106,144,53,16	Yuko	opt	c
+1149_01	160,128,53,16	Miharu	opt-brown	c
+1149_01	160,144,53,16	Miharu	opt	c
+1149_01	0,224,52,16	Nishimura	opt-brown	c
+1149_01	0,240,52,16	Nishimura	opt	c
+# values
+1149_01	48,160,24,12	Slow	opt-small-brown	l
+1149_01	48,172,24,12	Slow	opt-small	l
+1149_01	54,226,40,12	Normal	opt-small-brown	l	12:49	72,160,24,12
+1149_01	54,238,40,12	Normal	opt-small	l		72,172,24,12
+1149_01	96,160,24,12	Fast	opt-small-brown	l
+1149_01	96,172,24,12	Fast	opt-small	l
+1149_01	96,226,42,12	Instant	opt-small-brown	l	12:51	120,160,24,12
+1149_01	96,238,42,12	Instant	opt-small	l		120,172,24,12
+1149_01	144,160,22,12	On	opt-small-brown	l
+1149_01	144,172,22,12	On	opt-small	l
+1149_01	166,160,22,12	Off	opt-small-brown	l
+1149_01	166,172,22,12	Off	opt-small	l
+1149_01	140,226,56,12	Read Text	opt-small-brown	l	12:46	188,160,44,12
+1149_01	140,238,56,12	Read Text	opt-small	l		188,172,44,12
+1149_01	198,226,52,12	All Text	opt-small-brown	l	12:47	116,184,56,12
+1149_01	198,238,52,12	All Text	opt-small	l		116,196,56,12
+1149_01	172,184,46,12	Custom	opt-small-brown	l
+1149_01	172,196,46,12	Custom	opt-small	l
+1149_01	218,184,24,12	None	opt-small-brown	l
+1149_01	218,196,24,12	None	opt-small	l

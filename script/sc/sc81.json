@@ -4,7 +4,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "いいこと？アタシの邪[n]魔をしないでよ？",
-  "en": "Listen up. Don't you dare get in my way, okay?"
+  "en": "Listen up. You'd better not get in my way."
  },
  {
   "id": "s81_001",
@@ -193,7 +193,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "この備品、アタシに譲[n]って欲しいんだけど？",
-  "en": "I'd like you to let me have this equipment, all right?"
+  "en": "I'd like this equipment. You'll let me have it, won't you?"
  },
  {
   "id": "s81_028",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "そして、戦死者は補習[n]に直行だー！",
-  "en": "And casualties go straight to remedial claaass!"
+  "en": "And casualties go straight to remedial class!"
  },
  {
   "id": "s81_036",
@@ -347,14 +347,14 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシに逆らうなんて[n]百年早いのよ！",
-  "en": "You're a hundred years too early to defy me!"
+  "en": "Defy me? Try again in a hundred years!"
  },
  {
   "id": "s81_050",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "双子なのに、なぜここ[n]まで差が出るのじゃ…",
-  "en": "We are twins, so why is the gap this wide...?"
+  "en": "Twins though we be, why is the gap this wide...?"
  },
  {
   "id": "s81_051",
@@ -382,7 +382,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…無念だ。",
-  "en": "...Mortifying."
+  "en": "...Bitter defeat."
  },
  {
   "id": "s81_055",
@@ -417,7 +417,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "霧島、わかってるな。[n]戦死者は補習だぞ。",
-  "en": "You know the rule, Kirishima. Casualties go to remedial class."
+  "en": "Kirishima, you know the rule. Casualties go to remedial class."
  },
  {
   "id": "s81_060",
@@ -599,14 +599,14 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "姉上の小さい胸など決[n]して…ハッ！？",
-  "en": "Sister's small chest is hardly... Gah!?"
+  "en": "I would never look at Sister's small che... Ah!?"
  },
  {
   "id": "s81_086",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "ふうん…秀吉…覚悟は[n]いい？",
-  "en": "Hmm... Hideyoshi... Are you prepared?"
+  "en": "Hmm... Hideyoshi... Any last words?"
  },
  {
   "id": "s81_087",

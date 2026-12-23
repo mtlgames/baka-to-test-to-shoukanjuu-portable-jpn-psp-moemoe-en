@@ -67,7 +67,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "その言葉、そっくりお[n]主に返すぞ。",
-  "en": "I return those very words to you."
+  "en": "I might say the very same to you."
  },
  {
   "id": "s79_010",
@@ -298,7 +298,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "分かってるわよ！うう[n]…悔しいなあ…",
-  "en": "I know that! Ooh... This is so frustrating..."
+  "en": "I know that! Ugh... I hate losing..."
  },
  {
   "id": "s79_043",
@@ -312,7 +312,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あうう…土屋の鬼！悪[n]魔ーっ！",
-  "en": "Awww... Tsuchiya, you monster! You devilll!"
+  "en": "Waaah... Tsuchiya, you monster! You devilll!"
  },
  {
   "id": "s79_045",
@@ -354,7 +354,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "分かっておるわい。う[n]う…悔しいのう。",
-  "en": "I am well aware. Ohh... How vexing."
+  "en": "I am well aware. Ugh... How vexing."
  },
  {
   "id": "s79_051",
@@ -396,7 +396,7 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…すぐに済ませます。",
-  "en": "...I will be done with it soon."
+  "en": "...I will finish it quickly."
  },
  {
   "id": "s79_057",
@@ -410,7 +410,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "分かってるわよ！うる[n]さいわねえ。",
-  "en": "I know that! Would you be quiet?"
+  "en": "I know that! Oh, just shut up!"
  },
  {
   "id": "s79_059",
@@ -452,7 +452,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "うう…お姉さま、助け[n]てくださーい！",
-  "en": "Ooh... Onee-sama, please save meeee!"
+  "en": "Uuugh... Onee-sama, please save meeee!"
  },
  {
   "id": "s79_065",
@@ -522,14 +522,14 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…不覚。このままでは[n]まずい。",
-  "en": "...Blunder. This is getting dangerous."
+  "en": "...Careless of me. This is getting dangerous."
  },
  {
   "id": "s79_075",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…無念。",
-  "en": "...Regrettable."
+  "en": "...Bitter defeat."
  },
  {
   "id": "s79_076",
@@ -550,7 +550,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…特定種確保。",
-  "en": "...Target type secured."
+  "en": "...Full set secured."
  },
  {
   "id": "s79_079",
@@ -564,7 +564,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…おかしい。",
-  "en": "...Suspicious."
+  "en": "...Something is off."
  },
  {
   "id": "s79_081",
@@ -641,13 +641,13 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…しまった。",
-  "en": "...Careless."
+  "en": "...Damn."
  },
  {
   "id": "s79_092",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…しまった。",
-  "en": "...Careless."
+  "en": "...Damn."
  }
 ]

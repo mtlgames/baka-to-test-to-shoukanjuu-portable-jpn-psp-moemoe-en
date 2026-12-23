@@ -221,7 +221,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "いいですよ。後悔させ[n]てあげます！",
-  "en": "Not at all. Miharu will make you regret it!"
+  "en": "Not at all. I shall make you regret it!"
  },
  {
   "id": "s75_032",
@@ -319,7 +319,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "むう…やはり負けてし[n]まったのう。",
-  "en": "Hmm... So I lost after all, alas."
+  "en": "Hmm... Alas, I have lost after all."
  },
  {
   "id": "s75_046",
@@ -382,7 +382,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "その前に補習が先だ。",
-  "en": "Before that, remedial class comes first."
+  "en": "Remedial class comes first!"
  },
  {
   "id": "s75_055",
@@ -403,7 +403,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "やられたわ。でも次は[n]こうは行かないから。",
-  "en": "You got me. But it won't go this way next time."
+  "en": "You got me. But next time won't be so easy."
  },
  {
   "id": "s75_058",
@@ -473,7 +473,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "あ…ようやくお帰りで[n]すか。",
-  "en": "Ah... She's finally going home."
+  "en": "Oh... Are you finally leaving?"
  },
  {
   "id": "s75_068",
@@ -487,7 +487,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "うう…気にしない…気[n]にしない…",
-  "en": "Awww... Don't let it bother me... Don't let it bother me..."
+  "en": "Awww... I won't let it bother me... I won't..."
  },
  {
   "id": "s75_070",
@@ -536,7 +536,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "えへへ、このエリアを[n]独り占めです。",
-  "en": "Hee hee, I have this area all to myself."
+  "en": "Eheheh, I have this area all to myself."
  },
  {
   "id": "s75_077",
@@ -557,7 +557,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ああ、コンプリートし[n]てたのに…",
-  "en": "Awww, and I had the complete set..."
+  "en": "Oh dear, and I had the complete set..."
  },
  {
   "id": "s75_080",
@@ -599,7 +599,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "えへへ…しばらくお話[n]でもしてましょうか。",
-  "en": "Hee hee... Shall we chat for a little while?"
+  "en": "Eheheh... Shall we chat for a little while?"
  },
  {
   "id": "s75_086",
@@ -613,14 +613,14 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ああ…こんな点数初め[n]てかもしれません……",
-  "en": "Oh... This may be the first time I've scored like this..."
+  "en": "Oh no... I don't think I've ever scored this low before..."
  },
  {
   "id": "s75_088",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ええっ…そんな！？",
-  "en": "Whaaat...? Oh, no!?"
+  "en": "Whaaat...? But that's not fair!"
  },
  {
   "id": "s75_089",
@@ -655,7 +655,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "カードを勝手に捨てら[n]れてしまいました…",
-  "en": "My card got thrown away without asking me..."
+  "en": "They threw away my card without even asking me..."
  },
  {
   "id": "s75_094",

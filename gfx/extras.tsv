@@ -1,0 +1,37 @@
+# extras menu: SD観賞 ランキング アルバム サウンド シーン再生, sprites 24:9,10,6,7,8 (red) and the grey copy 72 px to the right
+1152_01	112,0,72,16	Chibi Viewer	extras-menu	c
+1152_01	112,16,72,16	Ranking	extras-menu	c
+1152_01	112,32,72,16	Album	extras-menu	c
+1152_01	112,48,72,16	Sound	extras-menu	c
+1152_01	112,64,72,16	Scene Replay	extras-menu	c
+1152_01	184,0,72,16	Chibi Viewer	extras-menu-grey	c
+1152_01	184,16,72,16	Ranking	extras-menu-grey	c
+1152_01	184,32,72,16	Album	extras-menu-grey	c
+1152_01	184,48,72,16	Sound	extras-menu-grey	c
+1152_01	184,64,72,16	Scene Replay	extras-menu-grey	c
+# chibi viewer: names, 26 px apart (sprite 24:162, the code adds 26*n to u)
+1152_11	0,0,26,16	Akihisa	extras-name	c
+1152_11	26,0,26,16	Mizuki	extras-name	c
+1152_11	52,0,26,16	Minami	extras-name	c
+1152_11	78,0,26,16	Yuji	extras-name	c
+1152_11	104,0,26,16	Hide-\nyoshi	extras-name2	c
+1152_11	130,0,26,16	Kota	extras-name	c
+1152_11	156,0,26,16	Shoko	extras-name	c
+1152_11	182,0,26,16	Yuko	extras-name	c
+1152_11	208,0,26,16	Miharu	extras-name	c
+# poses, 50 px cells (sprite 24:163): 5 in the row at v=16, 3 at v=32
+1152_11	0,16,50,16	Idle	extras-pose	c
+1152_11	50,16,50,16	Walk (front)	extras-pose	c
+1152_11	100,16,50,16	Walk (back)	extras-pose	c
+1152_11	150,16,50,16	Joy	extras-pose	c
+1152_11	200,16,50,16	Shock	extras-pose	c
+1152_11	0,32,50,16	Victory	extras-pose	c
+1152_11	50,32,50,16	Defeat	extras-pose	c
+1152_11	100,32,50,16	Rest	extras-pose	c
+# save and load date (年 月 日, sprites 35:52-54): Y/M/D separators, nothing after the day
+1150_01	223,128,10,10	/	extras-date	c
+1150_01	233,128,10,10	/	extras-date	c
+1150_01	243,128,10,10		extras-date	c
+1151_01	223,128,10,10	/	extras-date	c
+1151_01	233,128,10,10	/	extras-date	c
+1151_01	243,128,10,10		extras-date	c

@@ -100,6 +100,7 @@ def talk(char, slot):
 
 CODE = 0x2000   # bytecode start in a scenario entry (docs/re/script.md)
 TILES = 0x08AEF190
+MESSAGES = 0x08947AE0   # records of the 50 system messages (tools/sysmsg.py)
 EPILOGUE = "088186a0.w"
 MACROS = {"story": story, "unlock": unlock, "board": board, "land": land, "talk": talk}       # name -> function(args) -> route
 
@@ -328,6 +329,13 @@ def view(d, unit, states):
             d.shot(f"story_{int(arg):02d}_{i:03d}.png")
             seen.append(i)
         return len(seen)
+    if kind == "msg":   # the prompt of mode 12 is record 24: it gets the bytes of each other one
+        for i in range(10 * int(arg), 10 * int(arg) + 10):
+            d.load(states["title"])
+            d.write(MESSAGES + 40 * 24, d.r.ws.mem(MESSAGES + 40 * i, 40))
+            d.route("mode:12;300 -", unit)
+            d.shot(f"msg_{i:02d}.png")
+        return 10
     table, n, route = TEXTS[arg] if kind == "text" else (0, 85, "")
     board = kind == "talk" or arg in ("board", "tile", "card", "effect")
     for i in range(n):
@@ -388,7 +396,7 @@ def worker(a):
 
 def regen(a):
     if a.cmd == "view":
-        names = [f"story:{i}" for i in range(74)] + [f"talk:{i}" for i in range(10)] + [f"text:{t}" for t in TEXTS]
+        names = [f"story:{i}" for i in range(74)] + [f"talk:{i}" for i in range(10)] + [f"text:{t}" for t in TEXTS] + [f"msg:{i}" for i in range(5)]
     else:
         names = [r["name"] for r in load_scenes()]
     if a.only:

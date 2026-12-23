@@ -347,7 +347,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…協力したつもりはな[n]い。",
-  "en": "...Do not recall helping."
+  "en": "...Never meant to help."
  },
  {
   "id": "s76_050",
@@ -361,7 +361,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…そのつもりもない…[n]だが、無理か。",
-  "en": "...No plans for that, either... But no way out?"
+  "en": "...Never meant to do that, either... But no way out?"
  },
  {
   "id": "s76_052",
@@ -382,7 +382,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "それもまた実力不足。[n]今すぐ補習だ！",
-  "en": "That's lack of ability too. Remedial class, right now!"
+  "en": "Carelessness is lack of ability too! Remedial class, now!"
  },
  {
   "id": "s76_055",
@@ -410,14 +410,14 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "負け惜しみを言う前に[n]戦死者は補習だー！",
-  "en": "Save the excuses! Casualties go to remedial claaass!"
+  "en": "Save the excuses! Casualties go to remedial class!"
  },
  {
   "id": "s76_059",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "分かってます。はあ…[n]何でこうなるの？",
-  "en": "I'm aware, sir. Sigh... Why does it end up like this?"
+  "en": "I'm aware, sir. Haah... Why does it end up like this?"
  },
  {
   "id": "s76_060",
@@ -459,14 +459,14 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "学園長、どうしたんで[n]すか？",
-  "en": "Principal, what's the matter?"
+  "en": "Principal, what brings you here?"
  },
  {
   "id": "s76_066",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "楽しませてやろうと思[n]ってね…ふふふ。",
-  "en": "I thought I'd show you lot a good time... Heh heh heh."
+  "en": "Thought I'd liven things up for you lot... Heh heh heh."
  },
  {
   "id": "s76_067",
@@ -543,7 +543,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "この備品はコンプリー[n]ト。良い感じね。",
-  "en": "That's the complete set of this equipment. Looking good."
+  "en": "That's the whole set of equipment! Looking good."
  },
  {
   "id": "s76_078",
@@ -564,7 +564,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "うふふふ、今日はツイ[n]てるかも。",
-  "en": "Heh heh heh, maybe I'm lucky today."
+  "en": "Hee hee hee, maybe today's my lucky day."
  },
  {
   "id": "s76_081",

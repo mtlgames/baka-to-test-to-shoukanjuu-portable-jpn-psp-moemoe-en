@@ -3,7 +3,8 @@
     python -X utf8 tools/gfx.py draw [GROUP ...]          # gfx/GROUP.tsv (default: all) -> gfx/out/*.png, from the Japanese originals
     python -X utf8 tools/gfx.py look PIC OUT.png [ZOOM] [x,y,w,h]   # Japanese above English, for one picture
     python -X utf8 tools/gfx.py jp PIC OUT.png            # the original as an indexed PNG
-    python -X utf8 tools/gfx.py check                     # out/ is what the rows draw, every set fits its slot, no text too wide
+    python -X utf8 tools/gfx.py runs PIC [GAP]            # where the ink is: rows, and in each the x ranges more than GAP apart
+    python -X utf8 tools/gfx.py check                   # out/ is what the rows draw, every set fits its slot, no text too wide
 
 Row: picture, rect x,y,w,h, English, style (STYLES), align (l c r, + t m b), sprites, cleared rects.
 - picture: ENTRY_SET, as in work/pics; sprites: TABLE:NUMBER[=x,y,w,h] ..: that sprite now shows this row's rect (or the one given).
@@ -46,7 +47,13 @@ def style(name):
 
 @functools.cache
 def entry(n):
-    return (ROOT / f"work/un/{n:04d}.bin").read_bytes()
+    f = ROOT / f"work/un/{n:04d}.bin"
+    if not f.is_file():   # a fresh clone
+        import build
+        f.parent.mkdir(parents=True, exist_ok=True)
+        for i, b in cpkx.entries(build.disc(build.DATA + "union.cpk")[build.DATA + "union.cpk"]).items():
+            (f.parent / f"{i:04d}.bin").write_bytes(b)
+    return f.read_bytes()
 
 
 @functools.cache
@@ -87,8 +94,9 @@ def text_layer(size, text, st, align):
     if tall > (h - 2 * out) * SS + SS:
         sys.exit(f"{text!r}: {tall / SS + 2 * out:.0f} px tall, the box has {h}")
     m = Image.new("L", (int(wide) + 8 * SS, h * SS), 0)
-    y0 = {"t": out * SS, "b": h * SS - tall - out * SS}.get(align[1:2], (h * SS - tall) / 2)
-    y0 = round(y0 / SS) * SS
+    caps = line + pitch * (len(ls) - 1)   # centred on the capitals, so that labels side by side share a baseline
+    y0 = {"t": out * SS, "b": h * SS - tall - out * SS}.get(align[1:2], (h * SS - caps) / 2)
+    y0 = max(0, min(round(y0 / SS), (h * SS - tall) // SS)) * SS
     d = ImageDraw.Draw(m)
     widest = max(f.getlength(t) for t in ls)
     for i, t in enumerate(ls):
@@ -197,7 +205,8 @@ def draw(groups=None):
 
 
 def save(idx, pal, path):
-    im = Image.fromarray(idx, "P")
+    im = Image.new("P", idx.shape[::-1])
+    im.frombytes(idx.tobytes())
     im.putpalette(pal[:, :3].tobytes())
     im.save(path, transparency=bytes(pal[:, 3]), optimize=False)
 
@@ -226,7 +235,8 @@ def put_set(b, pic, idx):
     raw, strips, k = unpics.swizzle(idx), [], 0
     assert len(raw) == sum(sizes), pic
     for size in sizes:
-        strips.append(struct.pack("<I12x", size) + deflate(raw[k:k + size]))
+        strip = struct.pack("<I12x", size) + deflate(raw[k:k + size])
+        strips.append(strip.ljust(-(-len(strip) // 16) * 16, b"\0"))   # the game reads the size as a word: unaligned = crash at boot
         k += size
     head = 16 * -(-(4 * (len(strips) + 2)) // 16)
     offs = [head]
@@ -281,6 +291,18 @@ def main(argv):
         page.paste(ims[0], (0, 0))
         page.paste(ims[1], (ims[0].width + 4, 0) if side else (0, ims[0].height + 4))
         page.save(argv[2])
+    elif argv[:1] == ["runs"]:
+        idx, pal, _, _ = original(argv[1])
+        gap = int((argv + ["5"])[2]) if len(argv) > 2 else 5
+        ink = pal[idx][..., 3] > 0
+
+        def runs(line, gap):
+            at = np.flatnonzero(line)
+            cut = np.flatnonzero(np.diff(at) > gap) if len(at) else []
+            return [(int(at[a]), int(at[b]) + 1) for a, b in zip([0, *(cut + 1)], [*cut, len(at) - 1])] if len(at) else []
+
+        for y0, y1 in runs(ink.any(1), 1):
+            print(f"y {y0}-{y1}:", " ".join(f"{a}-{b}" for a, b in runs(ink[y0:y1].any(0), gap)))
     elif argv == ["check"]:
         bad = [p for p, idx in draw().items() if not (OUT / f"{p}.png").exists() or (np.array(Image.open(OUT / f"{p}.png")) != idx).any()]
         if bad:

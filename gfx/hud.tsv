@@ -1,0 +1,13 @@
+# equipment kinds (cells of 110x14); 1160_00 and 1160_03 are drawn by tools/gfx_hud.py
+1160_02	0,0,110,14	Desk	hud-equip
+1160_02	110,0,110,14	Chair	hud-equip
+1160_02	0,14,110,14	Locker	hud-equip
+1160_02	110,14,110,14	Blackboard	hud-equip
+1160_02	0,28,110,14	Lectern	hud-equip
+1160_02	110,28,110,14	Cleaning Kit	hud-equip
+1160_02	0,42,110,14	Houseplant	hud-equip
+1160_02	110,42,110,14	Clock	hud-equip
+1160_02	0,56,110,14	Water Cooler	hud-equip
+1160_02	110,56,110,14	Window	hud-equip
+# sprite 16 (the lone "Map" before ON/OFF) was the head of "マップを確認する"; point it at the lone "Map"
+1160_02				c	43:16=412,104,22,10

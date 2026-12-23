@@ -11,7 +11,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "またアンタかい。[n]その前に、成績はどうなんだい？",
-  "en": "You again? First things first, how did you do?"
+  "en": "You again? First things first, what are your results?"
  },
  {
   "id": "s32_002",
@@ -25,7 +25,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ちょっとお待ち。[n]……ほう……確かにね。[n]なかなかやるじゃないか。",
-  "en": "Hold your horses. ...Oh... So you did. Not half bad."
+  "en": "Hold your horses. ...Well, well... So you did. Not half bad."
  },
  {
   "id": "s32_004",
@@ -312,7 +312,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……雄二と霧島の戦力を比べた場合、[n]検討の余地はない。",
-  "en": "...Comparing the fighting strength of Yuji and Kirishima, there is nothing to consider."
+  "en": "...Yuji's fighting strength against Kirishima's. No contest."
  },
  {
   "id": "s32_045",
@@ -354,7 +354,7 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "や、やめっ、それ、あぶっ、あぐぁあああ！！",
-  "en": "S-Stop, that's, abuh, aguaaaaaah!!"
+  "en": "S-Stop, that thing's dang-- Gwaaaaaaah!!"
  },
  {
   "id": "s32_051",

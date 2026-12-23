@@ -914,28 +914,28 @@
   "box": "tile",
   "ptr": "157310",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": "Pass all the types to complete a lap"
+  "en": "Pass all checkpoint types to finish a lap"
  },
  {
   "id": "tile_002",
   "box": "tile",
   "ptr": "157314",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": "Pass all the types to complete a lap"
+  "en": "Pass all checkpoint types to finish a lap"
  },
  {
   "id": "tile_003",
   "box": "tile",
   "ptr": "157318",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": "Pass all the types to complete a lap"
+  "en": "Pass all checkpoint types to finish a lap"
  },
  {
   "id": "tile_004",
   "box": "tile",
   "ptr": "15731C",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": "Pass all the types to complete a lap"
+  "en": "Pass all checkpoint types to finish a lap"
  },
  {
   "id": "tile_005",
@@ -1488,7 +1488,7 @@
   "box": "album",
   "ptr": "15765C",
   "jp": "やりたいことがあるんです",
-  "en": "I've Got Plans"
+  "en": "I Want to Do Something"
  },
  {
   "id": "album_004",
@@ -1530,7 +1530,7 @@
   "box": "album",
   "ptr": "157674",
   "jp": "くいちがう双子",
-  "en": "Twins at Odds"
+  "en": "Twins at Cross-Purposes"
  },
  {
   "id": "album_010",
@@ -1852,7 +1852,7 @@
   "box": "turn_order",
   "ptr": "157734",
   "jp": "○ボタンで順番を決定します[n]",
-  "en": "Press ○ to draw your turn"
+  "en": "Press ○ to set the turn order"
  },
  {
   "id": "profile_000",
@@ -1880,7 +1880,7 @@
   "box": "profile",
   "ptr": "157744",
   "jp": "特に無し[n]２年Ｆクラスの代表で、明久の[n]悪友。成績は良くないがもとも[n]と頭の回転は速い。翔子から一[n]方的に好意を寄せられている。[n]",
-  "en": "Nothing special[n]Class 2-F representative and Akihisa's partner in crime. Poor grades, quick mind. Shoko is after him."
+  "en": "Nothing special[n]Class 2-F representative, Akihisa's partner in crime. Poor grades, quick mind. Shoko adores him."
  },
  {
   "id": "profile_004",
@@ -1908,13 +1908,13 @@
   "box": "profile",
   "ptr": "157754",
   "jp": "ほぼすべて[n]２年Ａクラスで、秀吉の双子の[n]姉。短気で負けず嫌いな性格。[n]実はＢＬ好きな腐女子だが、表[n]向きにはそれを隠している。[n]",
-  "en": "Nearly everything[n]Class 2-A. Hideyoshi's twin sister, a hot-headed sore loser. Hides that she is a boys' love fan."
+  "en": "Nearly everything[n]Class 2-A. Hideyoshi's twin sister. Hot-tempered, hates to lose. Hides that she is a boys' love fan."
  },
  {
   "id": "profile_008",
   "box": "profile",
   "ptr": "157758",
   "jp": "特に無し[n]２年Ｄクラス。美波のことを心[n]から慕っている危険人物で、美[n]波を我が物にするためには手段[n]を選ばない。[n]",
-  "en": "Nothing special[n]Class 2-D. A dangerous girl who adores Minami and will do anything to make her her own."
+  "en": "Nothing special[n]Class 2-D. A dangerous girl who adores Minami and will do anything to make her hers."
  }
 ]
