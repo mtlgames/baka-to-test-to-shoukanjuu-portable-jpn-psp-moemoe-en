@@ -37,7 +37,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     on the PATH) and keeps it in `work/movies/en/`, outside git: it is the game's own footage.
   - Phase 7, insert, fit, check: `tests/test_build.py` proves the build changes only what it should and reads every text back
     from the built disc: no Japanese left in messages, EBOOT strings, system texts or title. Fixed: pink and blue specks in the title's
-    © line and in the P2 and P3 button prompts (`PAL_P2`-`PAL_P4` in `tools/sysmsg.py`).
+    © line and in the P2 and P3 button prompts (`PAL_P2`-`PAL_P4` in `tools/sysmsg.py`). `english.wrap()` balances the lines
+    (as few as fit, broken at the narrowest width that keeps that number; never inside Himeji-san or W-Wait), and the lint
+    judges the wrapped lines. Changing the wrap makes every QA sheet out of date.
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

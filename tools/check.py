@@ -1,4 +1,4 @@
-"""The one-command check (the pre-commit hook runs it): every test in tests/, plus the text lint. Four test files at a time;
+"""The one-command check (the pre-commit hook runs it): every test in tests/, plus the text lint and the box gate. Four steps at a time;
 only what failed is printed in full."""
 import subprocess
 import sys
@@ -18,6 +18,6 @@ def run(step):
 
 tests = sorted((ROOT / "tests").glob("test_*.py"))
 assert tests
-steps = [["tools/batches.py", "check"]] + [["-m", "pytest", "-q", f.relative_to(ROOT).as_posix()] for f in tests]
+steps = [["tools/batches.py", "lint"], ["tools/english.py", "boxes"]] + [["-m", "pytest", "-q", f.relative_to(ROOT).as_posix()] for f in tests]
 with ThreadPoolExecutor(4) as pool:
     sys.exit(int(any(list(pool.map(run, steps)))))

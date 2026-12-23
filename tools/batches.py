@@ -279,7 +279,7 @@ def problems(entry, en, terms):
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
-    return out + width_problems(entry, en) + stub(en, jp)
+    return out + width_problems(entry, en) + stub(english.finish(entry, en), jp)   # script/ is unwrapped: judge the wrapped lines
 
 
 def free(token):
@@ -526,7 +526,7 @@ def fit(text, box=None, key=None):
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
-    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
+    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(english.finish(entry, text) if entry else text)
     print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 

@@ -8,6 +8,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import batches  # noqa: E402
 import build  # noqa: E402
 import cpkx  # noqa: E402
 import eboot  # noqa: E402
@@ -117,10 +118,24 @@ def test_wrap():
     for line in english.wrap("The quick brown fox jumps over the lazy dog, Akihisa-kun, again and again.", 18, 120):
         assert english.width(line, 18) <= 120 and line == line.strip()
     assert english.problems("chatter", "word " * 40) and not english.problems("chatter", "Hi.")
+    assert english.wrap("pitch-black Himeji-san W-Wait 2-F", 18, 1) == ["pitch-", "black", "Himeji-san", "W-Wait", "2-F"]
     # a profile's first line is a field of its own, narrower than the rest
     assert english.wrap("Japanese History[n]Class 2-F.", 14, (108, 168)) == ["Japanese History", "Class 2-F."]
     assert english.problems("profile", "Japanese and World History[n]Hi.")
     assert not english.problems("profile", "Math[n]Class 2-F, and a hopeless one.")
+
+
+def test_no_orphaned_last_word():
+    """Filling each line left "that?" alone on the last one; the lint has to see the lines as the game shows them."""
+    text = "Muttsulini, how come you know a word like that?"
+    filled = english.greedy(text, 18, 352)
+    assert filled[-1] == "that?" and batches.stub("[n]".join(filled))
+    lines = english.wrap(text, 18, 352)
+    assert len(lines) == len(filled) and " ".join(lines) == text and not batches.stub("[n]".join(lines))
+    entry = {"id": "x", "jp": "ム", "box": "story"}
+    assert batches.problems(entry, "Muttsulini, how come you know a word like[n]that?", []) == ["stub last line 'that?'"]
+    # wrapped by the build, not in script/: a last word no wrap can save
+    assert batches.problems(entry, "W" * 24 + " it.", []) == ["stub last line 'it.'"]
 
 
 def test_every_box_is_measured():
