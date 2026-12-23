@@ -28,9 +28,9 @@ options	title	mode:7;200 -	mode==7	options
 options_end	title	mode:7;200 -;tap:up:60	mode==7	options, last row
 options_voice	title	mode:7;200 -;tap:down:15;tap:down:15;tap:down:15;tap:down:15;tap:right:15;tap:right:15;tap:circle:300	mode==7	options: voice per character
 save	title	mode:4:3;300 -	mode==4	save list
-save_done	title	mode:4:3;300 -;tap:circle:120	mode==4	save written
-save_overwrite	title	mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300	mode==4	save list: overwrite prompt
-load_confirm	title	mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300;mode:5;300 -;tap:circle:120	mode==5	load list: load prompt on the save just written
+save_done	title	poke:speed=3;story:5;until:typed==1:600;mode:4:3;300 -;tap:circle:120	mode==4	save written
+save_overwrite	title	poke:speed=3;story:5;until:typed==1:600;mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300	mode==4	save list: overwrite prompt
+load_confirm	title	poke:speed=3;story:5;until:typed==1:600;mode:4:3;300 -;tap:circle:120;tap:left:20;tap:circle:300;mode:5;300 -;tap:circle:120	mode==5	load list: load prompt on the save just written
 free	title	mode:21;300 -	mode==21	free play: number of players
 free_chars	title	mode:21;300 -;tap:circle:60;tap:circle:120	mode==21	free play: character select
 free_map	title	mode:21;300 -;tap:circle:60;tap:circle:120;tap:down;tap:circle:120;tap:circle:120	mode==21	free play: map select
@@ -208,3 +208,22 @@ story_70	title	poke:speed=3;story:70;until:typed==1:1800	mode==3,file==70	scenar
 story_71	title	poke:speed=3;story:71;until:typed==1:1800	mode==3,file==71	scenario file 71, first message
 story_72	title	poke:speed=3;story:72;until:typed==1:1800	mode==3,file==72	scenario file 72, first message
 story_73	title	poke:speed=3;story:73;until:typed==1:1800	mode==3,file==73	scenario file 73, first message
+story_screenshot	title	poke:speed=3;story:5;until:typed==1:600;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	story menu > Screenshot
+prompts	board	poke:turn=9;until:mode==22:900;500 -;poke:08936320.w=0x100076;poke:08936238.w=0x140042;poke:0893623c.w=0x140042;10 -;shot:window;poke:08936320.w=0x1000b8;poke:08936238.w=0x140024;poke:0893623c.w=0x140024;10 -;shot:on;poke:08936320.w=0x1000dc;10 -;shot:off;poke:08936320.w=0x24009a;poke:08936238.w=0x14003c;poke:0893623c.w=0x14003c;10 -	mode==22	result screen with its Next prompt swapped for the prompts seen nowhere else: Window, On, Off (no code found that draws them) and Skip
+board_screenshot	board	tap:up:20;tap:circle:90;tap:up:20;tap:circle:90	mode==19	turn menu > System > Screenshot
+prologue_movie	title	poke:speed=3;story:0;op:ffec;film:330:15	mode!=0	movie of the rules scrolling past (MOV_PR.pmf)
+cg_72	title	poke:speed=3;story:0;bg:72;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	picture 1072 (rules text) as the background
+cg_73	title	poke:speed=3;story:0;bg:73;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	picture 1073 (rules text) as the background
+cg_74	title	poke:speed=3;story:0;bg:74;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	picture 1074 (blackboard) as the background
+cg_83	title	poke:speed=3;story:0;bg:83;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	picture 1083 (book cover) as the background
+cg_91	title	poke:speed=3;story:0;bg:91;20 start;60 -;tap:down:20;tap:down:20;tap:down:20;tap:circle:60	mode==3	picture 1091 (school gate) as the background
+film_start	board	fill:08aef6a4:4:1;land:0;film:260:10	mode==19	start tile, filmed: lap banner
+film_check	board	land:1;film:300:10	mode==19	checkpoint, filmed: Checkpoint Passed! banner
+film_card	board	land:5;film:500:20	mode==19	card tile, filmed: CARD GET!! banner
+film_rest	board	land:6;film:200:10	mode==19	rest tile, filmed: Skip a Turn banner
+film_monopoly	board	own:0;land:10;300 -;tap:circle;film:300:10	mode==19	buying the last tile of an area, filmed: Area Monopolized! banner
+film_lose	board	land:10:1;until:deal==6:900;60 -;tap:down:30;tap:circle:90;poke:08aef69e.h=1;film:1500:20	mode==19	battle against a stronger rival, filmed: LOSE, Recovery Exam banner, exam
+film_win	board	own:1;land:10:1;poke:08aef6c6.h=1;until:deal==6:900;60 -;tap:down:30;tap:circle:90;film:1800:20:circle	mode==19	battle won on a monopolized area, filmed: what the winner gets, Area Monopoly Broken! banner
+subjects	board	subjects	mode==19	the 23 exam subject labels on checkpoint tiles
+stress_board	board	poke:08aef694.w=99999;poke:08aef6bc.w=99999;poke:08aef6e4.w=99999;poke:08aef70c.w=99999;poke:08aef69e.h=9999;poke:08aef6c6.h=9999;poke:08aef6ee.h=9999;poke:08aef716.h=9999;60 -;shot:menu;tap:select;60 -	mode==19	most money and points on the board, then the goal window
+stress_result	board	poke:08aef694.w=99999;poke:08aef6bc.w=99999;poke:08aef6e4.w=99999;poke:08aef70c.w=99999;poke:turn=9;until:mode==22:900;500 -	mode==22	result screen with the most money

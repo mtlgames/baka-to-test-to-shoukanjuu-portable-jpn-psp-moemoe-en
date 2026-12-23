@@ -24,7 +24,7 @@ CALLS = {0x14158: "load_strings", 0x2CEC:"type_glyphs", 0x2D24: "type_glyphs", 0
          0x82814:"story_name", 0x82F18: "story_name",
          0x58470: "chat_name", 0x65110: "entry_string", 0x82308: "entry_string", 0x538A4: "entry_board", 0x538D4: "entry_board",
          0x71D54: "entry_board", 0x3BFB4: "entry_board",
-         0x53F14: "window_longest", 0x54054: "window_row", 0x3E414: "title_cells", 0x54B90: "title_cells", 0x5706C: "title_cells",
+         0x53F14: "window_longest", 0x54054: "window_row", 0x3E414: "title_width", 0x54B90: "title_width", 0x5706C: "title_width",
          0x7534C: "first_row", 0x790B8: "first_row", 0x790DC: "first_row"}
 DEAD_CALLS = [0x2AB4, 0x10528, 0x105B4]   # to freed functions (choices, pop-ups), only from opcodes no script has
 GAME = {"section": 0x889D4, "board_string": 0x534B8, "wrap": 0x82B38, "record": 0x64E00, "record_newline": 0x64DC0,
@@ -50,6 +50,24 @@ WORDS = {   # vaddr: (original instruction, new one)
     0x59B28: (0x340500AC, 0x3405004C), 0x59B2C: (0x341200C0, 0x34120060), 0x59BA4: (0x34050120, 0x34050180),
     0x59C3C: (0x34050072, 0x340500D2), 0x5992C: (0x341300BA, 0x3413005A), 0x59994: (0x3411000A, 0x34110012),
     0x599FC: (0x3404000A, 0x34040012),
+    # title_width() gives pixels: card titles at 146 - width / 2 (was 97 + (7 - cells) * 7), tile names at (126 - width) / 2 + 2
+    0x54C20: (0x34040007, 0x00112042), 0x54C24: (0x00912023, 0x24050092), 0x54C28: (0x000428C0, 0x00A42023), 0x54C2C: (0x00A42023, 0),
+    0x54C30: (0x24840061, 0x24840000),
+    0x570F8: (0x34040007, 0x00122042), 0x570FC: (0x00922023, 0x24050092), 0x57100: (0x000428C0, 0x00A42023), 0x57104: (0x00A42023, 0),
+    0x57108: (0x24840061, 0x24840000),
+    0x3E41C: (0x34040009, 0x3404007E), 0x3E424: (0x00042900, 0), 0x3E428: (0x00A42823, 0), 0x3E42C: (0x00A42023, 0),
+    # window_longest() and window_row() give cells + pixels << 8: frame width, middle and centred rows go by pixels
+    0x53F1C: (0x305700FF, 0x0040B821), 0x53F4C: (0x00002812, 0x00172A02), 0x53FC8: (0x00004012, 0x00174202), 0x54068: (0x00002812, 0x00052A03),
+    # exam score box: "5000pt -> 3720pt" at 50 + (14 - characters) * 4, under the centred first row (was 10 + ... * 7)
+    0x3BC64: (0x000428C0, 0x00042880), 0x3BC68: (0x00A42023, 0x00A02021), 0x3BC78: (0x2484000A, 0x24840032),
+    # save and load: ":wed" 8 px left, where the day sign was
+    0x69210: (0x340500FE, 0x340500F6), 0x69228: (0x34050104, 0x340500FC), 0x69240: (0x3405010A, 0x34050102), 0x69258: (0x34050110, 0x34050108),
+    0x69FD4: (0x340500FE, 0x340500F6), 0x69FFC: (0x34060104, 0x340600FC),
+    # options screen, x of each part of a label ("Message" + "Auto" + "Speed"): sprite, x; then x of Normal, Fast and Instant
+    **{v: (old << 16 | sprite, new << 16 | sprite) for v, sprite, old, new in (
+        (0x13C9BC, 23, 36, 33), (0x13C9C8, 23, 24, 20), (0x13C9E0, 21, 52, 50), (0x13C9E4, 23, 76, 70), (0x13C9F8, 26, 64, 59),
+        (0x13CA04, 27, 64, 59), (0x13CA08, 26, 102, 94), (0x13CA10, 34, 64, 59))},
+    0x13CA6C: (270 << 16 | 49, 264 << 16 | 49), 0x13CA78: (322 << 16 | 50, 321 << 16 | 50), 0x13CA84: (378 << 16 | 51, 370 << 16 | 51),
     # 0x58794: move a0, s0 (glyph); jal chat_glyph; move a1, v0 (font); b to its own cursor + 1; nop
     0x5884C: (0x9224000E, 0x02002025), 0x58850: (0x9225000D, "chat_glyph"), 0x58854: (0x00042200, 0x00402825),
     0x58858: (0x00852021, 0x10000010), 0x5885C: (0x00042900, 0),

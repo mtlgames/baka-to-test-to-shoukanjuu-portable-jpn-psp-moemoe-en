@@ -77,6 +77,7 @@ def test_string_draws_what_the_lint_measures(marked, base):
                 x = 0
                 for c in line:
                     adv, glyph = enfont.sheet(size)[c]
+                    x -= enfont.KERN_J[size] if c == "j" and x else 0
                     want.update({(x + dx, y): v for y, g in enumerate(glyph) for dx, v in enumerate(g) if v})
                     x += adv
                 assert x == english.width(line, size)

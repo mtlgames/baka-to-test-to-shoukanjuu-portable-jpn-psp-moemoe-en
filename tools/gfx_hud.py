@@ -39,7 +39,7 @@ RANK_SPRITE = (112, 168, 12, 12)
 BOXES = [
     ((290, 228, 35, 15), "Subject", "hud10"), ((328, 228, 35, 15), "Question", "hud10"),
 ]
-TAGS = ["Buyout", "Summon", None, "Card", "Skip"]   # sprites 162..166; the third is FREE
+TAGS = ["Buy", "Battle", None, "Card", "Skip"]   # sprites 162..166; the third is FREE
 STAMPS = [
     ((0, 252, 84, 84), "Excellent\\nwork!", "hud-stamp-red"),
     ((86, 252, 78, 80), "Well\\ndone!", "hud-stamp-gold"),
@@ -73,7 +73,7 @@ def hud():
         if text:
             x = 320 + 24 * i
             idx[309:319, x + 2:x + 23] = src[309:319, x + 2:x + 3]
-            put(idx, pal, (x + 1, 308, 23, 12), text, "hud-tag")
+            put(idx, pal, (x + 2, 308, 21, 12), text, "hud-tag")
     rgba = pal[src].astype(int)
     white = int(gfx.to_index(np.ones((1, 1, 4)), pal)[0, 0])
     for (x, y, w, h), text, style in STAMPS:

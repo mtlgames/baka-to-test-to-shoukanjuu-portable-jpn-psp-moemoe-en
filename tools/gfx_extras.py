@@ -17,7 +17,7 @@ def main():
     for pic in ("1152_04", "1152_08"):
         idx, pal = gfx.original(pic)[0].copy(), gfx.original(pic)[1]
         under = np.tile(np.array(CIRCLE) / 255, (H, W, 1))
-        t = gfx.text_layer((W, H), "Completion", st, "c")
+        t = gfx.text_layer((W, H), "Progress", st, "c")
         idx[Y:Y + H, X:X + W] = gfx.to_index(t + under * (1 - t[..., 3:]), pal)
         gfx.save(idx, pal, gfx.OUT / f"{pic}.png")
 

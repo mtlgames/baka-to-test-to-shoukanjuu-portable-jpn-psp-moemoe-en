@@ -102,7 +102,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 婚姻届 | marriage registration | | | |
 | 委任 | Auto Play / play for you | | board menu entry (picture) and its help line | |
 | 得意科目 | Best Subject | | character select (picture only) | |
-| 達成率 | Completion | | album, scene replay (picture only) | |
+| 達成率 | Progress | | album, scene replay (picture only) | |
 | ＳＤ観賞 | Chibi Viewer | | extras menu (picture only) | |
 | 一回休み、休み | Skip a Turn / Skip | | the tag on the board has room for "Skip"; 休み as a chibi's pose is "Rest" | |
 | そこまで！ | Time's Up! / That's Enough! | | Time's Up! on the board (the turn limit is reached); That's Enough! when the teacher stops a battle | |

@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FONTS = {18: ("MPLUSRounded1c-Medium.ttf", 15.5, 14, 5, 92, 0, 0.75),
          14: ("MPLUSRounded1c-Bold.ttf", 12, 11, 4, 56, 0x32000, 0.8)}
 CELL = {18: 20, 14: 14}   # widest glyph a cell holds
+KERN_J = {18: 3, 14: 2}   # the hook of a j goes that far under the letter before it: draw() in vwf.c
 ASCII = "".join(map(chr, range(0x20, 0x7F)))
 # ASCII character -> the character whose cell it takes (JIS X 0208 has all but the straight double quote as a full-width form)
 SPECIAL = {" ": "\u3000", "'": "’", '"': "”", "-": "−", "~": "〜", "\\": "＼", "`": "‘", "$": "＄", "|": "｜"}
@@ -85,7 +86,7 @@ def make():
             # side bearings are cut to a fixed 1 px gap: the font's own fractions of a pixel would round unevenly.
             # A faint last column counts as gap ("fox" fell apart)
             faint = x1 > x0 and max(g.crop((x1 - 1, 0, x1, 64)).tobytes()) / 255 < (1.5 / 3) ** (1 / gamma)
-            adv = min(x1 - x0 + (not faint), size) if c != " " else round(size * 0.24)
+            adv = min(x1 - x0 + (not faint), size) if c != " " else round(size * 0.26)
             x, y = i % 16 * w, i // 16 * (size + 1)
             for dx in range(adv):
                 im.putpixel((x + dx, y), 255)

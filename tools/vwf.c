@@ -10,7 +10,7 @@ typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned int u32;
 
-enum { GLYPHS = 0xD98, NEWLINE = 0xFFFE, END = 0xFFFF, PAREN = 0x29 };
+enum { GLYPHS = 0xD98, NEWLINE = 0xFFFE, END = 0xFFFF, PAREN = 0x29, LETTER_J = 191 };
 
 /* game code and data, addresses in engine.py */
 extern u8 *section(u32 n);                                      /* pr.bin section; 9 = the 14 px font */
@@ -43,7 +43,10 @@ u32 cells(int pen, u32 step) {
 
 /* returns the new pen */
 u32 draw(u32 g, const u8 *font, u8 *dst, u32 pen, u32 colour, u32 stride, u32 size, u32 step) {
-    u32 next = pen + advance(g, font, size, step), cell = 0, x, y;
+    u32 kern = size == 18 ? 3 : 2, next, cell = 0, x, y;
+    if (g == LETTER_J && pen > kern)   /* its hook goes under the letter before it, else "Hime ji" */
+        pen -= kern;
+    next = pen + advance(g, font, size, step);
     if (g >= GLYPHS)
         return next;
     font += g * (size == 18 ? 92 : 56);
@@ -233,7 +236,7 @@ __attribute__((noinline)) u32 window_cells(const u8 *w, u32 entry, int want) {
     }
     if (want < 0 ? most < pen : row == want)
         most = pen;
-    return cells(most, size);
+    return cells(most, size) | most << 8;   /* pixels for the frame and the centring (engine.py) */
 }
 
 /* 0x538FC */
@@ -246,14 +249,14 @@ u32 window_row(const u8 *w, u32 entry, u32 row) {
     return window_cells(w, entry & 0xFF, row & 0xFF);
 }
 
-/* called for 0x534E4 where a board string is centred by its length */
-u32 title_cells(u32 table, u32 index) {
+/* called for 0x534E4 where a board string is centred by its length: pixels, the callers' sums are patched for it (WORDS) */
+u32 title_width(u32 table, u32 index) {
     const u16 *s = board_string(table & 0xFF, index & 0xFFFF);
     const u8 *font = section(9);
     u32 pen = 0;
     for (; *s != END; s++)
         pen += advance(*s, font, 14, 14);
-    return cells(pen, 14);
+    return pen;
 }
 
 /* called for 0x741FC and 0x74248, which count the letters of a profile's or stage's first line to centre it: its cells, as

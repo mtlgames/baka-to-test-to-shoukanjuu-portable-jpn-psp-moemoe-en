@@ -17,7 +17,7 @@ tile_owner	px	0	work/qa/shots/boxes/board_desk.png	scene board_desk; given names
 sell_type	px	0	work/qa/shots/boxes/board_sell.png	scene board_sell, second column
 ask_sell	px	0	work/qa/shots/boxes/board_sell.png	scene board_sell
 ask_raise	px	0	work/qa/shots/boxes/board_raise.png	scene board_raise
-ask_buy	px	0	work/qa/shots/boxes/board_buy.png	scene board_buy; two strings joined, 72 px each
+ask_buy	px	0	work/qa/shots/boxes/board_buy.png	scene board_buy; two strings joined, 74 px each
 ask_exam	px	0	work/qa/shots/boxes/board_exam_1_ask.png	scene board_exam_1
 ask_rent	px	0	work/qa/shots/boxes/board_rent.png	scene board_rent
 ask_card	px	0	work/qa/shots/boxes/card_00_text.png	scene card_00; two strings, one above the other

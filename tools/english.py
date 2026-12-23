@@ -41,7 +41,7 @@ BOX = {
     "sell_type": (14, 84, 1),
     "ask_sell": (14, 340, 1),
     "ask_raise": (14, 180, 1),
-    "ask_buy": (14, 72, 1),
+    "ask_buy": (14, 74, 1),
     "ask_exam": (14, 128, 1),
     "ask_rent": (14, 104, 1),
     "ask_card": (14, 118, 1),
@@ -63,7 +63,7 @@ BOX = {
     "players": (18, 236, 1),
     "end_condition": (18, 226, 1),
     "turn_order": (18, 230, 1),
-    "stage": (14, 168, 7),
+    "stage": (14, (168, 168), 7),  # the title must be one line: the game never draws the text's second
     "profile": (14, (108, 168), 5),
 }
 # Strings the game puts at a fixed x that suited the Japanese: (ids drawn next to each other), the instructions that set x,
@@ -74,14 +74,15 @@ CENTRE = [
     (("board_061",), (0x54DF4,), 240), (("board_058",), (0x54C74,), 204), (("board_059",), (0x54C8C,), 204),
     (("board_074",), (0x4DA58,), 347), (("board_075",), (0x4DA70,), 347), (("board_074",), (0x54CA4,), 306),
     (("board_075",), (0x54CBC,), 306), (("board_083",), (0x54C5C, 0x57134), 303), (("board_085",), (0x3E358,), 65),
+    (("board_100",), (0x3BD9C,), 108), (("board_101",), (0x3BDD8,), 108), (("board_102",), (0x3BDC0,), 108),
     (("end_condition_000",), (0x77624,), 243), (("players_000",), (0x799B0,), 244), (("turn_order_000",), (0x7AD68,), 244),
 ]
 
 
 def width(text, size):
     """Pixels of one line."""
-    w = enfont.widths(size)
-    return sum(w.get(c, size - 2) for c in re.sub(r"\[[^\]]*\]", "", text))
+    w, text = enfont.widths(size), re.sub(r"\[[^\]]*\]", "", text)
+    return sum(w.get(c, size - 2) for c in text) - text[1:].count("j") * enfont.KERN_J[size]
 
 
 def limits(limit, n):
@@ -90,11 +91,12 @@ def limits(limit, n):
     return [first, *[rest] * (n - 1)]
 
 
-def greedy(part, size, limit):
-    """[lines]: broken at spaces (and after a dash or a compound's hyphen, not in Himeji-san, W-Wait or 2-F) so each fits
-    limit; a longer word stays whole."""
+def greedy(part, size, limit, hyphens=True):
+    """[lines]: broken at spaces (and after a dash or, with hyphens, a compound's hyphen, not in Himeji-san, W-Wait or 2-F)
+    so each fits limit; a longer word stays whole."""
     out, line = [], ""
-    for word in re.findall(r"[^ ]+?(?:—|(?<=\w{3})-(?!(?:san|ku+n|chan|sama+|sensei|senpai)\b))(?=\w)|[^ ]+ *| +", part):
+    hyphen = r"|(?<=\w{3})-(?!(?:san|ku+n|chan|sama+|sensei|senpai)\b)" if hyphens else ""
+    for word in re.findall(rf"[^ ]+?(?:—{hyphen})(?=\w)|[^ ]+ *| +", part):
         if line and width((line + word).rstrip(), size) > limit:
             out.append(line.rstrip())
             line = word.lstrip()
@@ -105,14 +107,16 @@ def greedy(part, size, limit):
 
 def wrap(text, size, limit):
     """[lines]: each part between [n] in as few lines as limit allows, broken at the narrowest width that keeps that
-    number, so no last line is a lone word."""
+    number, so no last line is a lone word. "pitch-black" is broken only where that saves a line."""
     if isinstance(limit, tuple):   # the first line is a field of its own
         first, _, rest = text.partition("[n]")
         return [first, *(wrap(rest, size, limit[1]) if rest else [])]
     out = []
     for part in text.split("[n]"):
+        whole = greedy(part, size, limit, False)
         rows = len(greedy(part, size, limit))
-        out += greedy(part, size, bisect.bisect_left(range(limit), True, key=lambda m: len(greedy(part, size, m)) <= rows))
+        hyphens = len(whole) > rows or any(width(s, size) > limit for s in whole)
+        out += greedy(part, size, bisect.bisect_left(range(limit), True, key=lambda m: len(greedy(part, size, m, hyphens)) <= rows), hyphens)
     return out
 
 

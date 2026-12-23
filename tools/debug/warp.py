@@ -19,8 +19,11 @@ scenes.tsv columns: name, base, route, expect, note.
             fill:ADDR:N:V      write byte V N times
             hold:SYM=V         write the value again before every step of up to 10 frames, until hold:off
             shot:LABEL         extra screenshot
-            film:N:EVERY       run N frames, one screenshot every EVERY (movies, credits)
+            film:N:EVERY[:KEY] run N frames, one screenshot every EVERY (movies, credits), tapping KEY before each
             print:SYM          show a RAM value
+            msg:N, bg:N        story: message N next; or picture 1000+N as the background, then message 0
+            op:HEX             story: go on at the first opcode HEX of the scenario (ffec = movie)
+            own:P              board: player P owns every equipment tile
   expect  EXPRs joined with ',': SYM==V, SYM!=V, SYM>=V, SYM<=V. All must hold at the end
 """
 import argparse
@@ -98,11 +101,17 @@ def talk(char, slot):
             f"poke:{0x0893EAF0 + int(slot):08x}.b=100;poke:round=0;poke:turn=0;until:turn==2:900;until:talk==2:600")
 
 
-CODE = 0x2000   # bytecode start in a scenario entry (docs/re/script.md)
+def subjects():
+    """From a turn menu: two checkpoints next to the player, and each of the 23 exam subjects on them."""
+    tiles = ";".join(f"poke:{a:08x}.b=1;poke:{a + 8:08x}.b=1" for a in (TILES + 20 * 4, TILES + 20 * 5))
+    return tiles + "".join(f";poke:08aef08a.b={n};20 -;shot:{n:02d}" for n in range(23))
+
+
+CODE = 0x2000  # bytecode start in a scenario entry (docs/re/script.md)
 TILES = 0x08AEF190
 MESSAGES = 0x08947AE0   # records of the 50 system messages (tools/sysmsg.py)
 EPILOGUE = "088186a0.w"
-MACROS = {"story": story, "unlock": unlock, "board": board, "land": land, "talk": talk}       # name -> function(args) -> route
+MACROS = {"story": story, "unlock": unlock, "board": board, "land": land, "talk": talk, "subjects": subjects}       # name -> function(args) -> route
 
 
 def sym(s):
@@ -211,6 +220,12 @@ class Drive:
             self.shot(f"{name}_{arg}.png")
         elif op == "msg":
             self.message(int(arg))
+        elif op == "bg":
+            self.script(struct.pack("<6H", 0xFF33, 1, int(arg), 0xFF32, 0, 255))
+        elif op == "own":
+            for i in range(44):
+                if self.get(f"{TILES + 20 * i + 8:08x}.b") == 3:
+                    self.put(f"{TILES + 20 * i + 7:08x}.b", int(arg))
         elif op == "op":
             base, code, offs = self.scenario()
             at = [i for i in range(offs[0], len(code) - 1, 2) if code[i:i + 2] == int(arg, 16).to_bytes(2, "little")]
@@ -220,9 +235,11 @@ class Drive:
             self.put("pc", base + at[0])
             self.tap("circle", 10)
         elif op == "film":
-            n, every = map(int, arg.split(":"))
-            for _ in range(0, n, every):
-                self.run(every)
+            n, every, *key = arg.split(":")
+            for _ in range(0, int(n), int(every)):
+                if key:
+                    self.tap(key[0], 4)
+                self.run(int(every))
                 self.shot(f"{name}_f{self.f:06d}.png")
         elif op == "print":
             print(f"  f{self.f} {arg} = {self.get(arg):#x}", flush=True)
@@ -244,12 +261,16 @@ class Drive:
     def message(self, n):
         """From a message that waits for the button: show message N of the same scenario next. The game goes on behind
         the page end (FFFB) it waits at, so message N is copied there: the box is cleared and drawn as always."""
+        self.script(b"", n)
+
+    def script(self, before, n=0):
+        """message(n), with other bytecode run first."""
         base, code, offs = self.scenario()
         self.step("until:typed==1:1200", "")
         end = next(i for i in range(offs[n], len(code), 2) if code[i:i + 2] in (b"\xfb\xff", b"\xfd\xff"))
         pc = self.get("pc")
         here = struct.unpack("<512H", self.r.ws.mem(pc, 1024)).index(0xFFFB)
-        self.write(pc + 2 * here + 2, code[offs[n]:end] + b"\xfb\xff" + b"\xff\xff" * 4)
+        self.write(pc + 2 * here + 2, before + code[offs[n]:end] + b"\xfb\xff" + b"\xff\xff" * 4)
         self.tap("circle", 10)
         self.step("until:typed==1:600", "")
         self.run(4)
@@ -306,7 +327,7 @@ def warp(d, row, states):
 TEXTS = {
     "board": (0x0895B108, 129, "poke:card=0;tap:down:30;tap:circle:60"),
     "tile": (0x0895B30C, 10, "tap:down:20;tap:down:20;tap:circle:60"),
-    "card": (0x0895B334, 34, "poke:card=0;tap:down:30;tap:circle:60"),
+    "card": (0x0895B334, 36,"poke:card=0;tap:down:30;tap:circle:60"),
     "effect": (0x0895B3C4, 34, "poke:card=0;tap:down:30;tap:circle:60"),
     "album": (0x0895B650, 21, "unlock;mode:15;until:omake_step==3:600;60 -;tap:circle:120"),
     "sound": (0x0895B6D8, 11, "unlock;mode:15;until:omake_step==3:600;60 -;tap:right:60;tap:circle:120"),
@@ -318,7 +339,7 @@ TEXTS = {
 
 def view(d, unit, states):
     """Show every string of one unit in the game's own box: story:FILE (0-73), talk:CHAR (0-9), text:TABLE. One screenshot
-    per page. Returns the number of strings."""
+    per page. Returns the script/ ids shown."""
     kind, _, arg = unit.partition(":")
     seen = []
     if kind == "story":
@@ -327,15 +348,16 @@ def view(d, unit, states):
         for i in range(len(d.scenario()[2])):
             d.message(i)
             d.shot(f"story_{int(arg):02d}_{i:03d}.png")
-            seen.append(i)
-        return len(seen)
+            seen.append(f"s{int(arg):02d}_{i:03d}")
+        return seen
     if kind == "msg":   # the prompt of mode 12 is record 24: it gets the bytes of each other one
         for i in range(10 * int(arg), 10 * int(arg) + 10):
             d.load(states["title"])
             d.write(MESSAGES + 40 * 24, d.r.ws.mem(MESSAGES + 40 * i, 40))
             d.route("mode:12;300 -", unit)
             d.shot(f"msg_{i:02d}.png")
-        return 10
+            seen.append(f"msg_{i:02d}")
+        return seen
     table, n, route = TEXTS[arg] if kind == "text" else (0, 85, "")
     board = kind == "talk" or arg in ("board", "tile", "card", "effect")
     for i in range(n):
@@ -345,6 +367,7 @@ def view(d, unit, states):
             d.write(table, ptr * n)
             d.route(route, unit)
             d.shot(f"{arg}_{i:03d}.png")
+            seen.append(f"{arg}_{i:03d}")
         else:
             d.route(talk(arg, i), unit)
             code = struct.unpack("<256H", d.r.ws.mem(d.get("talk_pc"), 512))
@@ -361,8 +384,8 @@ def view(d, unit, states):
                     d.run(10)
                 d.run(4)
                 d.shot(f"talk_{arg}_{i:02d}_{p}.png")
-        seen.append(i)
-    return len(seen)
+            seen += [f"s{74 + int(arg)}_{code[j + 1]:03d}" for j in range(code.index(0xFFFD)) if code[j] == 0xFFF0]
+    return seen
 
 
 def worker(a):
@@ -381,8 +404,9 @@ def worker(a):
             t = time.time()
             try:
                 if ":" in name:
-                    n = view(d, name, states)
-                    print(f"ok\t{name}\t{n} strings, {time.time() - t:.0f} s", flush=True)
+                    seen = view(d, name, states)
+                    Path(a.out, f"shown_{name.replace(':', '_')}.txt").write_text("\n".join(seen) + "\n")   # tools/tour.py cover
+                    print(f"ok\t{name}\t{len(seen)} strings, {time.time() - t:.0f} s", flush=True)
                     continue
                 warp(d, rows[name], states)
                 if a.states:

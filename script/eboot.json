@@ -347,7 +347,7 @@
   "box": "ask_buy",
   "ptr": "1571CC",
   "jp": "を獲得しますか？",
-  "en": "equipment?"
+  "en": " equipment?"
  },
  {
   "id": "board_050",
@@ -1509,7 +1509,7 @@
   "box": "album",
   "ptr": "157668",
   "jp": "楽しみはまた今度",
-  "en": "The Fun Will Have to Wait"
+  "en": "Fun Will Have to Wait"
  },
  {
   "id": "album_007",
@@ -1838,7 +1838,7 @@
   "box": "stage",
   "ptr": "15772C",
   "jp": "？？エリア、？？マス・？型[n][n]ダウンロードしたステージ。[n]詳細はプレイして確かめてね。[n]さて、何が出るやら。[n]適正プレイヤー数：？人[n]",
-  "en": "?? areas, ?? squares, type ?[n][n]A downloaded stage. Play it to find out more. Who knows what you'll get? Recommended players: ?"
+  "en": "? areas, ? squares, type ?[n][n]A downloaded stage. Play it to find out more. Who knows what you'll get? Recommended players: ?"
  },
  {
   "id": "end_condition_000",
@@ -1873,7 +1873,7 @@
   "box": "profile",
   "ptr": "157740",
   "jp": "数学[n]２年Ｆクラスで、ドイツ育ちの[n]帰国子女。勝気な性格だが、女[n]の子らしい一面もある。漢字が[n]読めないため数学以外は苦手。[n]",
-  "en": "Math[n]Class 2-F. Raised in Germany. Feisty, but with a girlish side. Can't read kanji, so math is all she's good at."
+  "en": "Math[n]Class 2-F. Raised in Germany. Feisty, with a girlish side. Can't read kanji, so only good at math."
  },
  {
   "id": "profile_003",
@@ -1894,7 +1894,7 @@
   "box": "profile",
   "ptr": "15774C",
   "jp": "保健体育[n]２年Ｆクラス。ムッツリーニの[n]異名を持つムッツリスケベで、[n]性的好奇心を満たすための努力[n]を厭わない。保健体育が得意。[n]",
-  "en": "Health & P.E.[n]Class 2-F. A closet pervert, hence \"Muttsulini\". Spares no effort to feed his curiosity."
+  "en": "Health & P.E.[n]Class 2-F. A closet pervert, hence \"Muttsulini\". Spares no effort for his curiosity."
  },
  {
   "id": "profile_006",

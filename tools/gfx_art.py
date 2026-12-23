@@ -76,8 +76,8 @@ def overlays():
         (21, 46, "as far as is feasible."),
     ], "ui-bold.ttf", 14.5)
     pages("1103_00", [
-        (67, 128, "This is a work of fiction. It has no connection"),
-        (67, 146, "with any real person or organization."),
+        (87, 128, "This is a work of fiction. It has no connection"),
+        (87, 146,"with any real person or organization."),
     ], "ui.ttf", 14)
     pages("1104_00", [
         (0, 90, "<Notice>"),
