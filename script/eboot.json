@@ -1,903 +1,903 @@
 [
  {
   "id": "board_000",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157108",
   "jp": "スタート地点",
   "en": ""
  },
  {
   "id": "board_001",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "15710C",
   "jp": "チェックポイントＡ",
   "en": ""
  },
  {
   "id": "board_002",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157110",
   "jp": "チェックポイントＢ",
   "en": ""
  },
  {
   "id": "board_003",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157114",
   "jp": "チェックポイントＣ",
   "en": ""
  },
  {
   "id": "board_004",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157118",
   "jp": "チェックポイントＤ",
   "en": ""
  },
  {
   "id": "board_005",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "15711C",
   "jp": "カード",
   "en": ""
  },
  {
   "id": "board_006",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157120",
   "jp": "一回休み",
   "en": ""
  },
  {
   "id": "board_007",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157124",
   "jp": "ジャンプＡ",
   "en": ""
  },
  {
   "id": "board_008",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "157128",
   "jp": "ジャンプＢ",
   "en": ""
  },
  {
   "id": "board_009",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "15712C",
   "jp": "強制移動",
   "en": ""
  },
  {
   "id": "board_010",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157130",
   "jp": "机",
   "en": ""
  },
  {
   "id": "board_011",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157134",
   "jp": "椅子",
   "en": ""
  },
  {
   "id": "board_012",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157138",
   "jp": "ロッカー",
   "en": ""
  },
  {
   "id": "board_013",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "15713C",
   "jp": "黒板",
   "en": ""
  },
  {
   "id": "board_014",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157140",
   "jp": "教卓",
   "en": ""
  },
  {
   "id": "board_015",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157144",
   "jp": "掃除用具",
   "en": ""
  },
  {
   "id": "board_016",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157148",
   "jp": "観葉植物",
   "en": ""
  },
  {
   "id": "board_017",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "15714C",
   "jp": "時計",
   "en": ""
  },
  {
   "id": "board_018",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157150",
   "jp": "給水器",
   "en": ""
  },
  {
   "id": "board_019",
-  "box": "board",
+  "box": "sell_type",
   "ptr": "157154",
   "jp": "窓",
   "en": ""
  },
  {
   "id": "board_020",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "157158",
   "jp": "その他",
   "en": ""
  },
  {
   "id": "board_021",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "15715C",
   "jp": "Ａクラス",
   "en": ""
  },
  {
   "id": "board_022",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "157160",
   "jp": "Ｂクラス",
   "en": ""
  },
  {
   "id": "board_023",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "157164",
   "jp": "Ｃクラス",
   "en": ""
  },
  {
   "id": "board_024",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "157168",
   "jp": "Ｄクラス",
   "en": ""
  },
  {
   "id": "board_025",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "15716C",
   "jp": "Ｅクラス",
   "en": ""
  },
  {
   "id": "board_026",
-  "box": "board",
+  "box": "tile_class",
   "ptr": "157170",
   "jp": "Ｆクラス",
   "en": ""
  },
  {
   "id": "board_027",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157174",
   "jp": "吉井明久",
   "en": ""
  },
  {
   "id": "board_028",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157178",
   "jp": "姫路瑞希",
   "en": ""
  },
  {
   "id": "board_029",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "15717C",
   "jp": "島田美波",
   "en": ""
  },
  {
   "id": "board_030",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157180",
   "jp": "坂本雄二",
   "en": ""
  },
  {
   "id": "board_031",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157184",
   "jp": "木下秀吉",
   "en": ""
  },
  {
   "id": "board_032",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157188",
   "jp": "土屋康太",
   "en": ""
  },
  {
   "id": "board_033",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "15718C",
   "jp": "霧島翔子",
   "en": ""
  },
  {
   "id": "board_034",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157190",
   "jp": "木下優子",
   "en": ""
  },
  {
   "id": "board_035",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157194",
   "jp": "清水美春",
   "en": ""
  },
  {
   "id": "board_036",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "157198",
   "jp": "明久",
   "en": ""
  },
  {
   "id": "board_037",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "15719C",
   "jp": "瑞希",
   "en": ""
  },
  {
   "id": "board_038",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571A0",
   "jp": "美波",
   "en": ""
  },
  {
   "id": "board_039",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571A4",
   "jp": "雄二",
   "en": ""
  },
  {
   "id": "board_040",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571A8",
   "jp": "秀吉",
   "en": ""
  },
  {
   "id": "board_041",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571AC",
   "jp": "康太",
   "en": ""
  },
  {
   "id": "board_042",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571B0",
   "jp": "翔子",
   "en": ""
  },
  {
   "id": "board_043",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571B4",
   "jp": "優子",
   "en": ""
  },
  {
   "id": "board_044",
-  "box": "board",
+  "box": "banner_name",
   "ptr": "1571B8",
   "jp": "美春",
   "en": ""
  },
  {
   "id": "board_045",
-  "box": "board",
+  "box": "banner",
   "ptr": "1571BC",
   "jp": "ＳＴＡＲＴボタンを押すことで解除できます",
   "en": ""
  },
  {
   "id": "board_046",
-  "box": "board",
+  "box": "banner",
   "ptr": "1571C0",
   "jp": "コンピューターに委任します",
   "en": ""
  },
  {
   "id": "board_047",
-  "box": "board",
+  "box": "ask_raise",
   "ptr": "1571C4",
   "jp": "備品の値段を引き上げますか？",
   "en": ""
  },
  {
   "id": "board_048",
-  "box": "board",
+  "box": "unused",
   "ptr": "1571C8",
   "jp": "対象を選んでください",
   "en": ""
  },
  {
   "id": "board_049",
-  "box": "board",
+  "box": "ask_buy",
   "ptr": "1571CC",
   "jp": "を獲得しますか？",
   "en": ""
  },
  {
   "id": "board_050",
-  "box": "board",
+  "box": "banner_verb",
   "ptr": "1571D0",
   "jp": "の番です",
   "en": ""
  },
  {
   "id": "board_051",
-  "box": "board",
+  "box": "unused",
   "ptr": "1571D4",
   "jp": "テスト結果",
   "en": ""
  },
  {
   "id": "board_052",
-  "box": "board",
+  "box": "lap_bonus",
   "ptr": "1571D8",
   "jp": "周回ボーナスゲット！",
   "en": ""
  },
  {
   "id": "board_053",
-  "box": "board",
+  "box": "banner",
   "ptr": "1571DC",
   "jp": "売れるものがありません",
   "en": ""
  },
  {
   "id": "board_054",
-  "box": "board",
+  "box": "banner_verb",
   "ptr": "1571E0",
   "jp": "はお休みです",
   "en": ""
  },
  {
   "id": "board_055",
-  "box": "board",
+  "box": "ask_sell",
   "ptr": "1571E4",
   "jp": "売却する備品を選んでください",
   "en": ""
  },
  {
   "id": "board_056",
-  "box": "board",
+  "box": "ask_exam",
   "ptr": "1571E8",
   "jp": "試験を受けますか？",
   "en": ""
  },
  {
   "id": "board_057",
-  "box": "board",
+  "box": "ask_rent",
   "ptr": "1571EC",
   "jp": "どうしますか？",
   "en": ""
  },
  {
   "id": "board_058",
-  "box": "board",
+  "box": "ask_card",
   "ptr": "1571F0",
   "jp": "このカードを",
   "en": ""
  },
  {
   "id": "board_059",
-  "box": "board",
+  "box": "ask_card",
   "ptr": "1571F4",
   "jp": "使用しますか？",
   "en": ""
  },
  {
   "id": "board_060",
-  "box": "board",
+  "box": "ask_who",
   "ptr": "1571F8",
   "jp": "誰に使用しますか？",
   "en": ""
  },
  {
   "id": "board_061",
-  "box": "board",
+  "box": "ask_where",
   "ptr": "1571FC",
   "jp": "どのマスに使用しますか？",
   "en": ""
  },
  {
   "id": "board_062",
-  "box": "board",
+  "box": "ask_where",
   "ptr": "157200",
   "jp": "どのマスに移動しますか？",
   "en": ""
  },
  {
   "id": "board_063",
-  "box": "board",
+  "box": "unused",
   "ptr": "157204",
   "jp": "所有者",
   "en": ""
  },
  {
   "id": "board_064",
-  "box": "board",
+  "box": "banner",
   "ptr": "157208",
   "jp": "学園長が帰りました",
   "en": ""
  },
  {
   "id": "board_065",
-  "box": "board",
+  "box": "unused",
   "ptr": "15720C",
   "jp": "お金",
   "en": ""
  },
  {
   "id": "board_066",
-  "box": "board",
+  "box": "unused",
   "ptr": "157210",
   "jp": "ターン",
   "en": ""
  },
  {
   "id": "board_067",
-  "box": "board",
+  "box": "unused",
   "ptr": "157214",
   "jp": "ＧＰ",
   "en": ""
  },
  {
   "id": "board_068",
-  "box": "board",
+  "box": "unused",
   "ptr": "157218",
   "jp": "価格",
   "en": ""
  },
  {
   "id": "board_069",
-  "box": "board",
+  "box": "unused",
   "ptr": "15721C",
   "jp": "合計",
   "en": ""
  },
  {
   "id": "board_070",
-  "box": "board",
+  "box": "unused",
   "ptr": "157220",
   "jp": "ステータス",
   "en": ""
  },
  {
   "id": "board_071",
-  "box": "board",
+  "box": "unused",
   "ptr": "157224",
   "jp": "獲得",
   "en": ""
  },
  {
   "id": "board_072",
-  "box": "board",
+  "box": "unused",
   "ptr": "157228",
   "jp": "ステージ",
   "en": ""
  },
  {
   "id": "board_073",
-  "box": "board",
+  "box": "ask_buy",
   "ptr": "15722C",
   "jp": "備品",
   "en": ""
  },
  {
   "id": "board_074",
-  "box": "board",
+  "box": "yes_no",
   "ptr": "157230",
   "jp": "はい",
   "en": ""
  },
  {
   "id": "board_075",
-  "box": "board",
+  "box": "yes_no",
   "ptr": "157234",
   "jp": "いいえ",
   "en": ""
  },
  {
   "id": "board_076",
-  "box": "board",
+  "box": "unused",
   "ptr": "157238",
   "jp": "買収",
   "en": ""
  },
  {
   "id": "board_077",
-  "box": "board",
+  "box": "unused",
   "ptr": "15723C",
   "jp": "バトル",
   "en": ""
  },
  {
   "id": "board_078",
-  "box": "board",
+  "box": "unused",
   "ptr": "157240",
   "jp": "何もしない",
   "en": ""
  },
  {
   "id": "board_079",
-  "box": "board",
+  "box": "unused",
   "ptr": "157244",
   "jp": "ＧＰ合計",
   "en": ""
  },
  {
   "id": "board_080",
-  "box": "board",
+  "box": "unused",
   "ptr": "157248",
   "jp": "現在状況",
   "en": ""
  },
  {
   "id": "board_081",
-  "box": "board",
+  "box": "goal",
   "ptr": "15724C",
   "jp": "目標ＧＰ",
   "en": ""
  },
  {
   "id": "board_082",
-  "box": "board",
+  "box": "goal",
   "ptr": "157250",
   "jp": "制限ターン数",
   "en": ""
  },
  {
   "id": "board_083",
-  "box": "board",
+  "box": "effect_head",
   "ptr": "157254",
   "jp": "効果説明",
   "en": ""
  },
  {
   "id": "board_084",
-  "box": "board",
+  "box": "tile_label",
   "ptr": "157258",
   "jp": "エリア：",
   "en": ""
  },
  {
   "id": "board_085",
-  "box": "board",
+  "box": "tile_name",
   "ptr": "15725C",
   "jp": "備品マス：",
   "en": ""
  },
  {
   "id": "board_086",
-  "box": "board",
+  "box": "tile_label",
   "ptr": "157260",
   "jp": "所有者：",
   "en": ""
  },
  {
   "id": "board_087",
-  "box": "board",
+  "box": "tile_owner",
   "ptr": "157264",
   "jp": "なし",
   "en": ""
  },
  {
   "id": "board_088",
-  "box": "board",
+  "box": "unused",
   "ptr": "157268",
   "jp": "０",
   "en": ""
  },
  {
   "id": "board_089",
-  "box": "board",
+  "box": "unused",
   "ptr": "15726C",
   "jp": "１",
   "en": ""
  },
  {
   "id": "board_090",
-  "box": "board",
+  "box": "unused",
   "ptr": "157270",
   "jp": "２",
   "en": ""
  },
  {
   "id": "board_091",
-  "box": "board",
+  "box": "unused",
   "ptr": "157274",
   "jp": "３",
   "en": ""
  },
  {
   "id": "board_092",
-  "box": "board",
+  "box": "unused",
   "ptr": "157278",
   "jp": "４",
   "en": ""
  },
  {
   "id": "board_093",
-  "box": "board",
+  "box": "unused",
   "ptr": "15727C",
   "jp": "５",
   "en": ""
  },
  {
   "id": "board_094",
-  "box": "board",
+  "box": "unused",
   "ptr": "157280",
   "jp": "６",
   "en": ""
  },
  {
   "id": "board_095",
-  "box": "board",
+  "box": "unused",
   "ptr": "157284",
   "jp": "７",
   "en": ""
  },
  {
   "id": "board_096",
-  "box": "board",
+  "box": "unused",
   "ptr": "157288",
   "jp": "８",
   "en": ""
  },
  {
   "id": "board_097",
-  "box": "board",
+  "box": "unused",
   "ptr": "15728C",
   "jp": "９",
   "en": ""
  },
  {
   "id": "board_098",
-  "box": "board",
+  "box": "unused",
   "ptr": "157290",
   "jp": "／",
   "en": ""
  },
  {
   "id": "board_099",
-  "box": "board",
+  "box": "exam_wait",
   "ptr": "157294",
   "jp": "試験中…",
   "en": ""
  },
  {
   "id": "board_100",
-  "box": "board",
+  "box": "exam_score",
   "ptr": "157298",
   "jp": "試験前より点数が下がりました",
   "en": ""
  },
  {
   "id": "board_101",
-  "box": "board",
+  "box": "exam_score",
   "ptr": "15729C",
   "jp": "試験前より点数が上がりました",
   "en": ""
  },
  {
   "id": "board_102",
-  "box": "board",
+  "box": "exam_score",
   "ptr": "1572A0",
   "jp": "試験前と同じ点数です",
   "en": ""
  },
  {
   "id": "board_103",
-  "box": "board",
+  "box": "unused",
   "ptr": "1572A4",
   "jp": "試験終了",
   "en": ""
  },
  {
   "id": "board_104",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572A8",
   "jp": "試験科目が",
   "en": ""
  },
  {
   "id": "board_105",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572AC",
   "jp": "【高校・国語】",
   "en": ""
  },
  {
   "id": "board_106",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572B0",
   "jp": "【高校・英語】",
   "en": ""
  },
  {
   "id": "board_107",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572B4",
   "jp": "【高校・数学】",
   "en": ""
  },
  {
   "id": "board_108",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572B8",
   "jp": "【高校・古典】",
   "en": ""
  },
  {
   "id": "board_109",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572BC",
   "jp": "【高校・生物】",
   "en": ""
  },
  {
   "id": "board_110",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572C0",
   "jp": "【高校・物理】",
   "en": ""
  },
  {
   "id": "board_111",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572C4",
   "jp": "【高校・化学】",
   "en": ""
  },
  {
   "id": "board_112",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572C8",
   "jp": "【高校・現代社会】",
   "en": ""
  },
  {
   "id": "board_113",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572CC",
   "jp": "【高校・世界史】",
   "en": ""
  },
  {
   "id": "board_114",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572D0",
   "jp": "【高校・日本史】",
   "en": ""
  },
  {
   "id": "board_115",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572D4",
   "jp": "【高校・地理】",
   "en": ""
  },
  {
   "id": "board_116",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572D8",
   "jp": "【高校・政治経済】",
   "en": ""
  },
  {
   "id": "board_117",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572DC",
   "jp": "【高校・保健体育】",
   "en": ""
  },
  {
   "id": "board_118",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572E0",
   "jp": "【中学校・国語】",
   "en": ""
  },
  {
   "id": "board_119",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572E4",
   "jp": "【中学校・英語】",
   "en": ""
  },
  {
   "id": "board_120",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572E8",
   "jp": "【中学校・数学】",
   "en": ""
  },
  {
   "id": "board_121",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572EC",
   "jp": "【中学校・理科】",
   "en": ""
  },
  {
   "id": "board_122",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572F0",
   "jp": "【中学校・社会】",
   "en": ""
  },
  {
   "id": "board_123",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572F4",
   "jp": "【中学校・保健体育】",
   "en": ""
  },
  {
   "id": "board_124",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572F8",
   "jp": "【小学校・国語】",
   "en": ""
  },
  {
   "id": "board_125",
-  "box": "board",
+  "box": "banner",
   "ptr": "1572FC",
   "jp": "【小学校・算数】",
   "en": ""
  },
  {
   "id": "board_126",
-  "box": "board",
+  "box": "banner",
   "ptr": "157300",
   "jp": "【小学校・理科】",
   "en": ""
  },
  {
   "id": "board_127",
-  "box": "board",
+  "box": "banner",
   "ptr": "157304",
   "jp": "【小学校・社会】",
   "en": ""
  },
  {
   "id": "board_128",
-  "box": "board",
+  "box": "banner",
   "ptr": "157308",
   "jp": "になりました",
   "en": ""

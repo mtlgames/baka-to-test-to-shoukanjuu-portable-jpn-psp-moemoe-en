@@ -33,6 +33,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import english
+
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
@@ -138,8 +140,9 @@ def lines(en):
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's width: pixels in its box's font, bytes for the PSP's dialogs."""
+    size = english.BOX.get(entry.get("box"), (0,))[0]
+    return english.width(line, size) if size else len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
 
 
 def width_problems(entry, en):
@@ -149,7 +152,7 @@ def width_problems(entry, en):
         return [f"{size} bytes, over the {entry['max']} byte slot"] if size > entry["max"] else []
     if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         return [f"over the {entry['max']} limit"]
-    return []
+    return [p for box in english.boxes(entry) for p in english.problems(box, en)]
 
 
 def story(synopsis):

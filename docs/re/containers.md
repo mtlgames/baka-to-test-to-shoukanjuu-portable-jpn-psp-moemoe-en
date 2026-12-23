@@ -59,8 +59,8 @@ prologue (verified: RAM dump against the files, savestate `work/states/prologue.
 
 ## Free space
 
-- **Files:** scenario files can grow by whole sectors (table above). 4 KB more in each one works; the load buffer's end is
-  not measured yet (phase 5). Pictures must keep their sector count.
+- **Files:** scenario files can grow by whole sectors (table above). Their load buffer holds
+  0x1B000 bytes (the longest file has 0x5000). `lt.bin` grows with its buffer and load size (`tools/engine.py`). Pictures must keep their sector count.
 - **EBOOT:** no real free block. Zero runs of 512+ bytes are candidates only, to be trap-tested before use: vaddr
   0x157A18 (2,077 bytes), 0x159B45 (2,075), 0x1339FF (1,977), 0x15392E (1,110), 0x15D2B4 (1,058). All are in data.
 - Segment 1 (code + read-only data) is vaddr 0-0x15F2C4 with file size = memory size; segment 2 (data + bss) is

@@ -33,7 +33,7 @@ helps most.
 
 ## Build your own patched ISO
 
-Needs Python 3.12+ (`pip install numpy pycryptodome pyeboot pytest`) and your own dump of the Japanese game (NPJH-50680).
+Needs Python 3.12+ (`pip install numpy pillow pycryptodome pyeboot pytest unicorn ziglang`; ziglang compiles the text code in `tools/vwf.c`) and your own dump of the Japanese game (NPJH-50680).
 
 ```sh
 git clone https://github.com/mtlgames/baka-to-test-to-shoukanjuu-portable-jpn-psp-moemoe-en

@@ -22,8 +22,8 @@ Text is stored as u16 glyph numbers, not Shift-JIS. Both fonts share one glyph o
 - Before that, with one flag set, it swaps punctuation and small kana (n = 1, 2, 0x1B, 0x23 ...) for n = 0xD80-0xD9D:
   the vertical-writing forms of another build of this engine; here those cells are the 24 extra kanji. Guess: unused.
 - Blitters: 0x29580 (18 px), 0x29784 (16 px), 0x29B84 (14 px).
-- The advance per glyph is decided by the callers of 0x29D98: find it in phase 5. Phase-5 entry point for the VWF.
+- The advance per glyph is fixed by the callers (`text-engine.md`).
 
-There are no half-width glyphs and no width table was found in either font. English therefore needs new narrow glyphs
-plus an advance-width patch in the text drawing code (phase 5), or a VWF. Glyph space for them: the 24 + 14 cells above,
-and every kanji cell once the script is English.
+There are no half-width glyphs and no width table in either font. The English build draws proportional glyphs over the
+full-width ASCII cells (`tools/enfont.py`), with the advance in the bits the original leaves empty: byte 90 of an `lt.bin`
+cell, the top 4 bits of byte 3 of a `pr.bin` cell.

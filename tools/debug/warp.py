@@ -245,12 +245,10 @@ class Drive:
         the page end (FFFB) it waits at, so message N is copied there: the box is cleared and drawn as always."""
         base, code, offs = self.scenario()
         self.step("until:typed==1:1200", "")
-        end = code.index(b"\xfb\xff", offs[n])
-        while (end - offs[n]) % 2:
-            end = code.index(b"\xfb\xff", end + 1)
+        end = next(i for i in range(offs[n], len(code), 2) if code[i:i + 2] in (b"\xfb\xff", b"\xfd\xff"))
         pc = self.get("pc")
         here = struct.unpack("<512H", self.r.ws.mem(pc, 1024)).index(0xFFFB)
-        self.write(pc + 2 * here + 2, code[offs[n]:end + 2] + b"\xff\xff" * 4)
+        self.write(pc + 2 * here + 2, code[offs[n]:end] + b"\xfb\xff" + b"\xff\xff" * 4)
         self.tap("circle", 10)
         self.step("until:typed==1:600", "")
         self.run(4)

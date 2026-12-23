@@ -17,6 +17,7 @@ Start with `python -X utf8 tools/cpkx.py recon`, which fills `work/`.
 | `containers.md` | disc files, CPK encryption, entry trailer, `pr.bin`, install copy, free space | verified except where marked |
 | `script.md` | where all text is, scenario format, opcodes, message and entry tables, EBOOT strings and their pointers | text and pointers verified (`tests/test_text.py`); most opcode meanings guessed |
 | `font.md` | glyph order, both fonts, glyph blitter | glyphs verified; code read statically |
+| `text-engine.md` | who draws which text, the English build's proportional text code (`tools/vwf.c`, `tools/engine.py`) | verified in the game with the marker build |
 | `debug.md` | game state in RAM, main modes, board, the debug tool `tools/debug/warp.py` | verified by its scenes |
 | `graphics.md` | picture format, set-offset tables, survey of all Japanese in pictures and movies | verified (static sweep) |
 

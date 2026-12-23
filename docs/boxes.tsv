@@ -1,0 +1,43 @@
+# Every text box: read by the skill's boxes.py (python -X utf8 tools/english.py boxes). Widths and lines are in BOX, tools/english.py.
+# Each shot shows the marker build's line that fills the box to its limit ("|" is its last pixel). The shots are not in git:
+# build.py --marker --out build/marker.iso, then warp.py regen --iso build/marker.iso --only SCENE (scene named in the note).
+# group	wrap	line_max	shot	note
+story	px	0	work/qa/shots/boxes/story_05.png	scene story_05; breaks are stored
+name	px	0	work/qa/shots/boxes/story_log.png	scene story_log: the log's voice icon is what limits it
+chatter	px	0	work/qa/shots/boxes/board_battle.png	scene board_battle; bubble widened by the engine patch
+chatter_name	px	0	work/qa/shots/boxes/chatter_name.png	name plate of board chatter, 14 px; build.py --qa "name_02=Akihisa Yos" is 70 px wide
+banner	px	0	work/qa/shots/boxes/board_auto.png	scene board_auto; frame grows with the text
+banner_name	px	0	work/qa/shots/boxes/turn_start.png	scene turn_start; joined with banner_verb
+banner_verb	px	0	work/qa/shots/boxes/turn_start.png	scene turn_start; joined to banner_name: needs its leading space
+tile_name	px	0	work/qa/shots/boxes/board_tile.png	scene board_tile
+tile	px	0	work/qa/shots/boxes/board_tile.png	scene board_tile
+tile_label	px	0	work/qa/shots/boxes/board_desk.png	scene board_desk; the value starts 58 px in
+tile_class	px	0	work/qa/shots/boxes/board_desk.png	scene board_desk; also first column of the sell list (board_sell)
+tile_owner	px	0	work/qa/shots/boxes/board_desk.png	scene board_desk; given names only fit
+sell_type	px	0	work/qa/shots/boxes/board_sell.png	scene board_sell, second column
+ask_sell	px	0	work/qa/shots/boxes/board_sell.png	scene board_sell
+ask_raise	px	0	work/qa/shots/boxes/board_raise.png	scene board_raise
+ask_buy	px	0	work/qa/shots/boxes/board_buy.png	scene board_buy; two strings joined, 72 px each
+ask_exam	px	0	work/qa/shots/boxes/board_exam_1_ask.png	scene board_exam_1
+ask_rent	px	0	work/qa/shots/boxes/board_rent.png	scene board_rent
+ask_card	px	0	work/qa/shots/boxes/card_00_text.png	scene card_00; two strings, one above the other
+ask_who	px	0	work/qa/shots/boxes/card_00_target.png	scene card_00
+ask_where	px	0	work/qa/shots/boxes/card_18_target.png	scene card_18
+yes_no	px	0	work/qa/shots/boxes/board_exam_1_ask.png	scenes board_exam_1, card_00
+lap_bonus	px	0	work/qa/shots/boxes/board_start.png	scene board_start
+goal	px	0	work/qa/shots/boxes/match_goal.png	scene match_goal; the number starts right behind it
+exam_wait	px	0	work/qa/shots/boxes/exam_wait.png	scene board_exam_1, first film shot
+exam_score	px	0	work/qa/shots/boxes/exam_score.png	scene board_exam_1, fifth film shot
+card	px	0	work/qa/shots/boxes/card_00_text.png	scene card_00
+effect_head	px	0	work/qa/shots/boxes/card_00_text.png	scene card_00
+effect	px	0	work/qa/shots/boxes/card_00_text.png	scene card_00; 4 lines, the Japanese has 3
+unused	px	0	work/qa/shots/boxes/unused.png	no code draws these; shown with warp.py view --only text:board
+album	px	0	work/qa/shots/boxes/extras_album.png	scene extras_album; 12 cells drawn
+scene	px	0	work/qa/shots/boxes/extras_scene.png	scene extras_scene; 12 cells drawn
+sound	px	0	work/qa/shots/boxes/extras_sound.png	scene extras_sound; longer ones scroll in the bar below
+players	px	0	work/qa/shots/boxes/free.png	scene free
+end_condition	px	0	work/qa/shots/boxes/free_rules.png	scene free_rules
+turn_order	px	0	work/qa/shots/boxes/turn_order.png	scene turn_order
+stage	px	0	work/qa/shots/boxes/free_map.png	scene free_map; title, an undrawn line, 5 lines
+profile	px	0	work/qa/shots/boxes/profile_0.png	scene profile_0; subject 108 px, then 4 lines of 168
+system	px	0	work/qa/shots/boxes/delete.png	scene delete; the PSP's dialogs wrap by themselves, the limit is bytes (max in system.json)

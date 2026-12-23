@@ -98,6 +98,11 @@ board_rest	board	land:6;60 -;shot:a;140 -	mode==19	rest tile
 board_jump	board	land:7;30 -;shot:a;260 -	mode==19	jump tile
 board_force	board	land:9;30 -;shot:a;60 -;shot:b;tap:circle:60	mode==19	forced move tile
 board_buy	board	land:10;150 -	mode==19	free equipment tile: buy prompt
+board_raise	board	land:10:0;300 -	mode==19	your own tile: raise the price prompt
+board_sell	board	poke:08aef230.b=10;poke:08aef237.b=0;poke:08aef238.b=3;fill:08aef694:4:0;land:10:1;600 -;tap:circle:60;200 -	mode==19	a rival's tile without money: list of tiles to sell
+board_desk	board	poke:08aef1a4.b=10;poke:08aef1ab.b=1;poke:08aef1ac.b=3;tap:down:20;tap:down:20;tap:circle:60	mode==19	map check on an equipment tile: class and owner
+turn_start	board	poke:round=0;poke:turn=0;40 -	mode==19	"NAME's turn" banner
+match_goal	title	poke:flow=6;poke:char=0;poke:match=0;mode:17;until:mode==19:900;until:board==3:900;60 -	mode==19	match start: the goal window
 board_rent	board	land:10:1;until:deal==6:900;60 -	mode==19,deal==6	a rival's tile: pay or battle prompt
 board_battle	board	land:10:1;until:deal==6:900;60 -;tap:down:30;tap:circle:90;shot:vs;until:deal==13:900:circle;900 -;shot:a;500 -;shot:b;400 -	mode==19	summon battle
 board_result	board	poke:turn=9;60 -;shot:end;until:mode==22:900;300 -	mode==22	match end: result screen

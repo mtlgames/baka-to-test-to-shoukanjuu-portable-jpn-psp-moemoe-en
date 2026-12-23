@@ -1,9 +1,12 @@
 """Build build/bakatest_en.iso from the clean dump. Refuses any dump that isn't the one in rom.sha1.
 
-    python -X utf8 tools/build.py
+    python -X utf8 tools/build.py                       # the English of script/, Japanese where it has none
+    python -X utf8 tools/build.py --marker              # build/marker.iso: "[id] filler" in every line without English
+    python -X utf8 tools/build.py --qa s05_003="Text"   # build/qa.iso: one line replaced, to try a text in the game
 
 Every container is unpacked and packed again, edited or not: with no edits the image is the original, byte for byte
 (tests/test_identity.py)."""
+import argparse
 from pathlib import Path
 
 import check_rom
@@ -33,9 +36,15 @@ def disc(*paths):
 
 
 def pack(edits):
-    """{disc path: new bytes}. edits: {(file, id): bytes}, id None for lt.bin and pr.bin; checksums are redone here."""
+    """{disc path: new bytes}. edits: {(file, id): bytes}, id None for whole files: lt.bin, pr.bin, EBOOT (the decrypted
+    ELF) and other disc paths; checksums and the signature are redone here."""
     old = disc(*(DATA + n for n in ("sc.cpk", "union.cpk", "lt.bin", "pr.bin")), DNS, EBOOT)
     new, used = {}, set()
+    for path, i in edits:
+        if path[0] == "/":
+            used.add((path, i))
+            if path != EBOOT:
+                new[path] = edits[path, i]
 
     def take(name, i, orig):
         used.add((name, i))
@@ -43,15 +52,18 @@ def pack(edits):
 
     for name in ("lt.bin", "pr.bin"):
         new[DATA + name] = cpkx.seal(take(name, None, old[DATA + name]))
-        # shortcut: these stay the original size, lift it once their load buffers are measured (phase 5)
-        assert len(new[DATA + name]) == len(old[DATA + name]), name
+        # the EBOOT holds their load sizes: engine.py raises lt.bin's
+        assert len(new[DATA + name]) == len(old[DATA + name]) or name == "lt.bin" and (EBOOT, None) in edits, name
     sc = {i: cpkx.seal(take("sc.cpk", i, b)) for i, b in cpkx.entries(old[DATA + "sc.cpk"]).items()}
     new[DATA + "sc.cpk"] = cpkx.rebuild(old[DATA + "sc.cpk"], sc)
     elf = eboot.decrypt(old[EBOOT])
-    patched = eboot.scenarios(elf, [len(b) for b in sc.values()])
+    patched = eboot.scenarios(edits.get((EBOOT, None), elf), [len(b) for b in sc.values()])
     if patched != elf:   # an unedited EBOOT stays Sony's: signing again gives other bytes
         new[EBOOT] = eboot.sign(patched)
 
+    if edits and not any(name == "union.cpk" for name, _ in edits):   # slow, and the image has the original already
+        assert set(edits) <= used, f"no such file: {set(edits) - used}"
+        return new
     un = {}
     for i, b in cpkx.entries(old[DATA + "union.cpk"]).items():
         n = take("union.cpk", i, b)
@@ -73,4 +85,11 @@ def build(out=OUT, edits=None):
 
 
 if __name__ == "__main__":
-    build()
+    import english
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--marker", action="store_true", help="a marker text in every untranslated line -> build/marker.iso")
+    ap.add_argument("--qa", action="append", default=[], metavar="ID=TEXT", help="other text for a line -> build/qa.iso")
+    ap.add_argument("--out", type=Path)
+    a = ap.parse_args()
+    out = a.out or (OUT.with_name("marker.iso") if a.marker else OUT.with_name("qa.iso") if a.qa else OUT)
+    build(out, english.edits(a.marker, dict(q.split("=", 1) for q in a.qa)))

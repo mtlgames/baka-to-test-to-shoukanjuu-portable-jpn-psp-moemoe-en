@@ -18,13 +18,14 @@ from pathlib import Path
 import build
 import cpkx
 import eboot
+import enfont
 import scdump
 from jpfont import CHARS
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
 SFO = "/PSP_GAME/PARAM.SFO"
-CODES = {c: i for i, c in enumerate(CHARS)}
+CODES = {**{c: i for i, c in enumerate(CHARS)}, **{c: enfont.code(c) for c in enfont.CHARS}}
 NL, SEP, PAGE, END, MSG = 0xFFFE, 0xFFFF, 0xFFFB, 0xFFFD, 0xFFF0
 V = 0xC0   # file offset - vaddr in the first segment of the decrypted ELF, which holds all text
 
@@ -32,6 +33,12 @@ V = 0xC0   # file offset - vaddr in the first segment of the decrypted ELF, whic
 TABLES = {"board": (0x157108, 129), "tile": (0x15730C, 10), "card": (0x157334, 36), "effect": (0x1573C4, 34),
           "album": (0x157650, 21), "scene": (0x1576A8, 12), "sound": (0x1576D8, 11), "players": (0x157708, 1),
           "stage": (0x15770C, 9), "end_condition": (0x157730, 1), "turn_order": (0x157734, 1), "profile": (0x157738, 9)}
+# first number of each run of table "board" -> the box that draws it (0x53758's callers, docs/re/text-engine.md)
+BOARD = {0: "tile_name", 10: "sell_type", 20: "tile_class", 27: "tile_owner", 36: "banner_name", 45: "banner", 47: "ask_raise",
+         48: "unused", 49: "ask_buy", 50: "banner_verb", 51: "unused", 52: "lap_bonus", 53: "banner", 54: "banner_verb", 55: "ask_sell",
+         56: "ask_exam", 57: "ask_rent", 58: "ask_card", 60: "ask_who", 61: "ask_where", 63: "unused", 64: "banner", 65: "unused",
+         73: "ask_buy", 74: "yes_no", 76: "unused", 81: "goal", 83: "effect_head", 84: "tile_label", 85: "tile_name",
+         86: "tile_label", 87: "tile_owner", 88: "unused", 99: "exam_wait", 100: "exam_score", 103: "unused", 104: "banner"}
 # vaddrs of the UTF-8 strings; code loads each address with lui/addiu, so English stays in the string's own slot
 SYSTEM = (0x137EA8, 0x13AE90, 0x13AEC8, 0x13AEE0, 0x13AF20, 0x13AFF0, 0x13B058, 0x13B1F8, 0x13B230, 0x13B248, 0x13B31C,
           0x13B3F0, 0x13B4C0, 0x13B51C, 0x13B550, 0x13B584, 0x13B5B8, 0x13B5E8, 0x13B648, 0x13B6A8, 0x13B6F0)
@@ -115,6 +122,12 @@ def sfo_title(b):
             return data + at, size
 
 
+def box(key):
+    """The box an EBOOT string is drawn in."""
+    table, n = key.rsplit("_", 1)
+    return BOARD[max(k for k in BOARD if k <= int(n))] if table == "board" else table
+
+
 def extract():
     """{path under script/: entries}, all English empty."""
     disc = build.disc(build.DATA + "sc.cpk", build.EBOOT, SFO)
@@ -128,7 +141,7 @@ def extract():
         names.update(dict.fromkeys(s for s, _ in messages(b)))
     out["names.json"] = [{"id": f"name_{i:02d}", "box": "name", "jp": s, "en": ""} for i, s in enumerate(names)]
     elf = eboot.decrypt(disc[build.EBOOT])
-    out["eboot.json"] = [{"id": k, "box": k.rsplit("_", 1)[0], "ptr": f"{p:06X}",
+    out["eboot.json"] = [{"id": k, "box": box(k), "ptr": f"{p:06X}",
                           "jp": decode(glyphs(elf, struct.unpack_from("<I", elf, p + V)[0])[0]), "en": ""}
                          for k, p in pointers().items()]
     # slot: the string and its padding to the next multiple of 4
