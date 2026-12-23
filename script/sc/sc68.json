@@ -4,76 +4,76 @@
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "あ、あのぉ〜……よろしいですか？",
-  "en": ""
+  "en": "U-Ummm... May I have a moment?"
  },
  {
   "id": "s68_001",
   "box": "story",
   "speaker": "清水美春",
   "jp": "姫路さんですか。どうしました？",
-  "en": ""
+  "en": "Oh, Himeji-san. What is it?"
  },
  {
   "id": "s68_002",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "で、ですから挑戦しに来ました。[n]明久くんたち、言ってませんでした？",
-  "en": ""
+  "en": "W-Well, I've come to challenge you. Didn't Akihisa-kun and the others mention it?"
  },
  {
   "id": "s68_003",
   "box": "story",
   "speaker": "清水美春",
   "jp": "ああ、そんなことを言っていましたね。[n]いいですよ、美春は誰の挑戦でも受けます。",
-  "en": ""
+  "en": "Ah yes, they did say something like that. Very well, Miharu will accept anyone's challenge."
  },
  {
   "id": "s68_004",
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……私も対戦する。[n]早く賞品が欲しい。",
-  "en": ""
+  "en": "...I will play too. I want my prize soon."
  },
  {
   "id": "s68_005",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……俺も参戦する。[n]ムッツリ商会の未来がかかっている。",
-  "en": ""
+  "en": "...I will also enter. The future of Muttsulini & Co. is at stake."
  },
  {
   "id": "s68_006",
   "box": "story",
   "speaker": "清水美春",
   "jp": "それは奇遇です。[n]美春もお姉さまとの未来がかかってます。[n]だから絶対に負けません！",
-  "en": ""
+  "en": "What a coincidence. Miharu's future with Onee-sama is at stake too. That's why I will never lose!"
  },
  {
   "id": "s68_007",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "な、何だか私、ちょっと場違いかも……",
-  "en": ""
+  "en": "I-I feel a little out of place here..."
  },
  {
   "id": "s68_008",
   "box": "story",
   "speaker": "清水美春",
   "jp": "どうするのですか？[n]降りるなら今のうちですよ。",
-  "en": ""
+  "en": "What will you do? If you want to back out, now is the time."
  },
  {
   "id": "s68_009",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "い、いえ！　やります！[n]明久くんたちに頼まれましたし……",
-  "en": ""
+  "en": "N-No! I'll do it! Akihisa-kun and the others asked me to, after all..."
  },
  {
   "id": "s68_010",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………参加定員数に達した。[n]では開始する！",
-  "en": ""
+  "en": "...Maximum number of players reached. The match begins now!"
  }
 ]

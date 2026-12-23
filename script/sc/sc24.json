@@ -4,363 +4,363 @@
   "box": "story",
   "speaker": "島田美波",
   "jp": "失礼します！",
-  "en": ""
+  "en": "Excuse me!"
  },
  {
   "id": "s24_001",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "何だい、騒々しいねぇ。[n]それに部屋に入るのは返事を待ってからにしな。",
-  "en": ""
+  "en": "What's all this racket? And wait for an answer before you come into a room."
  },
  {
   "id": "s24_002",
   "box": "story",
   "speaker": "島田美波",
   "jp": "すみません……[n]えーと……今、だめですか？",
-  "en": ""
+  "en": "I'm sorry... Um... is now a bad time?"
  },
  {
   "id": "s24_003",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……ったく。何の用だい？[n]どうせ賞品のことだろうけどね。",
-  "en": ""
+  "en": "...Honestly. What do you want? It'll be about the prize, I suppose."
  },
  {
   "id": "s24_004",
   "box": "story",
   "speaker": "島田美波",
   "jp": "はい！　如月ハイランドの優待券を２枚、[n]お願いしたいんですけど……",
-  "en": ""
+  "en": "Yes! I'd like two complimentary tickets to Kisaragi Highland, please..."
  },
  {
   "id": "s24_005",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "確かＦクラスの島田美波だったね。[n]成績は……おや、意外に大したもんじゃないか。[n]これならやってもいいね。",
-  "en": ""
+  "en": "Minami Shimada from Class F, wasn't it? Your grades are... oh? Better than I expected. For these, I don't mind giving you them."
  },
  {
   "id": "s24_006",
   "box": "story",
   "speaker": "島田美波",
   "jp": "Ｄａｎｋｅ　ｓｃｈｏｎ！[n]いつ頃もらえますか？",
-  "en": ""
+  "en": "Danke schoen! When can I have them?"
  },
  {
   "id": "s24_007",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "そうさねぇ……もろもろの手続きを含めて、[n]明日には渡せるかねえ？",
-  "en": ""
+  "en": "Let's see now... With all the paperwork and whatnot, I should be able to hand them over tomorrow."
  },
  {
   "id": "s24_008",
   "box": "story",
   "speaker": "島田美波",
   "jp": "……だ、だったら今週末の日曜日……[n]アキとついに……ついにデートッ！！",
-  "en": ""
+  "en": "...Th-Then this coming Sunday... Aki and I will finally... finally go on a date!!"
  },
  {
   "id": "s24_009",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……ん？　何か言ったかい？",
-  "en": ""
+  "en": "...Hm? Did you say something?"
  },
  {
   "id": "s24_010",
   "box": "story",
   "speaker": "島田美波",
   "jp": "ななな何でもありませんっ！[n]とにかく優待券をお願いします！[n]２枚ですよ！？　約束しましたからね！？",
-  "en": ""
+  "en": "N-N-Nothing at all! Anyway, the complimentary tickets, please! Two of them, okay!? You promised, okay!?"
  },
  {
   "id": "s24_011",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "わかったよ。[n]……ったく、学園長の言うことを[n]信じられないのかねぇ。",
-  "en": ""
+  "en": "I heard you. ...Honestly, can't you brats take your own principal at her word?"
  },
  {
   "id": "s24_012",
   "box": "story",
   "speaker": "島田美波",
   "jp": "だって学園長……ですし。",
-  "en": ""
+  "en": "Well, I mean... it is you, Principal."
  },
  {
   "id": "s24_013",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……あー、そうかい。",
-  "en": ""
+  "en": "...Ah. I see how it is."
  },
  {
   "id": "s24_014",
   "box": "story",
   "speaker": "（ト書き）",
   "jp": "そして週末の日曜日……",
-  "en": ""
+  "en": "And then came Sunday..."
  },
  {
   "id": "s24_015",
   "box": "story",
   "speaker": "島田美波",
   "jp": "……な、何これ？",
-  "en": ""
+  "en": "...Wh-What is this?"
  },
  {
   "id": "s24_016",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "休園日って書いてあるね……",
-  "en": ""
+  "en": "It says \"Closed today\"..."
  },
  {
   "id": "s24_017",
   "box": "story",
   "speaker": "島田美波",
   "jp": "どうして！？　日曜日なのに！？[n]日曜日に休む遊園地なんてありえないじゃない！",
-  "en": ""
+  "en": "Why!? It's Sunday! What kind of amusement park closes on a Sunday!?"
  },
  {
   "id": "s24_018",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "いやでも、設備の不良のため、[n]やむなく……ってあるし……仕方ないよ。",
-  "en": ""
+  "en": "Well, it does say \"Unavoidably closed due to equipment failure\"... so I guess it can't be helped."
  },
  {
   "id": "s24_019",
   "box": "story",
   "speaker": "島田美波",
   "jp": "はあ……せっかくのデートだったのに……",
-  "en": ""
+  "en": "Sigh... And it was supposed to be our date..."
  },
  {
   "id": "s24_020",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "え？　今、デートって言った？",
-  "en": ""
+  "en": "Huh? Did you just say \"date\"?"
  },
  {
   "id": "s24_021",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "んブハッ！？",
-  "en": ""
+  "en": "Mbwuh!?"
  },
  {
   "id": "s24_022",
   "box": "story",
   "speaker": "島田美波",
   "jp": "違うっ！[n]そんなこと、ひとことも言ってないわよ！[n]今のはデ、デ、デ――",
-  "en": ""
+  "en": "No! I never said anything like that! What I said just now was d... d... d--"
  },
  {
   "id": "s24_023",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "デブ？　もしかして美波、太ったとか？",
-  "en": ""
+  "en": "Dumpy? Don't tell me you put on weight, Minami?"
  },
  {
   "id": "s24_024",
   "box": "story",
   "speaker": "島田美波",
   "jp": "実はまた……０．５ｃｍほどウエストが……",
-  "en": ""
+  "en": "Actually, my waist did go up again... by about half a centimeter..."
  },
  {
   "id": "s24_025",
   "box": "story",
   "speaker": "島田美波",
   "jp": "……って、違う！　デブなんて言ってないわよ！[n]少しだけ太ったかもしれないけど、[n]デブなんかじゃないんだから！",
-  "en": ""
+  "en": "...Wait, no! I never said \"dumpy\"! I may have put on a teeny bit of weight, but I am not dumpy!"
  },
  {
   "id": "s24_026",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "じゃあ、何て言ったのさ？",
-  "en": ""
+  "en": "Then what did you say?"
  },
  {
   "id": "s24_027",
   "box": "story",
   "speaker": "島田美波",
   "jp": "そ、それは……それはぁ…………",
-  "en": ""
+  "en": "W-Well... Um, I said..."
  },
  {
   "id": "s24_028",
   "box": "story",
   "speaker": "清水美春",
   "jp": "そこまでですっ！",
-  "en": ""
+  "en": "That's far enough!"
  },
  {
   "id": "s24_029",
   "box": "story",
   "speaker": "島田美波",
   "jp": "美春っ！？　どうしてここに！？",
-  "en": ""
+  "en": "Miharu!? What are you doing here!?"
  },
  {
   "id": "s24_030",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "それにムッツリーニも！？",
-  "en": ""
+  "en": "And Muttsulini too!?"
  },
  {
   "id": "s24_031",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………ＦＦＦ団として当然。[n]それに…………商品としても魅力。",
-  "en": ""
+  "en": "...Naturally, as a member of the FFF Inquisition. Also... appealing as merchandise."
  },
  {
   "id": "s24_032",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "商品？　もしかして美波のこと？",
-  "en": ""
+  "en": "Merchandise? You mean Minami?"
  },
  {
   "id": "s24_033",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "まるで水平線みたいになだらかな胸なのに、[n]写真としての商品価値があるのか聞いている間に[n]僕の足が極められてええええ！",
-  "en": ""
+  "en": "With a chest as smooth as the horizon, do her photos even have any market value, I was asking when my leg got lockeeeeed!"
  },
  {
   "id": "s24_034",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……シャッターチャンスッ！",
-  "en": ""
+  "en": "...Photo op!"
  },
  {
   "id": "s24_035",
   "box": "story",
   "speaker": "島田美波",
   "jp": "水平線みたいになだらかで悪かったわね！",
-  "en": ""
+  "en": "Well, excuse me for being as smooth as the horizon!"
  },
  {
   "id": "s24_036",
   "box": "story",
   "speaker": "清水美春",
   "jp": "まったくです！[n]何て失礼なことを言うんですか、この豚野郎！",
-  "en": ""
+  "en": "Really! What a rude thing to say, you swine!"
  },
  {
   "id": "s24_037",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "清水さんまで僕の腕をおおおおおお……！[n]ふ、２人とも待って！　誤解だ！[n]僕はそれが悪いことだなんて一言も……",
-  "en": ""
+  "en": "Now Shimizu-san's got my aaaaaarm...! W-Wait, both of you! You've got it wrong! I never said that was a bad thing..."
  },
  {
   "id": "s24_038",
   "box": "story",
   "speaker": "清水美春",
   "jp": "問答無用です！",
-  "en": ""
+  "en": "No excuses!"
  },
  {
   "id": "s24_039",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "いたたたたたたたたっ！[n]て、手が折れる！　ついでに足も折れるっ！",
-  "en": ""
+  "en": "Owowowowowow! M-My arm's going to break! And my leg's going to break along with it!"
  },
  {
   "id": "s24_040",
   "box": "story",
   "speaker": "清水美春",
   "jp": "お姉さまの写真なら、美春が全部買います！[n]鑑賞用と消費用と保存用です！",
-  "en": ""
+  "en": "If it's photos of Onee-sama, Miharu will buy them all! One set to admire, one to use up and one to preserve!"
  },
  {
   "id": "s24_041",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "か、鑑賞用と消費用って、同じじゃないの？",
-  "en": ""
+  "en": "T-To admire and to use up... aren't those the same thing?"
  },
  {
   "id": "s24_042",
   "box": "story",
   "speaker": "清水美春",
   "jp": "全然違います！[n]観賞用は見て楽しむ用。[n]消費用は見て、頬擦りをして、それから――",
-  "en": ""
+  "en": "They're completely different! The first set is to look at and enjoy. The second is to look at, rub my cheek on, and then--"
  },
  {
   "id": "s24_043",
   "box": "story",
   "speaker": "島田美波",
   "jp": "それ以上しなくていい！[n]ていうか、写真も撮らなくていいから！",
-  "en": ""
+  "en": "You can stop right there! And you don't need to take any photos, either!"
  },
  {
   "id": "s24_044",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "み、美波、落ち着いて！[n]話してる相手と足を極めてる相手が全然違うよ！[n]それは僕の足だってばっ！",
-  "en": ""
+  "en": "M-Minami, calm down! The person you're talking to and the person whose leg you're locking aren't the same! That's my leg!"
  },
  {
   "id": "s24_045",
   "box": "story",
   "speaker": "清水美春",
   "jp": "そういうわけにはいきません！[n]美春はお姉さまの写真が欲しいのです！[n]鑑賞用と消費用と保存用です！",
-  "en": ""
+  "en": "I can't agree to that! Miharu wants photos of Onee-sama! One set to admire, one to use up and one to preserve!"
  },
  {
   "id": "s24_046",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "清水さん！　待って、ちょっと待って！[n]それはムッツリーニに言えばいいよ！[n]だから、僕の手は放して――",
-  "en": ""
+  "en": "Shimizu-san! Wait, just wait a second! That's something to take up with Muttsulini! So let go of my arm--"
  },
  {
   "id": "s24_047",
   "box": "story",
   "speaker": "島田美波",
   "jp": "もう、どうしてこうなっちゃうのよ……[n]せっかくのデートだったのに……！",
-  "en": ""
+  "en": "Oh, why does it always turn out like this...? And it was supposed to be our date...!"
  },
  {
   "id": "s24_048",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "デ、デート？[n]美波、やっぱりデートって言った？",
-  "en": ""
+  "en": "D-Date? Minami, so you did say \"date\"?"
  },
  {
   "id": "s24_049",
   "box": "story",
   "speaker": "島田美波",
   "jp": "ち、ち、違うっ！[n]そんなこと、言ってないわよ！",
-  "en": ""
+  "en": "N-N-No! I never said anything like that!"
  },
  {
   "id": "s24_050",
   "box": "story",
   "speaker": "清水美春",
   "jp": "そうです！[n]そんなことはさせません！",
-  "en": ""
+  "en": "That's right! Miharu won't allow any such thing!"
  },
  {
   "id": "s24_051",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "あああああああああっ！",
-  "en": ""
+  "en": "Aaaaaaaaaaargh!"
  }
 ]

@@ -4,678 +4,678 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "いいこと？アタシの邪[n]魔をしないでよ？",
-  "en": ""
+  "en": "Listen up. Don't you dare get in my way, okay?"
  },
  {
   "id": "s81_001",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "性格は秀吉と全然似て[n]ないなあ…",
-  "en": ""
+  "en": "Her personality's nothing like Hideyoshi's, huh..."
  },
  {
   "id": "s81_002",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "姫路さん、調子はどう[n]かしら？",
-  "en": ""
+  "en": "Himeji-san, how are things going?"
  },
  {
   "id": "s81_003",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "順調です。木下さんも[n]頑張ってくださいね。",
-  "en": ""
+  "en": "Very well. Please do your best too, Kinoshita-san."
  },
  {
   "id": "s81_004",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "島田さん、成長は…し[n]てないわね。",
-  "en": ""
+  "en": "Shimada-san, have you grown... No, I see you haven't."
  },
  {
   "id": "s81_005",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ちょっと！何の話！？",
-  "en": ""
+  "en": "Hey! What are we talking about here!?"
  },
  {
   "id": "s81_006",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "あら坂本君じゃない。[n]代表がすぐそこに…",
-  "en": ""
+  "en": "Why, Sakamoto-kun. Our representative is right over there..."
  },
  {
   "id": "s81_007",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "いない！そんなもの俺[n]の目には見えない！",
-  "en": ""
+  "en": "No, she's not! My eyes don't see any such thing!"
  },
  {
   "id": "s81_008",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "秀吉、持ってる備品を[n]全部寄こしなさい。",
-  "en": ""
+  "en": "Hideyoshi, hand over all the equipment you have."
  },
  {
   "id": "s81_009",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "姉上、何という無茶を[n]言い出すのじゃ！？",
-  "en": ""
+  "en": "Sister, what an outrageous thing to demand!"
  },
  {
   "id": "s81_010",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "こんな所で何をしてる[n]の？",
-  "en": ""
+  "en": "What are you doing in a place like this?"
  },
  {
   "id": "s81_011",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…教える義務はない。",
-  "en": ""
+  "en": "...No obligation to tell you."
  },
  {
   "id": "s81_012",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "あら代表。どう？この[n]勝負、勝てそう？",
-  "en": ""
+  "en": "Oh, Representative. Well? Think you can win this?"
  },
  {
   "id": "s81_013",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…可能性の問題じゃな[n]い。絶対に勝つ。",
-  "en": ""
+  "en": "...It is not a question of whether I can. I will win."
  },
  {
   "id": "s81_014",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "清水さん、こんな所で[n]奇遇ね。",
-  "en": ""
+  "en": "Shimizu-san, what a coincidence meeting you here."
  },
  {
   "id": "s81_015",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "そんな偶然必要ありま[n]せん。",
-  "en": ""
+  "en": "Miharu has no need of such coincidences."
  },
  {
   "id": "s81_016",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "吉井、アタシと戦いな[n]さい。",
-  "en": ""
+  "en": "Yoshii, fight me."
  },
  {
   "id": "s81_017",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "嫌だと言っても…無理[n]だよね。",
-  "en": ""
+  "en": "Even if I say I don't want to... it's no use, huh."
  },
  {
   "id": "s81_018",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "姫路さんが相手…",
-  "en": ""
+  "en": "So I'm up against Himeji-san..."
  },
  {
   "id": "s81_019",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "でもこの備品は絶対に[n]欲しい！",
-  "en": ""
+  "en": "But I absolutely must have this equipment!"
  },
  {
   "id": "s81_020",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ごめんなさい、渡すわ[n]けにはいきません。",
-  "en": ""
+  "en": "I'm sorry, but I can't let you have it."
  },
  {
   "id": "s81_021",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "島田さん、アタシと対[n]戦してくれる？",
-  "en": ""
+  "en": "Shimada-san, would you care to battle me?"
  },
  {
   "id": "s81_022",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "望むところよ！",
-  "en": ""
+  "en": "Bring it on!"
  },
  {
   "id": "s81_023",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "坂本君、アタシと勝負[n]よ。",
-  "en": ""
+  "en": "Sakamoto-kun, you and I are going to battle."
  },
  {
   "id": "s81_024",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "いいだろう。返り討ち[n]にしてやるぜ！",
-  "en": ""
+  "en": "Fine by me. I'll send you home crying!"
  },
  {
   "id": "s81_025",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "秀吉、備品を置いてと[n]っとと消えなさい。",
-  "en": ""
+  "en": "Hideyoshi, leave the equipment and get lost."
  },
  {
   "id": "s81_026",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "できん相談じゃ。いざ[n]勝負じゃ、姉上！",
-  "en": ""
+  "en": "That I cannot do. Have at you, Sister!"
  },
  {
   "id": "s81_027",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "この備品、アタシに譲[n]って欲しいんだけど？",
-  "en": ""
+  "en": "I'd like you to let me have this equipment, all right?"
  },
  {
   "id": "s81_028",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…愚問。戦う以外の選[n]択肢はない。",
-  "en": ""
+  "en": "...Foolish question. There is no option but to fight."
  },
  {
   "id": "s81_029",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "代表、悪いけどこの備[n]品アタシがもらうわ。",
-  "en": ""
+  "en": "Sorry, Representative, but I'm taking this equipment."
  },
  {
   "id": "s81_030",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…優子でも手加減はし[n]ない。",
-  "en": ""
+  "en": "...I will not go easy, even on you, Yuko."
  },
  {
   "id": "s81_031",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "清水さん。この備品、[n]アタシが頂くわね？",
-  "en": ""
+  "en": "Shimizu-san. I'll be taking this equipment, all right?"
  },
  {
   "id": "s81_032",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "ふざけるなです！これ[n]は美春の物です！",
-  "en": ""
+  "en": "Don't be ridiculous! This belongs to Miharu!"
  },
  {
   "id": "s81_033",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシの勝ち、ね。",
-  "en": ""
+  "en": "That's my win, then."
  },
  {
   "id": "s81_034",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "あーあ。やっぱり負け[n]ちゃったかあ…",
-  "en": ""
+  "en": "Aww. I lost after all..."
  },
  {
   "id": "s81_035",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "そして、戦死者は補習[n]に直行だー！",
-  "en": ""
+  "en": "And casualties go straight to remedial claaass!"
  },
  {
   "id": "s81_036",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "はあ…早く済ませて戻[n]ってこないと…",
-  "en": ""
+  "en": "Haah... I'd better get it done fast and come back..."
  },
  {
   "id": "s81_037",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "惜しかったけど…アタ[n]シの勝ちね。",
-  "en": ""
+  "en": "You came close... but the win is mine."
  },
  {
   "id": "s81_038",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい、木下さん。あり[n]がとうございました。",
-  "en": ""
+  "en": "Yes, Kinoshita-san. Thank you very much."
  },
  {
   "id": "s81_039",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、戦死者になった[n]からには補習だぞ。",
-  "en": ""
+  "en": "Himeji, now you're a casualty, it's remedial class for you."
  },
  {
   "id": "s81_040",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい…頑張ります。",
-  "en": ""
+  "en": "Yes, sir... I'll do my best."
  },
  {
   "id": "s81_041",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "意外とやるじゃない。",
-  "en": ""
+  "en": "You're better than I expected."
  },
  {
   "id": "s81_042",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "負けちゃったけどね。[n]やっぱり強いな〜。",
-  "en": ""
+  "en": "I still lost, though. You really are tough."
  },
  {
   "id": "s81_043",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "お前も強くなれ！補習[n]で鍛えてやる！",
-  "en": ""
+  "en": "You get tough too! Remedial class will toughen you up!"
  },
  {
   "id": "s81_044",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "補習じゃない方法はな[n]いのかなあ…",
-  "en": ""
+  "en": "Isn't there some way that's not remedial class...?"
  },
  {
   "id": "s81_045",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "実力の差は理解しても[n]らえたかしら？",
-  "en": ""
+  "en": "Do you understand the difference in our abilities now?"
  },
  {
   "id": "s81_046",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "…認めたくないがな。",
-  "en": ""
+  "en": "...Not that I want to admit it."
  },
  {
   "id": "s81_047",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "認めようが認めまいが[n]戦死者は補習だ！",
-  "en": ""
+  "en": "Admit it or not, casualties go to remedial class!"
  },
  {
   "id": "s81_048",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "チッ…仕方ないか。",
-  "en": ""
+  "en": "Tch... Guess I'm stuck with it."
  },
  {
   "id": "s81_049",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシに逆らうなんて[n]百年早いのよ！",
-  "en": ""
+  "en": "You're a hundred years too early to defy me!"
  },
  {
   "id": "s81_050",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "双子なのに、なぜここ[n]まで差が出るのじゃ…",
-  "en": ""
+  "en": "We are twins, so why is the gap this wide...?"
  },
  {
   "id": "s81_051",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "鍛え方が足りんのだ！[n]戦死者は補習だ！",
-  "en": ""
+  "en": "You don't train enough! Casualties go to remedial class!"
  },
  {
   "id": "s81_052",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "補習なら今までに何度[n]も受けたのじゃが…",
-  "en": ""
+  "en": "But I have had remedial lessons time and time again..."
  },
  {
   "id": "s81_053",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシの勝ちね。",
-  "en": ""
+  "en": "I win."
  },
  {
   "id": "s81_054",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…無念だ。",
-  "en": ""
+  "en": "...Mortifying."
  },
  {
   "id": "s81_055",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習だ！こっ[n]ちへ来い！",
-  "en": ""
+  "en": "Casualties go to remedial class! Get over here!"
  },
  {
   "id": "s81_056",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…最悪。",
-  "en": ""
+  "en": "...The worst."
  },
  {
   "id": "s81_057",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "勝った…代表に…",
-  "en": ""
+  "en": "I won... against our representative..."
  },
  {
   "id": "s81_058",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…おめでとう、優子。[n]でも次は負けない。",
-  "en": ""
+  "en": "...Congratulations, Yuko. But I will not lose next time."
  },
  {
   "id": "s81_059",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "霧島、わかってるな。[n]戦死者は補習だぞ。",
-  "en": ""
+  "en": "You know the rule, Kirishima. Casualties go to remedial class."
  },
  {
   "id": "s81_060",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…すぐに行きます。",
-  "en": ""
+  "en": "...I will go right away."
  },
  {
   "id": "s81_061",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシの勝ちよ。",
-  "en": ""
+  "en": "The win is mine."
  },
  {
   "id": "s81_062",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "分かってます！うるさ[n]いです！",
-  "en": ""
+  "en": "Miharu knows that! Be quiet!"
  },
  {
   "id": "s81_063",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "清水、戦死者は補習だ[n]ぞ。",
-  "en": ""
+  "en": "Shimizu, casualties go to remedial class."
  },
  {
   "id": "s81_064",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "ああもう、それも分か[n]ってます！",
-  "en": ""
+  "en": "Oh, honestly, Miharu knows that too!"
  },
  {
   "id": "s81_065",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "…勝てる戦いだったの[n]に。",
-  "en": ""
+  "en": "...And that was a battle I could have won."
  },
  {
   "id": "s81_066",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "学園長、どうされたん[n]ですか？",
-  "en": ""
+  "en": "Principal, is something the matter?"
  },
  {
   "id": "s81_067",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "なあに、ちょっとした[n]余興ってやつさ。",
-  "en": ""
+  "en": "Oh, nothing. Just a little entertainment."
  },
  {
   "id": "s81_068",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "余興どころか災難の手[n]本じゃない…！",
-  "en": ""
+  "en": "That's not entertainment, that's a textbook disaster...!"
  },
  {
   "id": "s81_069",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "うふふ、ラッキー。",
-  "en": ""
+  "en": "Hee hee, lucky me."
  },
  {
   "id": "s81_070",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "何でこんなカードを…",
-  "en": ""
+  "en": "Why did I get a card like this...?"
  },
  {
   "id": "s81_071",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "さあ、とっとと終わら[n]せるわよ。",
-  "en": ""
+  "en": "Now, let's get this over with quickly."
  },
  {
   "id": "s81_072",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "あら、もうこんな時間[n]なんだ。",
-  "en": ""
+  "en": "Oh, is it that late already?"
  },
  {
   "id": "s81_073",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "これで勝ったも同然だ[n]わ！",
-  "en": ""
+  "en": "With this, I've as good as won!"
  },
  {
   "id": "s81_074",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "ぐっ…アタシとしたこ[n]とが…！",
-  "en": ""
+  "en": "Ngh... How could I, of all people...!"
  },
  {
   "id": "s81_075",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "うう…計算を間違えた[n]わ…",
-  "en": ""
+  "en": "Ugh... I miscalculated..."
  },
  {
   "id": "s81_076",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "これでまた一歩勝利に[n]近づいたわ。",
-  "en": ""
+  "en": "That's one more step toward victory."
  },
  {
   "id": "s81_077",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "ふ〜ん…やってくれる[n]じゃない。",
-  "en": ""
+  "en": "Hmm... So that's how you want to play it."
  },
  {
   "id": "s81_078",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "これでこの種類の備品[n]は全部アタシの物ね。",
-  "en": ""
+  "en": "Now all the equipment of this type is mine."
  },
  {
   "id": "s81_079",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "いいわよ、すぐに取り[n]返すから！",
-  "en": ""
+  "en": "Fine, I'll take it back in no time!"
  },
  {
   "id": "s81_080",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "もう…いい加減にして[n]よ！",
-  "en": ""
+  "en": "Oh, come on... Enough already!"
  },
  {
   "id": "s81_081",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "いい感じね。",
-  "en": ""
+  "en": "This is going nicely."
  },
  {
   "id": "s81_082",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "はあ…何でこんなとき[n]に…",
-  "en": ""
+  "en": "Haah... Why at a time like this...?"
  },
  {
   "id": "s81_083",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "秀吉、今あからさまに[n]胸を見たわね。",
-  "en": ""
+  "en": "Hideyoshi, you just blatantly looked at my chest."
  },
  {
   "id": "s81_084",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "何を言うのじゃ！わし[n]は何も見ておらん！",
-  "en": ""
+  "en": "What are you saying!? I saw nothing at all!"
  },
  {
   "id": "s81_085",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "姉上の小さい胸など決[n]して…ハッ！？",
-  "en": ""
+  "en": "Sister's small chest is hardly... Gah!?"
  },
  {
   "id": "s81_086",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "ふうん…秀吉…覚悟は[n]いい？",
-  "en": ""
+  "en": "Hmm... Hideyoshi... Are you prepared?"
  },
  {
   "id": "s81_087",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "誤解じゃ姉上！まずは[n]話し合いで……",
-  "en": ""
+  "en": "'Tis a misunderstanding, Sister! Let us first talk..."
  },
  {
   "id": "s81_088",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "うふふ、これが実力よ[n]ね。",
-  "en": ""
+  "en": "Hee hee, this is what I'm truly capable of."
  },
  {
   "id": "s81_089",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "どうして！？どこを間[n]違えたの！？",
-  "en": ""
+  "en": "Why!? Where did I go wrong!?"
  },
  {
   "id": "s81_090",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "これって、ただの嫌が[n]らせじゃないですか！",
-  "en": ""
+  "en": "But this is nothing but harassment, ma'am!"
  },
  {
   "id": "s81_091",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "アタシの備品に触らな[n]いでください！",
-  "en": ""
+  "en": "Please don't touch my equipment!"
  },
  {
   "id": "s81_092",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "どうしよう、試験を受[n]けた方がいいかしら…",
-  "en": ""
+  "en": "What should I do? Maybe I'd better take an exam..."
  },
  {
   "id": "s81_093",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "学園長が生徒のお金に[n]手を出すなんて！",
-  "en": ""
+  "en": "A principal, laying hands on her students' money!"
  },
  {
   "id": "s81_094",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "えっと…どこまで飛ば[n]されたのかしら…",
-  "en": ""
+  "en": "Let's see... How far was I sent flying...?"
  },
  {
   "id": "s81_095",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "人のものを勝手に捨て[n]るなんて…",
-  "en": ""
+  "en": "Throwing away other people's things without asking..."
  },
  {
   "id": "s81_096",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "地味な嫌がらせだわ…",
-  "en": ""
+  "en": "What a petty way to harass people..."
  }
 ]

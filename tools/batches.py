@@ -33,6 +33,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import enfont
 import english
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,7 +50,7 @@ TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must surv
 FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan"}  # D1: kept
 NEWLINE = "[n]"  # how the script writes a line break inside en
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
@@ -155,9 +156,15 @@ def width_problems(entry, en):
     return [p for box in english.boxes(entry) for p in english.problems(box, en)]
 
 
+def route(entry):
+    """A batch never spans two of these: a character's story (files 1-8, 9-16, ...), or any other script file."""
+    n = re.match(r"s(\d\d)_", entry["id"])
+    return entry["id"].split("_")[0] if not n else (int(n[1]) - 1) // 8 if 1 <= int(n[1]) <= 72 else n[0]
+
+
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    under script/, in story order)."""
     out = []
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
@@ -170,17 +177,9 @@ def story(synopsis):
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
-_glyphs = None
-
-
 def encodable(char):
-    """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
-    global _glyphs
-    if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
-                   if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    """A character of the English font sheets; ® is only for the PSP's own dialogs."""
+    return char in enfont.CHARS or char == "®"
 # ---- end of ADAPTER ----
 
 
@@ -261,7 +260,8 @@ def problems(entry, en, terms):
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
+        # name plates and prompts whose box holds only a given name, or half of "Buy this equipment?"
+        hit = entry.get("box") not in ("name", "tile_owner", "ask_buy") and any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
@@ -336,7 +336,7 @@ def split(size):
     batches, cur, chars = [], [], 0
     for group in groups.values():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
-        if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
+        if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES or route(cur[-1]) != route(group[0])):
             batches.append(cur)
             cur, chars = [], 0
         cur += group

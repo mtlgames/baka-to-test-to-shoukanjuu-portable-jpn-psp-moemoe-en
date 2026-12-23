@@ -4,664 +4,664 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "アキじゃない。ウチの[n]邪魔をするつもり？",
-  "en": ""
+  "en": "Well, if it isn't Aki. Planning to get in my way?"
  },
  {
   "id": "s76_001",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "違うよ！だから蹴らな[n]いで！",
-  "en": ""
+  "en": "No, I'm not! So don't kick me!"
  },
  {
   "id": "s76_002",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "瑞希、調子はどう？",
-  "en": ""
+  "en": "Mizuki, how's it going?"
  },
  {
   "id": "s76_003",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "普段と勝手が違うから[n]大変です。",
-  "en": ""
+  "en": "It's hard. Everything's so different from usual."
  },
  {
   "id": "s76_004",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "坂本、そんなにニラま[n]ないでよ。",
-  "en": ""
+  "en": "Sakamoto, quit glaring at me like that."
  },
  {
   "id": "s76_005",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "今は敵同士だからな。",
-  "en": ""
+  "en": "We're enemies right now, that's why."
  },
  {
   "id": "s76_006",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下…のどっち？",
-  "en": ""
+  "en": "Kinoshita... Wait, which one?"
  },
  {
   "id": "s76_007",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "わしじゃ！ズボンを履[n]いとるじゃろう？",
-  "en": ""
+  "en": "'Tis I! You can see I am wearing trousers, no?"
  },
  {
   "id": "s76_008",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "土屋、カメラをもって[n]何やってるの？",
-  "en": ""
+  "en": "Tsuchiya, what are you doing with that camera?"
  },
  {
   "id": "s76_009",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…もちろんバトル。主[n]に被写体との。",
-  "en": ""
+  "en": "...Battling, of course. Mainly with my subjects."
  },
  {
   "id": "s76_010",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "霧島さんだ。調子はど[n]う？",
-  "en": ""
+  "en": "Oh, Kirishima-san. How's it going?"
  },
  {
   "id": "s76_011",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…そんなことより雄二[n]はどこ？",
-  "en": ""
+  "en": "...Never mind that. Where is Yuji?"
  },
  {
   "id": "s76_012",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下さん、勝ったら何[n]を貰うつもり？",
-  "en": ""
+  "en": "Kinoshita-san, what are you gonna get if you win?"
  },
  {
   "id": "s76_013",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "そ、それは…教える必[n]要はないわ。",
-  "en": ""
+  "en": "Th-That's... There's no need for you to know."
  },
  {
   "id": "s76_014",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "なんで美春がここにい[n]るのよ！？",
-  "en": ""
+  "en": "Why are you here, Miharu!?"
  },
  {
   "id": "s76_015",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "もちろんお姉さまと愛[n]し合うためです！",
-  "en": ""
+  "en": "So that Onee-sama and I can share our love, of course!"
  },
  {
   "id": "s76_016",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "アキ、このバトル、受[n]けてもらうわよ！",
-  "en": ""
+  "en": "Aki, you're gonna take me on in this battle!"
  },
  {
   "id": "s76_017",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "美波が相手なら勝機は[n]ある…頑張るぞ！",
-  "en": ""
+  "en": "Against Minami, I've got a chance... Let's do this!"
  },
  {
   "id": "s76_018",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "瑞希、対戦してもらっ[n]てもいい？",
-  "en": ""
+  "en": "Mizuki, mind battling me?"
  },
  {
   "id": "s76_019",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "よろこんで。精一杯頑[n]張ります！",
-  "en": ""
+  "en": "I'd be glad to. I'll do my very best!"
  },
  {
   "id": "s76_020",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "坂本、嫌とは言わない[n]わよね？",
-  "en": ""
+  "en": "Sakamoto, you're not gonna say no, are you?"
  },
  {
   "id": "s76_021",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "当たり前だ。後悔させ[n]てやるぜ。",
-  "en": ""
+  "en": "'Course not. I'll make you regret it."
  },
  {
   "id": "s76_022",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下、この備品はウチ[n]がもらうわ！",
-  "en": ""
+  "en": "Kinoshita, this equipment is mine!"
  },
  {
   "id": "s76_023",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "いいや、ワシのじゃ！[n]絶対に譲らんぞ！",
-  "en": ""
+  "en": "Nay, 'tis mine! I shall never give it up!"
  },
  {
   "id": "s76_024",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "土屋、ウチの勝利に協[n]力して。",
-  "en": ""
+  "en": "Tsuchiya, help me win this."
  },
  {
   "id": "s76_025",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…断固拒否。",
-  "en": ""
+  "en": "...Firmly refused."
  },
  {
   "id": "s76_026",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "霧島さんが相手か…で[n]も、今ならいける！",
-  "en": ""
+  "en": "I'm up against Kirishima-san... But I can do it now!"
  },
  {
   "id": "s76_027",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…手は抜かない。",
-  "en": ""
+  "en": "...I will not hold back."
  },
  {
   "id": "s76_028",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下さん、この備品、[n]ウチにちょうだい！",
-  "en": ""
+  "en": "Kinoshita-san, let me have this equipment!"
  },
  {
   "id": "s76_029",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "力ずくなら喜んで受け[n]て立つわ。",
-  "en": ""
+  "en": "If you mean by force, I'll gladly take you on."
  },
  {
   "id": "s76_030",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "美春、ここで休んでい[n]なさい！",
-  "en": ""
+  "en": "Miharu, you just stay here and take a break!"
  },
  {
   "id": "s76_031",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "休憩するならお姉さま[n]と一緒がいいです！",
-  "en": ""
+  "en": "If it's a break, I want to take it with Onee-sama!"
  },
  {
   "id": "s76_032",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "アキ、ウチの勝ちよ。",
-  "en": ""
+  "en": "Aki, I win."
  },
  {
   "id": "s76_033",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "勝てると思ったのに…[n]甘かった…",
-  "en": ""
+  "en": "I thought I could win... I was so naive..."
  },
  {
   "id": "s76_034",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "安心しろ。補習で鍛え[n]直してやる！",
-  "en": ""
+  "en": "Don't worry. I'll whip you into shape in remedial class!"
  },
  {
   "id": "s76_035",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "うわあああ！遠慮しま[n]ーす！",
-  "en": ""
+  "en": "Uwaaaah! No, thank youuu!"
  },
  {
   "id": "s76_036",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ごめん、瑞希。ウチの[n]勝ちみたい。",
-  "en": ""
+  "en": "Sorry, Mizuki. Looks like I win."
  },
  {
   "id": "s76_037",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "美波ちゃん、すごい！[n]私の完敗です！",
-  "en": ""
+  "en": "You're amazing, Minami-chan! You beat me completely!"
  },
  {
   "id": "s76_038",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、今ので戦死だ。[n]補習を受けろ。",
-  "en": ""
+  "en": "Himeji, you're now a casualty. Go to remedial class."
  },
  {
   "id": "s76_039",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい、分かってます…",
-  "en": ""
+  "en": "Yes, sir, I know..."
  },
  {
   "id": "s76_040",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "坂本、ウチの勝ちよ！",
-  "en": ""
+  "en": "Sakamoto, I win!"
  },
  {
   "id": "s76_041",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "言われなくても分かっ[n]てる…油断したぜ。",
-  "en": ""
+  "en": "I know, you don't have to tell me... I got careless."
  },
  {
   "id": "s76_042",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "お前の実力不足だ！補[n]習を行なう！",
-  "en": ""
+  "en": "You weren't good enough! Time for remedial class!"
  },
  {
   "id": "s76_043",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "くそっ…最悪だ。",
-  "en": ""
+  "en": "Damn... This is the worst."
  },
  {
   "id": "s76_044",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下、決着がついたよ[n]うね。",
-  "en": ""
+  "en": "Kinoshita, looks like that settles it."
  },
  {
   "id": "s76_045",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "分かっておる。備品は[n]島田の物じゃ。",
-  "en": ""
+  "en": "I am well aware. The equipment is yours, Shimada."
  },
  {
   "id": "s76_046",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "そしてお前は補習だ！",
-  "en": ""
+  "en": "And you get remedial class!"
  },
  {
   "id": "s76_047",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "それはいらん！勘弁し[n]て欲しいのじゃ…",
-  "en": ""
+  "en": "That I do not need! Have mercy, I beg you..."
  },
  {
   "id": "s76_048",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "土屋、ご協力ありがと[n]う！",
-  "en": ""
+  "en": "Thanks for your help, Tsuchiya!"
  },
  {
   "id": "s76_049",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…協力したつもりはな[n]い。",
-  "en": ""
+  "en": "...Do not recall helping."
  },
  {
   "id": "s76_050",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "しかし、補習は受けて[n]もらうぞ！",
-  "en": ""
+  "en": "You'll be attending remedial class all the same!"
  },
  {
   "id": "s76_051",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…そのつもりもない…[n]だが、無理か。",
-  "en": ""
+  "en": "...No plans for that, either... But no way out?"
  },
  {
   "id": "s76_052",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "やった…霧島さんに勝[n]てたー！",
-  "en": ""
+  "en": "I did it... I beat Kirishima-san! Yaaay!"
  },
  {
   "id": "s76_053",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…油断した。",
-  "en": ""
+  "en": "...I was careless."
  },
  {
   "id": "s76_054",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "それもまた実力不足。[n]今すぐ補習だ！",
-  "en": ""
+  "en": "That's lack of ability too. Remedial class, right now!"
  },
  {
   "id": "s76_055",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…仕方ない。",
-  "en": ""
+  "en": "...It cannot be helped."
  },
  {
   "id": "s76_056",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "木下さん、この備品は[n]ウチの物よ。",
-  "en": ""
+  "en": "Kinoshita-san, this equipment is mine."
  },
  {
   "id": "s76_057",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "ぐっ…こんなはずじゃ[n]なかったのに…！",
-  "en": ""
+  "en": "Ngh... It wasn't supposed to go like this...!"
  },
  {
   "id": "s76_058",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "負け惜しみを言う前に[n]戦死者は補習だー！",
-  "en": ""
+  "en": "Save the excuses! Casualties go to remedial claaass!"
  },
  {
   "id": "s76_059",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "分かってます。はあ…[n]何でこうなるの？",
-  "en": ""
+  "en": "I'm aware, sir. Sigh... Why does it end up like this?"
  },
  {
   "id": "s76_060",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "美春、これでウチのこ[n]とは諦めて！",
-  "en": ""
+  "en": "Miharu, now give up on me already!"
  },
  {
   "id": "s76_061",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "できません！もう一戦[n]お願いします！",
-  "en": ""
+  "en": "I cannot! Please grant me one more battle!"
  },
  {
   "id": "s76_062",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "その前に補習だ！",
-  "en": ""
+  "en": "Remedial class comes first!"
  },
  {
   "id": "s76_063",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "あうう…お姉さまあ…",
-  "en": ""
+  "en": "Awww... Onee-samaaa..."
  },
  {
   "id": "s76_064",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "危なかったなあ…次は[n]注意しないと。",
-  "en": ""
+  "en": "That was close... I'd better watch out next time."
  },
  {
   "id": "s76_065",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "学園長、どうしたんで[n]すか？",
-  "en": ""
+  "en": "Principal, what's the matter?"
  },
  {
   "id": "s76_066",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "楽しませてやろうと思[n]ってね…ふふふ。",
-  "en": ""
+  "en": "I thought I'd show you lot a good time... Heh heh heh."
  },
  {
   "id": "s76_067",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "やっと帰った…",
-  "en": ""
+  "en": "She finally left..."
  },
  {
   "id": "s76_068",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "良いカードね。得した[n]わ。",
-  "en": ""
+  "en": "Nice card. Lucky me."
  },
  {
   "id": "s76_069",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "こ、これは…どう使お[n]う？",
-  "en": ""
+  "en": "Wh-What do I... How should I use this?"
  },
  {
   "id": "s76_070",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "よーし、頑張るぞー！",
-  "en": ""
+  "en": "All right, let's do thiiis!"
  },
  {
   "id": "s76_071",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "もうすぐお終いかあ。[n]意外と呆気ないわね。",
-  "en": ""
+  "en": "Almost over already? That went by faster than I thought."
  },
  {
   "id": "s76_072",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あと少し…あと少しで[n]ウチの勝利！",
-  "en": ""
+  "en": "Just a little more... Just a little more and I win!"
  },
  {
   "id": "s76_073",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "何でこんなに払わなき[n]ゃならないのよー！",
-  "en": ""
+  "en": "Why do I have to pay this muuuch!?"
  },
  {
   "id": "s76_074",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "所持金ゼロって…どう[n]しよう？",
-  "en": ""
+  "en": "I've got zero money... What do I do?"
  },
  {
   "id": "s76_075",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "このエリアはウチがい[n]ただいたわ！",
-  "en": ""
+  "en": "This area belongs to me now!"
  },
  {
   "id": "s76_076",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ふ、ふんだ！すぐに取[n]り返すもん！",
-  "en": ""
+  "en": "H-Hmph! I'll take it back in no time!"
  },
  {
   "id": "s76_077",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "この備品はコンプリー[n]ト。良い感じね。",
-  "en": ""
+  "en": "That's the complete set of this equipment. Looking good."
  },
  {
   "id": "s76_078",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あーあ、また揃え直さ[n]なきゃ…",
-  "en": ""
+  "en": "Aww, man, now I have to collect the set all over again..."
  },
  {
   "id": "s76_079",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "うあ…最悪だわ。",
-  "en": ""
+  "en": "Ugh... This is the worst."
  },
  {
   "id": "s76_080",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "うふふふ、今日はツイ[n]てるかも。",
-  "en": ""
+  "en": "Heh heh heh, maybe I'm lucky today."
  },
  {
   "id": "s76_081",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あーもう！どうしてこ[n]んな所で…",
-  "en": ""
+  "en": "Oh, come on! Why'd I have to land here...?"
  },
  {
   "id": "s76_082",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "よりにもよって、こん[n]な所で美春と…！",
-  "en": ""
+  "en": "Of all the places to be stuck with Miharu...!"
  },
  {
   "id": "s76_083",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "美春のためにわざと止[n]まったんですね。",
-  "en": ""
+  "en": "You stopped here on purpose, just for Miharu."
  },
  {
   "id": "s76_084",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "お姉さまったら…",
-  "en": ""
+  "en": "Oh, Onee-sama, you..."
  },
  {
   "id": "s76_085",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "わざとなワケないでし[n]ょうが！",
-  "en": ""
+  "en": "Like I'd ever do it on purpose!"
  },
  {
   "id": "s76_086",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "よし！なかなかの点数[n]じゃない。",
-  "en": ""
+  "en": "Yes! That's a pretty good score."
  },
  {
   "id": "s76_087",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "うう…この点数はキツ[n]いわね。",
-  "en": ""
+  "en": "Ugh... This score's gonna hurt."
  },
  {
   "id": "s76_088",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あーっ！それ、ウチの[n]備品なのに！",
-  "en": ""
+  "en": "Aaah! Hey, that's my equipment!"
  },
  {
   "id": "s76_089",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "今の、ウチの備品？誰[n]のと交換されたの！？",
-  "en": ""
+  "en": "Was that my equipment? Whose did it get swapped with!?"
  },
  {
   "id": "s76_090",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ウチにとっては死活問[n]題だわ…",
-  "en": ""
+  "en": "This is a matter of life and death for me..."
  },
  {
   "id": "s76_091",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ちょっと！買収できな[n]くなるじゃない！",
-  "en": ""
+  "en": "Hey! Now I can't buy anyone out!"
  },
  {
   "id": "s76_092",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "わあっ！いきなり！？",
-  "en": ""
+  "en": "Whoa! Out of nowhere!?"
  },
  {
   "id": "s76_093",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あーっ！それ、ウチの[n]カードなのに！",
-  "en": ""
+  "en": "Aaah! Hey, that's my card!"
  },
  {
   "id": "s76_094",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "勝手に値上げしちゃう[n]の！？",
-  "en": ""
+  "en": "You're raising the price just like that!?"
  }
 ]

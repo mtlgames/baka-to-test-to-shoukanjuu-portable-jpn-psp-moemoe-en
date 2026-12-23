@@ -4,517 +4,517 @@
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "……さて、首尾よく賞品がもらえると[n]良いのじゃが。",
-  "en": ""
+  "en": "...Well now, I only hope the prize is handed over without a hitch."
  },
  {
   "id": "s40_001",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "まあ、学園長がああ言ったわけだし、[n]賞品はもらえると思うけど……",
-  "en": ""
+  "en": "I mean, the Principal did say so herself, so I think you'll get the prize, but..."
  },
  {
   "id": "s40_002",
   "box": "story",
   "speaker": "木下優子",
   "jp": "……問題は、その後よね。",
-  "en": ""
+  "en": "...The problem is what comes after that."
  },
  {
   "id": "s40_003",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "二人とも、何故わしについてくるのじゃ。",
-  "en": ""
+  "en": "Why are the two of you following me?"
  },
  {
   "id": "s40_004",
   "box": "story",
   "speaker": "木下優子",
   "jp": "アンタが貰う賞品が気になるのよ。",
-  "en": ""
+  "en": "Because I'm curious about this prize you're getting."
  },
  {
   "id": "s40_005",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そうだよ！[n]そして、それを誰にあげるか気になるんだ！",
-  "en": ""
+  "en": "Yeah! And about who you're going to give it to!"
  },
  {
   "id": "s40_006",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "いったい何を言っておるのじゃ。[n]わしは、貰った賞品を[n]誰かに渡すつもりなど――",
-  "en": ""
+  "en": "What in the world are you talking about? I have no intention of giving my prize to any--"
  },
  {
   "id": "s40_007",
   "box": "story",
   "speaker": "木下優子",
   "jp": "アタシの知ってる人？[n]それとも、まさか別の学校？",
-  "en": ""
+  "en": "Is it somebody I know? Or don't tell me he's from another school?"
  },
  {
   "id": "s40_008",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "違うよね？[n]秀吉は僕を裏切らないよね？[n]僕らの秀吉だよね！？",
-  "en": ""
+  "en": "It's not true, right? You'd never betray me, right, Hideyoshi? You're our Hideyoshi, right!?"
  },
  {
   "id": "s40_009",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "話を聞いておるのか。[n]二人とも何を考えておるか知らんが、[n]誤解も甚だしいぞ。",
-  "en": ""
+  "en": "Are you even listening? I know not what you two are thinking, but you are gravely mistaken."
  },
  {
   "id": "s40_010",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "失礼するぞ、学園長。[n]例の賞品の件なのじゃが……",
-  "en": ""
+  "en": "Pardon the intrusion, Principal. I have come about that prize..."
  },
  {
   "id": "s40_011",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ああ、その話かい。[n]……んん？　目が悪くなったのかねぇ。[n]アンタが２人に見えるよ。",
-  "en": ""
+  "en": "Ah, that business. ...Hmm? My eyes must be going. I'm seeing two of you."
  },
  {
   "id": "s40_012",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "それはわしの姉上じゃ。",
-  "en": ""
+  "en": "That is my Sister."
  },
  {
   "id": "s40_013",
   "box": "story",
   "speaker": "木下優子",
   "jp": "２年Ａクラスの木下優子です。[n]アタシは弟の付き添いで。",
-  "en": ""
+  "en": "I'm Yuko Kinoshita, from Class 2-A. I'm here to accompany my brother."
  },
  {
   "id": "s40_014",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ああ、名前は聞いたことあるよ。",
-  "en": ""
+  "en": "Ah, yes, I've heard the name."
  },
  {
   "id": "s40_015",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "学園長、わしの成績を確認してほしいのじゃ。[n]例の物を貰う条件は満たしていると[n]思うのじゃが……",
-  "en": ""
+  "en": "Principal, I should like you to check my results. I believe I have met the terms for receiving the item in question..."
  },
  {
   "id": "s40_016",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ちょっと待ちな。",
-  "en": ""
+  "en": "Hold your horses."
  },
  {
   "id": "s40_017",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……ふむふむ。[n]まあ、確かにこれで十分さね。",
-  "en": ""
+  "en": "...Hm, hm. Well, I'll grant you, this is good enough."
  },
  {
   "id": "s40_018",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "では、よろしく頼むぞい。[n]いつ貰えるのじゃ？",
-  "en": ""
+  "en": "Then I leave it in your hands. When might I receive it?"
  },
  {
   "id": "s40_019",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "慌てなくとも、ここに予備がある。[n]一応あんたでも扱えるよう、[n]簡単な調整だけはしておいたよ。",
-  "en": ""
+  "en": "No need to rush, I've got a spare right here. Gave it a quick adjustment, too, so that even you should be able to handle it."
  },
  {
   "id": "s40_020",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "そこまでしてくれるとは思わなんだぞい。[n]恩に着るのじゃ。",
-  "en": ""
+  "en": "I never expected you to go to such trouble. I am much obliged to you."
  },
  {
   "id": "s40_021",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "勘違いするんじゃないよ。[n]使い物になるかどうか、ついでに[n]あんたで試してみようって話さね。",
-  "en": ""
+  "en": "Don't get the wrong idea. I just figured I'd use you to test whether the thing's any good, while I'm at it."
  },
  {
   "id": "s40_022",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "何度も言うが、これはもともと欠陥品だからね。[n]どんな不具合が起きるか予想できないよ？",
-  "en": ""
+  "en": "I've said it before, but this thing was a dud to begin with. There's no telling how it'll go wrong, you hear?"
  },
  {
   "id": "s40_023",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "物は使い方次第じゃ。[n]どうにかうまく使いこなしてみせる。[n]心配は無用じゃ。",
-  "en": ""
+  "en": "A tool is only as good as its user. I shall master it one way or another. You need not worry."
  },
  {
   "id": "s40_024",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "見た目と違って、見上げた根性だねぇ。[n]分かったよ、ほら、持って行きな。",
-  "en": ""
+  "en": "You've got more grit than your looks let on. All right, here, take it."
  },
  {
   "id": "s40_025",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "おお、有難い！[n]学園長、感謝するのじゃ。",
-  "en": ""
+  "en": "Oh, splendid! You have my thanks, Principal."
  },
  {
   "id": "s40_026",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "まあ、精々精進することだね。",
-  "en": ""
+  "en": "Well, just see that you keep working at it."
  },
  {
   "id": "s40_027",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "これで一件落着じゃな。",
-  "en": ""
+  "en": "And with that, all is settled."
  },
  {
   "id": "s40_028",
   "box": "story",
   "speaker": "木下優子",
   "jp": "それより秀吉、[n]その指輪、少し大きすぎない？",
-  "en": ""
+  "en": "Never mind that, Hideyoshi. Isn't that ring a bit too big?"
  },
  {
   "id": "s40_029",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "いや……これは指輪じゃないよ。[n]試召戦争で使う黒金の腕輪だよね？",
-  "en": ""
+  "en": "No... That's not a ring. It's the Black Gold Bracelet, for the Summoner Test War, isn't it?"
  },
  {
   "id": "s40_030",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "そのとおりじゃ。[n]これでわしも多少は役に立てるはずじゃ。",
-  "en": ""
+  "en": "Quite so. With this, even I should be able to make myself a little useful."
  },
  {
   "id": "s40_031",
   "box": "story",
   "speaker": "木下優子",
   "jp": "ちょっと待って！[n]秀吉が欲しかったのって……これ？[n]指輪じゃないの？",
-  "en": ""
+  "en": "Wait a second! Hideyoshi, the thing you wanted was... this? Not a ring?"
  },
  {
   "id": "s40_032",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "姉上は、さっきから何を言っておるのじゃ？[n]わしが指輪を欲しがる理由がどこにある。",
-  "en": ""
+  "en": "What have you been going on about all this time, Sister? What reason would I have to want a ring?"
  },
  {
   "id": "s40_033",
   "box": "story",
   "speaker": "木下優子",
   "jp": "アンタがそう言ったんじゃない！",
-  "en": ""
+  "en": "You're the one who said so!"
  },
  {
   "id": "s40_034",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "……わしが？",
-  "en": ""
+  "en": "...I did?"
  },
  {
   "id": "s40_035",
   "box": "story",
   "speaker": "木下優子",
   "jp": "だ、だって……顔を赤くして小さな輪っかを[n]賞品にしたって言われたら……普通は[n]好きな彼氏にあげる指輪だと思うじゃない？",
-  "en": ""
+  "en": "W-Well, you went all red and said your prize was a little ring-shaped thing... Who wouldn't think it's a ring for your boyfriend?"
  },
  {
   "id": "s40_036",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "そんなこと、あるわけなかろう！[n]何よりわしは男じゃ！　仮に指輪を[n]渡すにしても、彼氏じゃのうて彼女じゃ！",
-  "en": ""
+  "en": "As if that could ever be! I am a boy, first of all! Were I to give a ring, it would be to a girlfriend, not a boyfriend!"
  },
  {
   "id": "s40_037",
   "box": "story",
   "speaker": "木下優子",
   "jp": "ふーん、それじゃあ本当に、[n]ただの勘違いだったってわけね。",
-  "en": ""
+  "en": "Hmm. So it really was all just a misunderstanding, then."
  },
  {
   "id": "s40_038",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "最初から、そう言っておるじゃろう！",
-  "en": ""
+  "en": "I have been telling you so from the very start!"
  },
  {
   "id": "s40_039",
   "box": "story",
   "speaker": "木下優子",
   "jp": "まあとにかく、そういうことならいいわ。[n]でも秀吉、これからもアタシより先に彼氏を作っ[n]たら承知しないからね。いいこと？",
-  "en": ""
+  "en": "Well, in that case, fine. But Hideyoshi, don't you ever dare get a boyfriend before I do. Got that?"
  },
  {
   "id": "s40_040",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "わかったのじゃ……",
-  "en": ""
+  "en": "Understood..."
  },
  {
   "id": "s40_041",
   "box": "story",
   "speaker": "木下優子",
   "jp": "それじゃあ、一件落着ということで[n]アタシはこれで失礼するわ。",
-  "en": ""
+  "en": "Well then, now that that's all settled, I'll be going."
  },
  {
   "id": "s40_042",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ごめん秀吉……ただの勘違いだったんだね。[n]でも、良かったよ……",
-  "en": ""
+  "en": "Sorry, Hideyoshi... So it was just a misunderstanding. But man, I'm so glad..."
  },
  {
   "id": "s40_043",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "何が良かったのじゃ？",
-  "en": ""
+  "en": "Glad of what?"
  },
  {
   "id": "s40_044",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "だって秀吉には僕がいるじゃないか！[n]他の人と付き合うなんて、[n]そんなの耐えられないよ！",
-  "en": ""
+  "en": "I mean, Hideyoshi, you've got me! You, going out with somebody else? I couldn't bear it!"
  },
  {
   "id": "s40_045",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "明久、突然何を言い出すのじゃ！？",
-  "en": ""
+  "en": "Akihisa, what are you saying all of a sudden!?"
  },
  {
   "id": "s40_046",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "放っとけ。[n]そいつがおかしいのは、元からだ。",
-  "en": ""
+  "en": "Leave him be. That guy's been wrong in the head from the start."
  },
  {
   "id": "s40_047",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "雄二、どうしてここに？",
-  "en": ""
+  "en": "Yuji, what are you doing here?"
  },
  {
   "id": "s40_048",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "ムッツリーニから、[n]秀吉が賞品を貰ったって聞いてな。[n]彼氏にやるんだって？",
-  "en": ""
+  "en": "Heard from Muttsulini that Hideyoshi got his prize. You're giving it to your boyfriend, huh?"
  },
  {
   "id": "s40_049",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "それは誤解じゃ！[n]わしが貰ったのはこれ、黒金の腕輪じゃ。",
-  "en": ""
+  "en": "That is a misunderstanding! What I received is this, the Black Gold Bracelet."
  },
  {
   "id": "s40_050",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "物好きなヤツだな。[n]それは紛れもなく欠陥品だぞ？",
-  "en": ""
+  "en": "You've got weird taste. You know that thing's a dud, plain and simple, right?"
  },
  {
   "id": "s40_051",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "わかっておる。[n]じゃが、学園長がわしにも扱えるよう[n]調整してくれたのじゃ。",
-  "en": ""
+  "en": "I am aware. However, the Principal has adjusted it so that even I can handle it."
  },
  {
   "id": "s40_052",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "ババアが？[n]そいつはどうにも信用ならねーな。",
-  "en": ""
+  "en": "The hag did? Now that I don't trust one bit."
  },
  {
   "id": "s40_053",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "多少の不具合は出るかもしれんがな。[n]それでも、どうにか使いこなすつもりじゃ。",
-  "en": ""
+  "en": "It may well act up a little. Even so, I intend to master it somehow."
  },
  {
   "id": "s40_054",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "なら、試してみようぜ。[n]ちゃんと使えるかどうか、[n]とにかく確かめてみないとな。",
-  "en": ""
+  "en": "Then let's give it a shot. Gotta find out if the thing even works."
  },
  {
   "id": "s40_055",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "そうじゃのう。[n]では――起動！",
-  "en": ""
+  "en": "Quite so. Then... Activate!"
  },
  {
   "id": "s40_056",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "おお、どうやらうまくいったようじゃ。",
-  "en": ""
+  "en": "Oh, it seems to have gone well."
  },
  {
   "id": "s40_057",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "……まだだ。[n]ちゃんと召喚獣を呼び出せなきゃ意味がねえ。",
-  "en": ""
+  "en": "...Not yet. It's no good unless you can actually call out your avatar."
  },
  {
   "id": "s40_058",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "ならば――試獣召喚！",
-  "en": ""
+  "en": "In that case... Summon!"
  },
  {
   "id": "s40_059",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "どう、秀吉？",
-  "en": ""
+  "en": "How is it, Hideyoshi?"
  },
  {
   "id": "s40_060",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "特に問題は無いようじゃ。[n]以前のように爆発もしないようじゃのう。",
-  "en": ""
+  "en": "There seems to be no particular problem. Nor does it explode as it did before."
  },
  {
   "id": "s40_061",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "……待て。[n]見てみろ、召喚獣の様子がおかしいぞ？",
-  "en": ""
+  "en": "...Hold on. Take a look. Isn't there something off about your avatar?"
  },
  {
   "id": "s40_062",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ほんとだ……服をはだけて……[n]ちょっと色っぽくなっているような……",
-  "en": ""
+  "en": "You're right... Its clothes are all disheveled... It looks sort of glamorous, somehow..."
  },
  {
   "id": "s40_063",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "なんじゃと……？",
-  "en": ""
+  "en": "What did you say...?"
  },
  {
   "id": "s40_064",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "腕輪を調整したことで、[n]別の不具合が出たんじゃないのか？",
-  "en": ""
+  "en": "Maybe adjusting the bracelet made it go wrong in a whole new way?"
  },
  {
   "id": "s40_065",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………これは、売れる！",
-  "en": ""
+  "en": "...This will sell!"
  },
  {
   "id": "s40_066",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "ムッツリーニ、いつの間に来たのじゃ！？",
-  "en": ""
+  "en": "Muttsulini, when did you get here!?"
  },
  {
   "id": "s40_067",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……いいからセクシーポーズを！",
-  "en": ""
+  "en": "...Never mind that. Strike a glamorous pose!"
  },
  {
   "id": "s40_068",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "セ、セクシーポーズじゃと！？[n]なにゆえわしが……",
-  "en": ""
+  "en": "A g-glamorous pose!? Why ever should I..."
  },
  {
   "id": "s40_069",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……早く！[n]召喚獣といっしょに！",
-  "en": ""
+  "en": "...Hurry! Together with the avatar!"
  },
  {
   "id": "s40_070",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "し、仕方がないのう……こ、こうか？",
-  "en": ""
+  "en": "I-I suppose I have no choice... L-Like this?"
  },
  {
   "id": "s40_071",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ウオオオオ！？　イイ！　イイよ秀吉！！[n]すごくいい！",
-  "en": ""
+  "en": "Whoooooa!? Nice! That's nice, Hideyoshi!! That's so great!"
  },
  {
   "id": "s40_072",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……ッ！　……ッ！",
-  "en": ""
+  "en": "...! ...!"
  },
  {
   "id": "s40_073",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "やっぱり、あまり使えそうにないな。[n]この腕輪は……",
-  "en": ""
+  "en": "Yeah, I figured. Doesn't look like it'll be much use, this bracelet..."
  }
 ]

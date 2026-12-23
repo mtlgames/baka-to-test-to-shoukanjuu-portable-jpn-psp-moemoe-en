@@ -4,153 +4,153 @@
   "box": "system",
   "max": 51,
   "jp": "バカとテストと召喚獣　ポータブル",
-  "en": ""
+  "en": "Baka and Test: Summon the Beasts Portable"
  },
  {
   "id": "sys_13AE90",
   "box": "system",
   "max": 51,
   "jp": "バカとテストと召喚獣　ポータブル",
-  "en": ""
+  "en": "Baka and Test: Summon the Beasts Portable"
  },
  {
   "id": "sys_13AEC8",
   "box": "system",
   "max": 19,
   "jp": "ゲームデータ",
-  "en": ""
+  "en": "Game Data"
  },
  {
   "id": "sys_13AEE0",
   "box": "system",
   "max": 43,
   "jp": "ゲームデータが入っています。",
-  "en": ""
+  "en": "Contains the game data."
  },
  {
   "id": "sys_13AF20",
   "box": "system",
   "max": 207,
   "jp": "データの値が不正のため、記録メディアからの読み込みに失敗しました。 [n]ゲームデータが読み込めなかったため、 [n]読み込み先をUMD®に変更しました。",
-  "en": ""
+  "en": "The data is corrupted and could not be read from the storage media. [n]The game data could not be loaded, [n]so it will be read from the UMD® instead."
  },
  {
   "id": "sys_13AFF0",
   "box": "system",
   "max": 103,
   "jp": "ゲームデータが読み込めなかったため、 [n]読み込み先をUMD®に変更しました。",
-  "en": ""
+  "en": "The game data could not be loaded, [n]so it will be read from the UMD® instead."
  },
  {
   "id": "sys_13B058",
   "box": "system",
   "max": 183,
   "jp": "記録メディアにゲームデータが [n]入っていませんでした。 [n]ゲームデータが読み込めなかったため、 [n]読み込み先をUMD®に変更しました。",
-  "en": ""
+  "en": "There was no game data on the storage media. [n]The game data could not be loaded, [n]so it will be read from the UMD® instead."
  },
  {
   "id": "sys_13B1F8",
   "box": "system",
   "max": 51,
   "jp": "バカとテストと召喚獣　ポータブル",
-  "en": ""
+  "en": "Baka and Test: Summon the Beasts Portable"
  },
  {
   "id": "sys_13B230",
   "box": "system",
   "max": 19,
   "jp": "セーブデータ",
-  "en": ""
+  "en": "Save Data"
  },
  {
   "id": "sys_13B248",
   "box": "system",
   "max": 135,
   "jp": "バカとテストと召喚獣　ポータブルの [n]セーブデータです。 [n]進行やクリア情報も含まれています。",
-  "en": ""
+  "en": "Save data for Baka and Test: Summon the Beasts Portable. [n]Contains your progress and cleared stories."
  },
  {
   "id": "sys_13B31C",
   "box": "system",
   "max": 211,
   "jp": "空き容量が不足しています。 [n]データのセーブには記録メディアにあと[n]%dKB以上の空き容量が必要です。 [n]セーブデータ削除ユーティリティを起動しますか？",
-  "en": ""
+  "en": "There is not enough free space. [n]Saving needs at least %dKB more free space [n]on the storage media. [n]Start the save data deletion utility?"
  },
  {
   "id": "sys_13B3F0",
   "box": "system",
   "max": 207,
   "jp": "空き容量が不足しています。 [n]データのセーブには記録メディアに[n]%dKB以上の空き容量が必要です。 [n]セーブデータ削除ユーティリティを起動しますか？",
-  "en": ""
+  "en": "There is not enough free space. [n]Saving needs at least %dKB of free space [n]on the storage media. [n]Start the save data deletion utility?"
  },
  {
   "id": "sys_13B4C0",
   "box": "system",
   "max": 91,
   "jp": "データのファイルサイズが違うため、 [n]ロードできませんでした。",
-  "en": ""
+  "en": "The data could not be loaded: [n]its file size is wrong."
  },
  {
   "id": "sys_13B51C",
   "box": "system",
   "max": 51,
   "jp": "ファイルのチェックに失敗しました。",
-  "en": ""
+  "en": "The file check failed."
  },
  {
   "id": "sys_13B550",
   "box": "system",
   "max": 51,
   "jp": "ファイルのセーブに失敗しました。",
-  "en": ""
+  "en": "The file could not be saved."
  },
  {
   "id": "sys_13B584",
   "box": "system",
   "max": 51,
   "jp": "ファイルのロードに失敗しました。",
-  "en": ""
+  "en": "The file could not be loaded."
  },
  {
   "id": "sys_13B5B8",
   "box": "system",
   "max": 47,
   "jp": "ファイルの削除に失敗しました。",
-  "en": ""
+  "en": "The file could not be deleted."
  },
  {
   "id": "sys_13B5E8",
   "box": "system",
   "max": 95,
   "jp": "インストールに失敗しました。 [n]インストール作業を終了しますか？",
-  "en": ""
+  "en": "The installation failed. [n]Stop installing?"
  },
  {
   "id": "sys_13B648",
   "box": "system",
   "max": 95,
   "jp": "インストールが中断されました。 [n]インストール作業を終了しますか？",
-  "en": ""
+  "en": "The installation was interrupted. [n]Stop installing?"
  },
  {
   "id": "sys_13B6A8",
   "box": "system",
   "max": 71,
   "jp": "セーブデータ削除ユーティリティを起動しますか？",
-  "en": ""
+  "en": "Start the save data deletion utility?"
  },
  {
   "id": "sys_13B6F0",
   "box": "system",
   "max": 51,
   "jp": "操作により、処理が中断されました。",
-  "en": ""
+  "en": "The process was canceled by the user."
  },
  {
   "id": "sfo_title",
   "box": "system",
   "max": 127,
   "jp": "バカとテストと召喚獣 ポータブル",
-  "en": ""
+  "en": "Baka and Test: Summon the Beasts Portable"
  }
 ]

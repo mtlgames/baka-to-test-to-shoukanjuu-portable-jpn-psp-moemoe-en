@@ -4,685 +4,685 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "姫路さんと会えるなん[n]て、ラッキーだなあ。",
-  "en": ""
+  "en": "Running into you, Himeji-san? This is my lucky day!"
  },
  {
   "id": "s74_001",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "明久くん、私も嬉しい[n]です。",
-  "en": ""
+  "en": "I'm happy to see you too, Akihisa-kun."
  },
  {
   "id": "s74_002",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "美波、こんな所でノン[n]ビリしてていいの？",
-  "en": ""
+  "en": "Minami, should you really be lazing around here?"
  },
  {
   "id": "s74_003",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "今の言葉、そのままア[n]ンタに返すわ。",
-  "en": ""
+  "en": "Right back at you, pal."
  },
  {
   "id": "s74_004",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "なんだ、誰かいると思[n]ったら…雄二か。",
-  "en": ""
+  "en": "Huh, I thought somebody was here... It's just Yuji."
  },
  {
   "id": "s74_005",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "なんだとはなんだ！",
-  "en": ""
+  "en": "What do you mean, \"just\"!?"
  },
  {
   "id": "s74_006",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "秀吉、ここで僕を待っ[n]ててくれたんだね！",
-  "en": ""
+  "en": "Hideyoshi, you were waiting here for me!"
  },
  {
   "id": "s74_007",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "誰も待っておらぬ。と[n]んだ勘違いじゃ。",
-  "en": ""
+  "en": "I wait for no one. You are gravely mistaken."
  },
  {
   "id": "s74_008",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ムッツリーニ、立ち止[n]まって何してるの？",
-  "en": ""
+  "en": "Muttsulini, what are you doing just standing there?"
  },
  {
   "id": "s74_009",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "自主トレ。",
-  "en": ""
+  "en": "Solo training."
  },
  {
   "id": "s74_010",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "霧島さん、ごめんね。[n]雄二じゃなくて。",
-  "en": ""
+  "en": "Sorry, Kirishima-san. I'm not Yuji."
  },
  {
   "id": "s74_011",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…見ればわかる。",
-  "en": ""
+  "en": "...I can see that."
  },
  {
   "id": "s74_012",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "あれ？木下さん、こん[n]な所にいたんだ。",
-  "en": ""
+  "en": "Huh? Kinoshita-san, so this is where you were."
  },
  {
   "id": "s74_013",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "いちゃ悪いの？",
-  "en": ""
+  "en": "Is that a problem?"
  },
  {
   "id": "s74_014",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "や、やあ…清水さん。[n]偶然だね！",
-  "en": ""
+  "en": "H-Hey there... Shimizu-san. What a coincidence!"
  },
  {
   "id": "s74_015",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "気安く話し掛けないで[n]ください。",
-  "en": ""
+  "en": "Kindly don't talk to me as if we were friends."
  },
  {
   "id": "s74_016",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "姫路さん、僕と対戦し[n]てくれる？",
-  "en": ""
+  "en": "Himeji-san, will you battle me?"
  },
  {
   "id": "s74_017",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい、喜んで。でも手[n]加減はなしですよ？",
-  "en": ""
+  "en": "Yes, gladly. But no holding back, okay?"
  },
  {
   "id": "s74_018",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "行くよ、美波！",
-  "en": ""
+  "en": "Here I come, Minami!"
  },
  {
   "id": "s74_019",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "いつでもどうぞ。返り[n]討ちにしてあげるわ！",
-  "en": ""
+  "en": "Anytime. I'll send you home crying!"
  },
  {
   "id": "s74_020",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "雄二なら、僕でも勝[n]てそうだな…",
-  "en": ""
+  "en": "If it's Yuji, even I could probably win..."
  },
  {
   "id": "s74_021",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "おい、明久。おまえ今[n]なんつった？",
-  "en": ""
+  "en": "Hey, Akihisa. What'd you just say?"
  },
  {
   "id": "s74_022",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "秀吉、この備品、僕が[n]もらうよ！",
-  "en": ""
+  "en": "Hideyoshi, this equipment is mine now!"
  },
  {
   "id": "s74_023",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "簡単に奪えると思った[n]ら大間違いじゃ。",
-  "en": ""
+  "en": "If you think it easily taken, you are sorely mistaken."
  },
  {
   "id": "s74_024",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "いざ尋常に…勝負だ！[n]ムッツリーニ！",
-  "en": ""
+  "en": "Fair and square... Let's do this, Muttsulini!"
  },
  {
   "id": "s74_025",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…受けて立つ。",
-  "en": ""
+  "en": "...Challenge accepted."
  },
  {
   "id": "s74_026",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "霧島さん、僕と勝負し[n]てくれ！",
-  "en": ""
+  "en": "Kirishima-san, fight me!"
  },
  {
   "id": "s74_027",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…わかった。でも勝敗[n]は見えてる。",
-  "en": ""
+  "en": "...All right. But the outcome is already clear."
  },
  {
   "id": "s74_028",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "強敵だけど…やるしか[n]ない！",
-  "en": ""
+  "en": "She's a tough one... but I've got no choice!"
  },
  {
   "id": "s74_029",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "飛んで火に入る夏の虫[n]ってとこかしら。",
-  "en": ""
+  "en": "Like a moth to the flame, I see."
  },
  {
   "id": "s74_030",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "清水さん、勝負だ！",
-  "en": ""
+  "en": "Shimizu-san, let's battle!"
  },
  {
   "id": "s74_031",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "１秒で挽き肉にしてあ[n]げます。",
-  "en": ""
+  "en": "I shall make mincemeat of you in one second."
  },
  {
   "id": "s74_032",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ごめん、姫路さん。",
-  "en": ""
+  "en": "Sorry, Himeji-san."
  },
  {
   "id": "s74_033",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ううん、おめでとう。[n]明久くん。",
-  "en": ""
+  "en": "No, it's fine. Congratulations, Akihisa-kun."
  },
  {
   "id": "s74_034",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、わかってるな。[n]戦死者は補習だ。",
-  "en": ""
+  "en": "Himeji, you know the rule. Casualties go to remedial class."
  },
  {
   "id": "s74_035",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい。宜しくお願いし[n]ます。",
-  "en": ""
+  "en": "Yes, sir. I'll be in your care."
  },
  {
   "id": "s74_036",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "僕の勝ちだね、美波。",
-  "en": ""
+  "en": "Looks like I win, Minami."
  },
  {
   "id": "s74_037",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ウチがアキに負けるな[n]んて…",
-  "en": ""
+  "en": "I can't believe I lost to Aki..."
  },
  {
   "id": "s74_038",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "０点になった戦死者は[n]補習！",
-  "en": ""
+  "en": "Casualties with 0 points go to remedial class!"
  },
  {
   "id": "s74_039",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "ウチがアキに負けるな[n]んて…",
-  "en": ""
+  "en": "I can't believe I lost to Aki..."
  },
  {
   "id": "s74_040",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "雄二、見た？これが僕[n]の実力さ。",
-  "en": ""
+  "en": "See that, Yuji? That's what I can really do."
  },
  {
   "id": "s74_041",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "人生最大の屈辱だぜ…",
-  "en": ""
+  "en": "Biggest humiliation of my life..."
  },
  {
   "id": "s74_042",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習ー！",
-  "en": ""
+  "en": "Casualties go to remedial claaass!"
  },
  {
   "id": "s74_043",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "くそっ…こんなところ[n]で時間を食うとは。",
-  "en": ""
+  "en": "Damn... Can't believe I'm wasting time here."
  },
  {
   "id": "s74_044",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "秀吉、ここの備品はも[n]らったよ！",
-  "en": ""
+  "en": "Hideyoshi, I'll be taking this equipment!"
  },
  {
   "id": "s74_045",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "明久、覚えておれ！",
-  "en": ""
+  "en": "Akihisa, I shall remember this!"
  },
  {
   "id": "s74_046",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習ー！",
-  "en": ""
+  "en": "Casualties go to remedial claaass!"
  },
  {
   "id": "s74_047",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "そう大きな声を出さん[n]でもわかっておる…",
-  "en": ""
+  "en": "I am well aware. There is no need to shout so..."
  },
  {
   "id": "s74_048",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "残念だったね、ムッツ[n]リーニ。",
-  "en": ""
+  "en": "Too bad, Muttsulini."
  },
  {
   "id": "s74_049",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…不覚。",
-  "en": ""
+  "en": "...Careless of me."
  },
  {
   "id": "s74_050",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習だ！",
-  "en": ""
+  "en": "Casualties go to remedial class!"
  },
  {
   "id": "s74_051",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…できれば補習は遠慮[n]したい。",
-  "en": ""
+  "en": "...Would prefer to skip remedial class."
  },
  {
   "id": "s74_052",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "こんな奇跡が起きるな[n]んて…！",
-  "en": ""
+  "en": "I can't believe a miracle like this happened...!"
  },
  {
   "id": "s74_053",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…次は負けない。",
-  "en": ""
+  "en": "...I will not lose next time."
  },
  {
   "id": "s74_054",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "霧島、わかってるな。[n]戦死者は補習だ。",
-  "en": ""
+  "en": "Kirishima, you know the rule. Casualties go to remedial class."
  },
  {
   "id": "s74_055",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…早く済ませて復帰す[n]る。",
-  "en": ""
+  "en": "...I will finish quickly and return."
  },
  {
   "id": "s74_056",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "やった！これぞジャイ[n]アントキリングだ！",
-  "en": ""
+  "en": "I did it! Now that's what I call slaying a giant!"
  },
  {
   "id": "s74_057",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "さりげなく自分がバカ[n]だと認めてるわね。",
-  "en": ""
+  "en": "You did just casually admit you're an idiot, you know."
  },
  {
   "id": "s74_058",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "木下、戦死者は補習！",
-  "en": ""
+  "en": "Kinoshita, casualties go to remedial class!"
  },
  {
   "id": "s74_059",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "わかってます。",
-  "en": ""
+  "en": "I'm aware, sir."
  },
  {
   "id": "s74_060",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "清水さんに勝った！",
-  "en": ""
+  "en": "I beat Shimizu-san!"
  },
  {
   "id": "s74_061",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "何てことするんですか[n]この豚野郎！",
-  "en": ""
+  "en": "How could you do such a thing, you swine!"
  },
  {
   "id": "s74_062",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "清水、戦死者は補習！",
-  "en": ""
+  "en": "Shimizu, casualties go to remedial class!"
  },
  {
   "id": "s74_063",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "ええっ、そんなぁ〜！",
-  "en": ""
+  "en": "Whaaat? Oh, nooo!"
  },
  {
   "id": "s74_064",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ふう、どうにか負けず[n]に済んだみたいだ。",
-  "en": ""
+  "en": "Phew, looks like I managed not to lose."
  },
  {
   "id": "s74_065",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "学園長！こんな所に出[n]てこなくていいよ！",
-  "en": ""
+  "en": "Principal! You don't have to come all the way out here!"
  },
  {
   "id": "s74_066",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "なに、ちょっとした刺[n]激を与えるだけさね。",
-  "en": ""
+  "en": "Hmph, I'm just here to spice things up a little."
  },
  {
   "id": "s74_067",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "さんざん好きなことを[n]して帰って行ったよ…",
-  "en": ""
+  "en": "She did whatever she pleased and then went home..."
  },
  {
   "id": "s74_068",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よし！これは良いカー[n]ド！",
-  "en": ""
+  "en": "All right! This is a good card!"
  },
  {
   "id": "s74_069",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "な、なんだってー！？",
-  "en": ""
+  "en": "Wh-What did you saaay!?"
  },
  {
   "id": "s74_070",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よーし、頑張ってトッ[n]プを目指すぞ！",
-  "en": ""
+  "en": "All right, I'm going all out for first place!"
  },
  {
   "id": "s74_071",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "この勝負も、あと少し[n]で終わりか…",
-  "en": ""
+  "en": "So this match is almost over too..."
  },
  {
   "id": "s74_072",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "最後まで気は抜けない[n]な。",
-  "en": ""
+  "en": "I can't let my guard down till the very end."
  },
  {
   "id": "s74_073",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よし、このまま行けば[n]勝てる！",
-  "en": ""
+  "en": "All right, if I keep this up, I can win!"
  },
  {
   "id": "s74_074",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "このままじゃ破産し[n]ちゃうよ…",
-  "en": ""
+  "en": "At this rate, I'll go bankrupt..."
  },
  {
   "id": "s74_075",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "僕の生活費が…って、[n]これ仮想通貨だっけ。",
-  "en": ""
+  "en": "My living expenses...! Oh wait, this is virtual currency."
  },
  {
   "id": "s74_076",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "このエリアの備品は、[n]全部僕のものだ！",
-  "en": ""
+  "en": "All the equipment in this area is mine!"
  },
  {
   "id": "s74_077",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "せっかく独占してたの[n]に…",
-  "en": ""
+  "en": "And I had the whole place to myself, too..."
  },
  {
   "id": "s74_078",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よし、これでこの種類[n]の備品は揃ったぞ！",
-  "en": ""
+  "en": "All right, that's the full set of this equipment!"
  },
  {
   "id": "s74_079",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ああっ！せっかく揃え[n]てたのに…",
-  "en": ""
+  "en": "Aaah! And I'd finally collected the whole set..."
  },
  {
   "id": "s74_080",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "何度回してもいい目が[n]出ないよ！",
-  "en": ""
+  "en": "I spin and spin, but I never get a good number!"
  },
  {
   "id": "s74_081",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "何か細工がしてあるん[n]じゃないの！？",
-  "en": ""
+  "en": "Are you sure this thing isn't rigged!?"
  },
  {
   "id": "s74_082",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "今日はなんだかツイて[n]るなあ。",
-  "en": ""
+  "en": "I feel kinda lucky today."
  },
  {
   "id": "s74_083",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "慌てない、慌てない。",
-  "en": ""
+  "en": "No need to rush, no need to rush."
  },
  {
   "id": "s74_084",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "急がば休めって、昔の[n]偉い人も言ってるし。",
-  "en": ""
+  "en": "Like some wise old guy once said, \"Haste makes rest.\""
  },
  {
   "id": "s74_085",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ここで一回休みかあ。",
-  "en": ""
+  "en": "So I skip a turn here, huh?"
  },
  {
   "id": "s74_086",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "でも、姫路さんと一緒[n]ならそれもいいかな。",
-  "en": ""
+  "en": "But if I'm with Himeji-san, maybe that's not so bad."
  },
  {
   "id": "s74_087",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "わ、私も、明久くんと[n]一緒なら…",
-  "en": ""
+  "en": "I-If I'm with you, Akihisa-kun, then I also..."
  },
  {
   "id": "s74_088",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ストライカー・シグマ[n]Ｖは伊達じゃない！",
-  "en": ""
+  "en": "Striker Sigma V isn't just for show!"
  },
  {
   "id": "s74_089",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "もっといい点が取れる[n]と思ったんだけど…",
-  "en": ""
+  "en": "I really thought I'd get a better score..."
  },
  {
   "id": "s74_090",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ま、いつものことだし[n]気にしないでおこう。",
-  "en": ""
+  "en": "Oh well, same as always. I won't let it bother me."
  },
  {
   "id": "s74_091",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ババア長、勝手な事し[n]ないでよ！",
-  "en": ""
+  "en": "Principal Hag, don't go doing whatever you like!"
  },
  {
   "id": "s74_092",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ええと…何がどうなっ[n]たんだっけ！？",
-  "en": ""
+  "en": "Umm... What just happened to what now!?"
  },
  {
   "id": "s74_093",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ああっ！僕のなけなし[n]の点数が！？",
-  "en": ""
+  "en": "Aaah! What few points I had...!?"
  },
  {
   "id": "s74_094",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "生徒の所持金を狙うな[n]んて！意地汚いよ！",
-  "en": ""
+  "en": "Going after your students' money!? That's so greedy!"
  },
  {
   "id": "s74_095",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "え？移動させられたの[n]って僕？ここどこ？",
-  "en": ""
+  "en": "Huh? I'm the one who got moved? Where am I?"
  },
  {
   "id": "s74_096",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ああっ！ここぞという[n]時のための切り札が！",
-  "en": ""
+  "en": "Aaah! I was saving that trump card for the right moment!"
  },
  {
   "id": "s74_097",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "値上がりした！？",
-  "en": ""
+  "en": "The price went up!?"
  }
 ]

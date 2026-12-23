@@ -4,216 +4,216 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "ババア、入るぞ。",
-  "en": ""
+  "en": "Hag, we're coming in."
  },
  {
   "id": "s09_001",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "なんだい。[n]入る前はノックしろと言ったはずだよ？",
-  "en": ""
+  "en": "What is it now? I'm sure I told you to knock before you come in."
  },
  {
   "id": "s09_002",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "耳が遠くて聞こえないだろうから、[n]学園長に気を遣って[n]自主的に省略してるんですよ。",
-  "en": ""
+  "en": "We figured you're too hard of hearing to notice, Principal, so we skip it on our own, out of consideration for you."
  },
  {
   "id": "s09_003",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "そういうことだ。[n]それより、さっきのことで質問がある。",
-  "en": ""
+  "en": "That's how it is. Anyway, got a question about what you said earlier."
  },
  {
   "id": "s09_004",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "別のヤツに聞きな。[n]アタシは暇じゃないんだ。[n]とっとと出て行きな。",
-  "en": ""
+  "en": "Go ask somebody else. I haven't got time to spare. Now get out of here."
  },
  {
   "id": "s09_005",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "姫路さん、よかったね。[n]学園長が答えてくれるって。",
-  "en": ""
+  "en": "Good news, Himeji-san. The Principal says she'll answer you."
  },
  {
   "id": "s09_006",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "ええっ！？[n]…………学園長、本当によろしいですか？",
-  "en": ""
+  "en": "Whaaat!? ...Principal, is it really all right?"
  },
  {
   "id": "s09_007",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ハァ……無理だと言っても、[n]このバカジャリどもは本当に聞きゃしないねえ。[n]手短に済ませな。",
-  "en": ""
+  "en": "Haah... Even if I say no, these idiot brats never do listen. Make it short."
  },
  {
   "id": "s09_008",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "は、はい、分かりました！[n]あの、先ほどの賞品のことなのですが、[n]どんな物でもいいのでしょうか。",
-  "en": ""
+  "en": "Y-Yes, ma'am! Um, it's about the prize you mentioned earlier. May it really be anything at all?"
  },
  {
   "id": "s09_009",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "回りくどいねえ。[n]何が欲しいんだい？　言ってみな。",
-  "en": ""
+  "en": "Quit beating around the bush. What is it you want? Out with it."
  },
  {
   "id": "s09_010",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "新しいお料理道具です。[n]私、お世話になってる皆さんに[n]お料理を作りたいんです。",
-  "en": ""
+  "en": "New cooking tools. I'd like to cook for everyone who's always been so good to me."
  },
  {
   "id": "s09_011",
   "box": "story",
   "speaker": "みんな（吉井明久＆坂本雄二＆木下秀吉＆土屋康太）",
   "jp": "ッッッ！？",
-  "en": ""
+  "en": "...!?"
  },
  {
   "id": "s09_012",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "……ヤバいよ！　どうする？",
-  "en": ""
+  "en": "...This is bad! What do we do?"
  },
  {
   "id": "s09_013",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "ああ……姫路の料理は劇物だ。[n]今までに何度も殺されかけてるしな。",
-  "en": ""
+  "en": "Yeah... Himeji's cooking is a toxic substance. It's nearly killed us plenty of times already."
  },
  {
   "id": "s09_014",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "どうするのじゃ？[n]このまま姫路が勝てば、死あるのみ、じゃぞ？",
-  "en": ""
+  "en": "What shall we do? If Himeji wins, only death awaits us, I fear."
  },
  {
   "id": "s09_015",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………断固阻止……！",
-  "en": ""
+  "en": "...Must be stopped at all costs...!"
  },
  {
   "id": "s09_016",
   "box": "story",
   "speaker": "島田美波",
   "jp": "ねえアキ達、何をこそこそ話してるの？",
-  "en": ""
+  "en": "Hey, Aki, what are you guys whispering about?"
  },
  {
   "id": "s09_017",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ななな何でもないよ！[n]ねえ、雄二！？",
-  "en": ""
+  "en": "N-N-N-Nothing at all! Right, Yuji!?"
  },
  {
   "id": "s09_018",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "あ、ああっ、姫路、頑張れよ。[n]だが、ほどほどにだ。いいか、無理はするな。",
-  "en": ""
+  "en": "Y-Yeah! Good luck, Himeji. But don't overdo it. You hear me? No pushing yourself."
  },
  {
   "id": "s09_019",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "そ、そのとおり！　無理は禁物じゃ。",
-  "en": ""
+  "en": "Qu-Quite so! Overexertion would never do."
  },
  {
   "id": "s09_020",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "でも、新しいお料理道具で、[n]皆さんに、たくさん召し上がって[n]もらいたいですから！",
-  "en": ""
+  "en": "But I want everyone to eat lots and lots of the food I make with my new cooking tools!"
  },
  {
   "id": "s09_021",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そ、その気持ちだけでもすごく嬉しいよ。[n]あは……あははは……皆……どうしよう？",
-  "en": ""
+  "en": "J-Just the thought makes me really happy. Aha... Ahahaha... Guys... what do we do?"
  },
  {
   "id": "s09_022",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "姫路に勝たせないようにするしかない。[n]俺達の命のために。",
-  "en": ""
+  "en": "We've got no choice but to keep Himeji from winning. For the sake of our lives."
  },
  {
   "id": "s09_023",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "死中に活を求める……それしかないようじゃの。",
-  "en": ""
+  "en": "To seek life in the jaws of death... It seems there is no other way."
  },
  {
   "id": "s09_024",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……絶対に負けられない……！",
-  "en": ""
+  "en": "...Defeat is not an option...!"
  },
  {
   "id": "s09_025",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そうだね、明日の朝日を生きて拝むんだ！[n]皆、がんばろう！",
-  "en": ""
+  "en": "Right, we're going to live to see tomorrow's sunrise! Let's do this, guys!"
  },
  {
   "id": "s09_026",
   "box": "story",
   "speaker": "みんな（吉井明久＆坂本雄二＆木下秀吉＆土屋康太）",
   "jp": "オーーーッ！！",
-  "en": ""
+  "en": "Yeaaaah!!"
  },
  {
   "id": "s09_027",
   "box": "story",
   "speaker": "島田美波",
   "jp": "……あれ、円陣なんか組んじゃってる。[n]アキ達、すごく気合入ってるみたいね。",
-  "en": ""
+  "en": "...Huh, they're even getting in a huddle. Aki and the guys seem really fired up."
  },
  {
   "id": "s09_028",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "そうですね。[n]あんなに張り切ってたら、終わる頃には[n]ヘトヘトになってそうですね。",
-  "en": ""
+  "en": "They do, don't they? If they go at it that hard, they'll be worn out by the time it's over."
  },
  {
   "id": "s09_029",
   "box": "story",
   "speaker": "島田美波",
   "jp": "ちょうどいいじゃない。[n]賞品にお料理道具をもらって、[n]アキ達に何か作ってあげるんでしょ？",
-  "en": ""
+  "en": "Isn't that perfect? You'll get cooking tools as your prize and make something for Aki and the guys, right?"
  },
  {
   "id": "s09_030",
   "box": "story",
   "speaker": "姫路瑞希",
   "jp": "ええ、そうですね。頑張りますっ！",
-  "en": ""
+  "en": "Yes, that's right. I'll do my best!"
  }
 ]

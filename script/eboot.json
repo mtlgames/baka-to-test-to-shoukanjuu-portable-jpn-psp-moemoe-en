@@ -4,1917 +4,1917 @@
   "box": "tile_name",
   "ptr": "157108",
   "jp": "スタート地点",
-  "en": ""
+  "en": "Start Square"
  },
  {
   "id": "board_001",
   "box": "tile_name",
   "ptr": "15710C",
   "jp": "チェックポイントＡ",
-  "en": ""
+  "en": "Checkpoint A"
  },
  {
   "id": "board_002",
   "box": "tile_name",
   "ptr": "157110",
   "jp": "チェックポイントＢ",
-  "en": ""
+  "en": "Checkpoint B"
  },
  {
   "id": "board_003",
   "box": "tile_name",
   "ptr": "157114",
   "jp": "チェックポイントＣ",
-  "en": ""
+  "en": "Checkpoint C"
  },
  {
   "id": "board_004",
   "box": "tile_name",
   "ptr": "157118",
   "jp": "チェックポイントＤ",
-  "en": ""
+  "en": "Checkpoint D"
  },
  {
   "id": "board_005",
   "box": "tile_name",
   "ptr": "15711C",
   "jp": "カード",
-  "en": ""
+  "en": "Card"
  },
  {
   "id": "board_006",
   "box": "tile_name",
   "ptr": "157120",
   "jp": "一回休み",
-  "en": ""
+  "en": "Skip a Turn"
  },
  {
   "id": "board_007",
   "box": "tile_name",
   "ptr": "157124",
   "jp": "ジャンプＡ",
-  "en": ""
+  "en": "Jump A"
  },
  {
   "id": "board_008",
   "box": "tile_name",
   "ptr": "157128",
   "jp": "ジャンプＢ",
-  "en": ""
+  "en": "Jump B"
  },
  {
   "id": "board_009",
   "box": "tile_name",
   "ptr": "15712C",
   "jp": "強制移動",
-  "en": ""
+  "en": "Forced Move"
  },
  {
   "id": "board_010",
   "box": "sell_type",
   "ptr": "157130",
   "jp": "机",
-  "en": ""
+  "en": "Desk"
  },
  {
   "id": "board_011",
   "box": "sell_type",
   "ptr": "157134",
   "jp": "椅子",
-  "en": ""
+  "en": "Chair"
  },
  {
   "id": "board_012",
   "box": "sell_type",
   "ptr": "157138",
   "jp": "ロッカー",
-  "en": ""
+  "en": "Locker"
  },
  {
   "id": "board_013",
   "box": "sell_type",
   "ptr": "15713C",
   "jp": "黒板",
-  "en": ""
+  "en": "Blackboard"
  },
  {
   "id": "board_014",
   "box": "sell_type",
   "ptr": "157140",
   "jp": "教卓",
-  "en": ""
+  "en": "Lectern"
  },
  {
   "id": "board_015",
   "box": "sell_type",
   "ptr": "157144",
   "jp": "掃除用具",
-  "en": ""
+  "en": "Cleaning Kit"
  },
  {
   "id": "board_016",
   "box": "sell_type",
   "ptr": "157148",
   "jp": "観葉植物",
-  "en": ""
+  "en": "Houseplant"
  },
  {
   "id": "board_017",
   "box": "sell_type",
   "ptr": "15714C",
   "jp": "時計",
-  "en": ""
+  "en": "Clock"
  },
  {
   "id": "board_018",
   "box": "sell_type",
   "ptr": "157150",
   "jp": "給水器",
-  "en": ""
+  "en": "Water Cooler"
  },
  {
   "id": "board_019",
   "box": "sell_type",
   "ptr": "157154",
   "jp": "窓",
-  "en": ""
+  "en": "Window"
  },
  {
   "id": "board_020",
   "box": "tile_class",
   "ptr": "157158",
   "jp": "その他",
-  "en": ""
+  "en": "Other"
  },
  {
   "id": "board_021",
   "box": "tile_class",
   "ptr": "15715C",
   "jp": "Ａクラス",
-  "en": ""
+  "en": "Class A"
  },
  {
   "id": "board_022",
   "box": "tile_class",
   "ptr": "157160",
   "jp": "Ｂクラス",
-  "en": ""
+  "en": "Class B"
  },
  {
   "id": "board_023",
   "box": "tile_class",
   "ptr": "157164",
   "jp": "Ｃクラス",
-  "en": ""
+  "en": "Class C"
  },
  {
   "id": "board_024",
   "box": "tile_class",
   "ptr": "157168",
   "jp": "Ｄクラス",
-  "en": ""
+  "en": "Class D"
  },
  {
   "id": "board_025",
   "box": "tile_class",
   "ptr": "15716C",
   "jp": "Ｅクラス",
-  "en": ""
+  "en": "Class E"
  },
  {
   "id": "board_026",
   "box": "tile_class",
   "ptr": "157170",
   "jp": "Ｆクラス",
-  "en": ""
+  "en": "Class F"
  },
  {
   "id": "board_027",
   "box": "tile_owner",
   "ptr": "157174",
   "jp": "吉井明久",
-  "en": ""
+  "en": "Akihisa"
  },
  {
   "id": "board_028",
   "box": "tile_owner",
   "ptr": "157178",
   "jp": "姫路瑞希",
-  "en": ""
+  "en": "Mizuki"
  },
  {
   "id": "board_029",
   "box": "tile_owner",
   "ptr": "15717C",
   "jp": "島田美波",
-  "en": ""
+  "en": "Minami"
  },
  {
   "id": "board_030",
   "box": "tile_owner",
   "ptr": "157180",
   "jp": "坂本雄二",
-  "en": ""
+  "en": "Yuji"
  },
  {
   "id": "board_031",
   "box": "tile_owner",
   "ptr": "157184",
   "jp": "木下秀吉",
-  "en": ""
+  "en": "Hideyoshi"
  },
  {
   "id": "board_032",
   "box": "tile_owner",
   "ptr": "157188",
   "jp": "土屋康太",
-  "en": ""
+  "en": "Kota"
  },
  {
   "id": "board_033",
   "box": "tile_owner",
   "ptr": "15718C",
   "jp": "霧島翔子",
-  "en": ""
+  "en": "Shoko"
  },
  {
   "id": "board_034",
   "box": "tile_owner",
   "ptr": "157190",
   "jp": "木下優子",
-  "en": ""
+  "en": "Yuko"
  },
  {
   "id": "board_035",
   "box": "tile_owner",
   "ptr": "157194",
   "jp": "清水美春",
-  "en": ""
+  "en": "Miharu"
  },
  {
   "id": "board_036",
   "box": "banner_name",
   "ptr": "157198",
   "jp": "明久",
-  "en": ""
+  "en": "Akihisa"
  },
  {
   "id": "board_037",
   "box": "banner_name",
   "ptr": "15719C",
   "jp": "瑞希",
-  "en": ""
+  "en": "Mizuki"
  },
  {
   "id": "board_038",
   "box": "banner_name",
   "ptr": "1571A0",
   "jp": "美波",
-  "en": ""
+  "en": "Minami"
  },
  {
   "id": "board_039",
   "box": "banner_name",
   "ptr": "1571A4",
   "jp": "雄二",
-  "en": ""
+  "en": "Yuji"
  },
  {
   "id": "board_040",
   "box": "banner_name",
   "ptr": "1571A8",
   "jp": "秀吉",
-  "en": ""
+  "en": "Hideyoshi"
  },
  {
   "id": "board_041",
   "box": "banner_name",
   "ptr": "1571AC",
   "jp": "康太",
-  "en": ""
+  "en": "Kota"
  },
  {
   "id": "board_042",
   "box": "banner_name",
   "ptr": "1571B0",
   "jp": "翔子",
-  "en": ""
+  "en": "Shoko"
  },
  {
   "id": "board_043",
   "box": "banner_name",
   "ptr": "1571B4",
   "jp": "優子",
-  "en": ""
+  "en": "Yuko"
  },
  {
   "id": "board_044",
   "box": "banner_name",
   "ptr": "1571B8",
   "jp": "美春",
-  "en": ""
+  "en": "Miharu"
  },
  {
   "id": "board_045",
   "box": "banner",
   "ptr": "1571BC",
   "jp": "ＳＴＡＲＴボタンを押すことで解除できます",
-  "en": ""
+  "en": "Press the START button to take over again"
  },
  {
   "id": "board_046",
   "box": "banner",
   "ptr": "1571C0",
   "jp": "コンピューターに委任します",
-  "en": ""
+  "en": "The computer will play for you"
  },
  {
   "id": "board_047",
   "box": "ask_raise",
   "ptr": "1571C4",
   "jp": "備品の値段を引き上げますか？",
-  "en": ""
+  "en": "Raise the equipment's price?"
  },
  {
   "id": "board_048",
   "box": "unused",
   "ptr": "1571C8",
   "jp": "対象を選んでください",
-  "en": ""
+  "en": "Choose a target"
  },
  {
   "id": "board_049",
   "box": "ask_buy",
   "ptr": "1571CC",
   "jp": "を獲得しますか？",
-  "en": ""
+  "en": "equipment?"
  },
  {
   "id": "board_050",
   "box": "banner_verb",
   "ptr": "1571D0",
   "jp": "の番です",
-  "en": ""
+  "en": "'s turn"
  },
  {
   "id": "board_051",
   "box": "unused",
   "ptr": "1571D4",
   "jp": "テスト結果",
-  "en": ""
+  "en": "Test Results"
  },
  {
   "id": "board_052",
   "box": "lap_bonus",
   "ptr": "1571D8",
   "jp": "周回ボーナスゲット！",
-  "en": ""
+  "en": "Lap bonus received!"
  },
  {
   "id": "board_053",
   "box": "banner",
   "ptr": "1571DC",
   "jp": "売れるものがありません",
-  "en": ""
+  "en": "You have nothing to sell"
  },
  {
   "id": "board_054",
   "box": "banner_verb",
   "ptr": "1571E0",
   "jp": "はお休みです",
-  "en": ""
+  "en": " skips this turn"
  },
  {
   "id": "board_055",
   "box": "ask_sell",
   "ptr": "1571E4",
   "jp": "売却する備品を選んでください",
-  "en": ""
+  "en": "Choose the equipment to sell"
  },
  {
   "id": "board_056",
   "box": "ask_exam",
   "ptr": "1571E8",
   "jp": "試験を受けますか？",
-  "en": ""
+  "en": "Take the exam?"
  },
  {
   "id": "board_057",
   "box": "ask_rent",
   "ptr": "1571EC",
   "jp": "どうしますか？",
-  "en": ""
+  "en": "What now?"
  },
  {
   "id": "board_058",
   "box": "ask_card",
   "ptr": "1571F0",
   "jp": "このカードを",
-  "en": ""
+  "en": "Do you want to"
  },
  {
   "id": "board_059",
   "box": "ask_card",
   "ptr": "1571F4",
   "jp": "使用しますか？",
-  "en": ""
+  "en": "use this card?"
  },
  {
   "id": "board_060",
   "box": "ask_who",
   "ptr": "1571F8",
   "jp": "誰に使用しますか？",
-  "en": ""
+  "en": "Who do you want to use it on?"
  },
  {
   "id": "board_061",
   "box": "ask_where",
   "ptr": "1571FC",
   "jp": "どのマスに使用しますか？",
-  "en": ""
+  "en": "Which square do you want to use it on?"
  },
  {
   "id": "board_062",
   "box": "ask_where",
   "ptr": "157200",
   "jp": "どのマスに移動しますか？",
-  "en": ""
+  "en": "Which square do you want to move to?"
  },
  {
   "id": "board_063",
   "box": "unused",
   "ptr": "157204",
   "jp": "所有者",
-  "en": ""
+  "en": "Owner"
  },
  {
   "id": "board_064",
   "box": "banner",
   "ptr": "157208",
   "jp": "学園長が帰りました",
-  "en": ""
+  "en": "The Principal has gone home"
  },
  {
   "id": "board_065",
   "box": "unused",
   "ptr": "15720C",
   "jp": "お金",
-  "en": ""
+  "en": "Money"
  },
  {
   "id": "board_066",
   "box": "unused",
   "ptr": "157210",
   "jp": "ターン",
-  "en": ""
+  "en": "Turn"
  },
  {
   "id": "board_067",
   "box": "unused",
   "ptr": "157214",
   "jp": "ＧＰ",
-  "en": ""
+  "en": "GP"
  },
  {
   "id": "board_068",
   "box": "unused",
   "ptr": "157218",
   "jp": "価格",
-  "en": ""
+  "en": "Price"
  },
  {
   "id": "board_069",
   "box": "unused",
   "ptr": "15721C",
   "jp": "合計",
-  "en": ""
+  "en": "Total"
  },
  {
   "id": "board_070",
   "box": "unused",
   "ptr": "157220",
   "jp": "ステータス",
-  "en": ""
+  "en": "Status"
  },
  {
   "id": "board_071",
   "box": "unused",
   "ptr": "157224",
   "jp": "獲得",
-  "en": ""
+  "en": "Gained"
  },
  {
   "id": "board_072",
   "box": "unused",
   "ptr": "157228",
   "jp": "ステージ",
-  "en": ""
+  "en": "Stage"
  },
  {
   "id": "board_073",
   "box": "ask_buy",
   "ptr": "15722C",
   "jp": "備品",
-  "en": ""
+  "en": "Buy this"
  },
  {
   "id": "board_074",
   "box": "yes_no",
   "ptr": "157230",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "board_075",
   "box": "yes_no",
   "ptr": "157234",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "board_076",
   "box": "unused",
   "ptr": "157238",
   "jp": "買収",
-  "en": ""
+  "en": "Buy Out"
  },
  {
   "id": "board_077",
   "box": "unused",
   "ptr": "15723C",
   "jp": "バトル",
-  "en": ""
+  "en": "Battle"
  },
  {
   "id": "board_078",
   "box": "unused",
   "ptr": "157240",
   "jp": "何もしない",
-  "en": ""
+  "en": "Do Nothing"
  },
  {
   "id": "board_079",
   "box": "unused",
   "ptr": "157244",
   "jp": "ＧＰ合計",
-  "en": ""
+  "en": "Total GP"
  },
  {
   "id": "board_080",
   "box": "unused",
   "ptr": "157248",
   "jp": "現在状況",
-  "en": ""
+  "en": "Current Status"
  },
  {
   "id": "board_081",
   "box": "goal",
   "ptr": "15724C",
   "jp": "目標ＧＰ",
-  "en": ""
+  "en": "Target GP"
  },
  {
   "id": "board_082",
   "box": "goal",
   "ptr": "157250",
   "jp": "制限ターン数",
-  "en": ""
+  "en": "Turn Limit"
  },
  {
   "id": "board_083",
   "box": "effect_head",
   "ptr": "157254",
   "jp": "効果説明",
-  "en": ""
+  "en": "Effect"
  },
  {
   "id": "board_084",
   "box": "tile_label",
   "ptr": "157258",
   "jp": "エリア：",
-  "en": ""
+  "en": "Area:"
  },
  {
   "id": "board_085",
   "box": "tile_name",
   "ptr": "15725C",
   "jp": "備品マス：",
-  "en": ""
+  "en": "Equipment Square"
  },
  {
   "id": "board_086",
   "box": "tile_label",
   "ptr": "157260",
   "jp": "所有者：",
-  "en": ""
+  "en": "Owner:"
  },
  {
   "id": "board_087",
   "box": "tile_owner",
   "ptr": "157264",
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "board_088",
   "box": "unused",
   "ptr": "157268",
   "jp": "０",
-  "en": ""
+  "en": "0"
  },
  {
   "id": "board_089",
   "box": "unused",
   "ptr": "15726C",
   "jp": "１",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "board_090",
   "box": "unused",
   "ptr": "157270",
   "jp": "２",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "board_091",
   "box": "unused",
   "ptr": "157274",
   "jp": "３",
-  "en": ""
+  "en": "3"
  },
  {
   "id": "board_092",
   "box": "unused",
   "ptr": "157278",
   "jp": "４",
-  "en": ""
+  "en": "4"
  },
  {
   "id": "board_093",
   "box": "unused",
   "ptr": "15727C",
   "jp": "５",
-  "en": ""
+  "en": "5"
  },
  {
   "id": "board_094",
   "box": "unused",
   "ptr": "157280",
   "jp": "６",
-  "en": ""
+  "en": "6"
  },
  {
   "id": "board_095",
   "box": "unused",
   "ptr": "157284",
   "jp": "７",
-  "en": ""
+  "en": "7"
  },
  {
   "id": "board_096",
   "box": "unused",
   "ptr": "157288",
   "jp": "８",
-  "en": ""
+  "en": "8"
  },
  {
   "id": "board_097",
   "box": "unused",
   "ptr": "15728C",
   "jp": "９",
-  "en": ""
+  "en": "9"
  },
  {
   "id": "board_098",
   "box": "unused",
   "ptr": "157290",
   "jp": "／",
-  "en": ""
+  "en": "/"
  },
  {
   "id": "board_099",
   "box": "exam_wait",
   "ptr": "157294",
   "jp": "試験中…",
-  "en": ""
+  "en": "Testing..."
  },
  {
   "id": "board_100",
   "box": "exam_score",
   "ptr": "157298",
   "jp": "試験前より点数が下がりました",
-  "en": ""
+  "en": "Your score went down"
  },
  {
   "id": "board_101",
   "box": "exam_score",
   "ptr": "15729C",
   "jp": "試験前より点数が上がりました",
-  "en": ""
+  "en": "Your score went up"
  },
  {
   "id": "board_102",
   "box": "exam_score",
   "ptr": "1572A0",
   "jp": "試験前と同じ点数です",
-  "en": ""
+  "en": "Your score stayed the same"
  },
  {
   "id": "board_103",
   "box": "unused",
   "ptr": "1572A4",
   "jp": "試験終了",
-  "en": ""
+  "en": "Exam Over"
  },
  {
   "id": "board_104",
   "box": "banner",
   "ptr": "1572A8",
   "jp": "試験科目が",
-  "en": ""
+  "en": "The exam subject has changed to"
  },
  {
   "id": "board_105",
   "box": "banner",
   "ptr": "1572AC",
   "jp": "【高校・国語】",
-  "en": ""
+  "en": "High School: Japanese"
  },
  {
   "id": "board_106",
   "box": "banner",
   "ptr": "1572B0",
   "jp": "【高校・英語】",
-  "en": ""
+  "en": "High School: English"
  },
  {
   "id": "board_107",
   "box": "banner",
   "ptr": "1572B4",
   "jp": "【高校・数学】",
-  "en": ""
+  "en": "High School: Math"
  },
  {
   "id": "board_108",
   "box": "banner",
   "ptr": "1572B8",
   "jp": "【高校・古典】",
-  "en": ""
+  "en": "High School: Classics"
  },
  {
   "id": "board_109",
   "box": "banner",
   "ptr": "1572BC",
   "jp": "【高校・生物】",
-  "en": ""
+  "en": "High School: Biology"
  },
  {
   "id": "board_110",
   "box": "banner",
   "ptr": "1572C0",
   "jp": "【高校・物理】",
-  "en": ""
+  "en": "High School: Physics"
  },
  {
   "id": "board_111",
   "box": "banner",
   "ptr": "1572C4",
   "jp": "【高校・化学】",
-  "en": ""
+  "en": "High School: Chemistry"
  },
  {
   "id": "board_112",
   "box": "banner",
   "ptr": "1572C8",
   "jp": "【高校・現代社会】",
-  "en": ""
+  "en": "High School: Modern Society"
  },
  {
   "id": "board_113",
   "box": "banner",
   "ptr": "1572CC",
   "jp": "【高校・世界史】",
-  "en": ""
+  "en": "High School: World History"
  },
  {
   "id": "board_114",
   "box": "banner",
   "ptr": "1572D0",
   "jp": "【高校・日本史】",
-  "en": ""
+  "en": "High School: Japanese History"
  },
  {
   "id": "board_115",
   "box": "banner",
   "ptr": "1572D4",
   "jp": "【高校・地理】",
-  "en": ""
+  "en": "High School: Geography"
  },
  {
   "id": "board_116",
   "box": "banner",
   "ptr": "1572D8",
   "jp": "【高校・政治経済】",
-  "en": ""
+  "en": "High School: Politics & Economics"
  },
  {
   "id": "board_117",
   "box": "banner",
   "ptr": "1572DC",
   "jp": "【高校・保健体育】",
-  "en": ""
+  "en": "High School: Health & P.E."
  },
  {
   "id": "board_118",
   "box": "banner",
   "ptr": "1572E0",
   "jp": "【中学校・国語】",
-  "en": ""
+  "en": "Middle School: Japanese"
  },
  {
   "id": "board_119",
   "box": "banner",
   "ptr": "1572E4",
   "jp": "【中学校・英語】",
-  "en": ""
+  "en": "Middle School: English"
  },
  {
   "id": "board_120",
   "box": "banner",
   "ptr": "1572E8",
   "jp": "【中学校・数学】",
-  "en": ""
+  "en": "Middle School: Math"
  },
  {
   "id": "board_121",
   "box": "banner",
   "ptr": "1572EC",
   "jp": "【中学校・理科】",
-  "en": ""
+  "en": "Middle School: Science"
  },
  {
   "id": "board_122",
   "box": "banner",
   "ptr": "1572F0",
   "jp": "【中学校・社会】",
-  "en": ""
+  "en": "Middle School: Social Studies"
  },
  {
   "id": "board_123",
   "box": "banner",
   "ptr": "1572F4",
   "jp": "【中学校・保健体育】",
-  "en": ""
+  "en": "Middle School: Health & P.E."
  },
  {
   "id": "board_124",
   "box": "banner",
   "ptr": "1572F8",
   "jp": "【小学校・国語】",
-  "en": ""
+  "en": "Elementary School: Japanese"
  },
  {
   "id": "board_125",
   "box": "banner",
   "ptr": "1572FC",
   "jp": "【小学校・算数】",
-  "en": ""
+  "en": "Elementary School: Arithmetic"
  },
  {
   "id": "board_126",
   "box": "banner",
   "ptr": "157300",
   "jp": "【小学校・理科】",
-  "en": ""
+  "en": "Elementary School: Science"
  },
  {
   "id": "board_127",
   "box": "banner",
   "ptr": "157304",
   "jp": "【小学校・社会】",
-  "en": ""
+  "en": "Elementary School: Social Studies"
  },
  {
   "id": "board_128",
   "box": "banner",
   "ptr": "157308",
   "jp": "になりました",
-  "en": ""
+  "en": "from now on"
  },
  {
   "id": "tile_000",
   "box": "tile",
   "ptr": "15730C",
   "jp": "一周して通過すると[n]お金がもらえます[n]",
-  "en": ""
+  "en": "Finish a lap and pass here to get money"
  },
  {
   "id": "tile_001",
   "box": "tile",
   "ptr": "157310",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": ""
+  "en": "Pass all the types to complete a lap"
  },
  {
   "id": "tile_002",
   "box": "tile",
   "ptr": "157314",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": ""
+  "en": "Pass all the types to complete a lap"
  },
  {
   "id": "tile_003",
   "box": "tile",
   "ptr": "157318",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": ""
+  "en": "Pass all the types to complete a lap"
  },
  {
   "id": "tile_004",
   "box": "tile",
   "ptr": "15731C",
   "jp": "全種類の通過で[n]一周となります[n]",
-  "en": ""
+  "en": "Pass all the types to complete a lap"
  },
  {
   "id": "tile_005",
   "box": "tile",
   "ptr": "157320",
   "jp": "カードを引けます[n]",
-  "en": ""
+  "en": "Draw a card"
  },
  {
   "id": "tile_006",
   "box": "tile",
   "ptr": "157324",
   "jp": "次の出番に行動[n]できなくなります[n]",
-  "en": ""
+  "en": "You cannot act on your next turn"
  },
  {
   "id": "tile_007",
   "box": "tile",
   "ptr": "157328",
   "jp": "他のジャンプＡに[n]飛びます[n]",
-  "en": ""
+  "en": "Jump to another Jump A square"
  },
  {
   "id": "tile_008",
   "box": "tile",
   "ptr": "15732C",
   "jp": "他のジャンプＢに[n]飛びます[n]",
-  "en": ""
+  "en": "Jump to another Jump B square"
  },
  {
   "id": "tile_009",
   "box": "tile",
   "ptr": "157330",
   "jp": "強制的に方向を[n]決定されます[n]",
-  "en": ""
+  "en": "Your direction is decided for you"
  },
  {
   "id": "card_000",
   "box": "card",
   "ptr": "157334",
   "jp": "１歩進む",
-  "en": ""
+  "en": "Move 1"
  },
  {
   "id": "card_001",
   "box": "card",
   "ptr": "157338",
   "jp": "２歩進む",
-  "en": ""
+  "en": "Move 2"
  },
  {
   "id": "card_002",
   "box": "card",
   "ptr": "15733C",
   "jp": "３歩進む",
-  "en": ""
+  "en": "Move 3"
  },
  {
   "id": "card_003",
   "box": "card",
   "ptr": "157340",
   "jp": "４歩進む",
-  "en": ""
+  "en": "Move 4"
  },
  {
   "id": "card_004",
   "box": "card",
   "ptr": "157344",
   "jp": "５歩進む",
-  "en": ""
+  "en": "Move 5"
  },
  {
   "id": "card_005",
   "box": "card",
   "ptr": "157348",
   "jp": "６歩進む",
-  "en": ""
+  "en": "Move 6"
  },
  {
   "id": "card_006",
   "box": "card",
   "ptr": "15734C",
   "jp": "倍の速さで",
-  "en": ""
+  "en": "Double Speed"
  },
  {
   "id": "card_007",
   "box": "card",
   "ptr": "157350",
   "jp": "３倍の速さで",
-  "en": ""
+  "en": "Triple Speed"
  },
  {
   "id": "card_008",
   "box": "card",
   "ptr": "157354",
   "jp": "買収妨害",
-  "en": ""
+  "en": "Block Buyouts"
  },
  {
   "id": "card_009",
   "box": "card",
   "ptr": "157358",
   "jp": "召喚戦妨害",
-  "en": ""
+  "en": "Block Battles"
  },
  {
   "id": "card_010",
   "box": "card",
   "ptr": "15735C",
   "jp": "素通り",
-  "en": ""
+  "en": "Free Pass"
  },
  {
   "id": "card_011",
   "box": "card",
   "ptr": "157360",
   "jp": "金縛り",
-  "en": ""
+  "en": "Paralysis"
  },
  {
   "id": "card_012",
   "box": "card",
   "ptr": "157364",
   "jp": "カード封印",
-  "en": ""
+  "en": "Seal Cards"
  },
  {
   "id": "card_013",
   "box": "card",
   "ptr": "157368",
   "jp": "暴走召喚獣",
-  "en": ""
+  "en": "Avatars Amok"
  },
  {
   "id": "card_014",
   "box": "card",
   "ptr": "15736C",
   "jp": "みんな倍速",
-  "en": ""
+  "en": "All at Double"
  },
  {
   "id": "card_015",
   "box": "card",
   "ptr": "157370",
   "jp": "買収禁止令",
-  "en": ""
+  "en": "Buyout Ban"
  },
  {
   "id": "card_016",
   "box": "card",
   "ptr": "157374",
   "jp": "召喚戦禁止令",
-  "en": ""
+  "en": "Battle Ban"
  },
  {
   "id": "card_017",
   "box": "card",
   "ptr": "157378",
   "jp": "リセット",
-  "en": ""
+  "en": "Reset"
  },
  {
   "id": "card_018",
   "box": "card",
   "ptr": "15737C",
   "jp": "アップグレード",
-  "en": ""
+  "en": "Upgrade"
  },
  {
   "id": "card_019",
   "box": "card",
   "ptr": "157380",
   "jp": "大化の改新",
-  "en": ""
+  "en": "Taika Reform"
  },
  {
   "id": "card_020",
   "box": "card",
   "ptr": "157384",
   "jp": "インフレ",
-  "en": ""
+  "en": "Inflation"
  },
  {
   "id": "card_021",
   "box": "card",
   "ptr": "157388",
   "jp": "超インフレ",
-  "en": ""
+  "en": "Hyperinflation"
  },
  {
   "id": "card_022",
   "box": "card",
   "ptr": "15738C",
   "jp": "デフレ",
-  "en": ""
+  "en": "Deflation"
  },
  {
   "id": "card_023",
   "box": "card",
   "ptr": "157390",
   "jp": "安値で買収",
-  "en": ""
+  "en": "Bargain Buyout"
  },
  {
   "id": "card_024",
   "box": "card",
   "ptr": "157394",
   "jp": "臨時収入",
-  "en": ""
+  "en": "Windfall"
  },
  {
   "id": "card_025",
   "box": "card",
   "ptr": "157398",
   "jp": "特別補習",
-  "en": ""
+  "en": "Extra Lessons"
  },
  {
   "id": "card_026",
   "box": "card",
   "ptr": "15739C",
   "jp": "不幸の手紙",
-  "en": ""
+  "en": "Chain Letter"
  },
  {
   "id": "card_027",
   "box": "card",
   "ptr": "1573A0",
   "jp": "講習会",
-  "en": ""
+  "en": "Workshop"
  },
  {
   "id": "card_028",
   "box": "card",
   "ptr": "1573A4",
   "jp": "かつての神童",
-  "en": ""
+  "en": "Ex-Prodigy"
  },
  {
   "id": "card_029",
   "box": "card",
   "ptr": "1573A8",
   "jp": "全校集会",
-  "en": ""
+  "en": "Assembly"
  },
  {
   "id": "card_030",
   "box": "card",
   "ptr": "1573AC",
   "jp": "テレポート",
-  "en": ""
+  "en": "Teleport"
  },
  {
   "id": "card_031",
   "box": "card",
   "ptr": "1573B0",
   "jp": "会いに行きます",
-  "en": ""
+  "en": "Coming to You"
  },
  {
   "id": "card_032",
   "box": "card",
   "ptr": "1573B4",
   "jp": "特別テスト",
-  "en": ""
+  "en": "Special Test"
  },
  {
   "id": "card_033",
   "box": "card",
   "ptr": "1573B8",
   "jp": "学園長の野望",
-  "en": ""
+  "en": "Principal's Goal"
  },
  {
   "id": "card_034",
   "box": "card",
   "ptr": "1573BC",
   "jp": "学園長の企み",
-  "en": ""
+  "en": "Principal's Plot"
  },
  {
   "id": "card_035",
   "box": "card",
   "ptr": "1573C0",
   "jp": "学園長の要請",
-  "en": ""
+  "en": "Principal's Plea"
  },
  {
   "id": "effect_000",
   "box": "effect",
   "ptr": "1573C4",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が１になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 1"
  },
  {
   "id": "effect_001",
   "box": "effect",
   "ptr": "1573C8",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が２になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 2"
  },
  {
   "id": "effect_002",
   "box": "effect",
   "ptr": "1573CC",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が３になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 3"
  },
  {
   "id": "effect_003",
   "box": "effect",
   "ptr": "1573D0",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が４になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 4"
  },
  {
   "id": "effect_004",
   "box": "effect",
   "ptr": "1573D4",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が５になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 5"
  },
  {
   "id": "effect_005",
   "box": "effect",
   "ptr": "1573D8",
   "jp": "選んだプレイヤーは[n]ルーレットの[n]出目が６になる[n]",
-  "en": ""
+  "en": "The chosen player's roulette will stop on 6"
  },
  {
   "id": "effect_006",
   "box": "effect",
   "ptr": "1573DC",
   "jp": "ルーレットの[n]出目が２倍になる[n]",
-  "en": ""
+  "en": "Your roulette number is doubled"
  },
  {
   "id": "effect_007",
   "box": "effect",
   "ptr": "1573E0",
   "jp": "ルーレットの[n]出目が３倍になる[n]",
-  "en": ""
+  "en": "Your roulette number is tripled"
  },
  {
   "id": "effect_008",
   "box": "effect",
   "ptr": "1573E4",
   "jp": "選んだプレイヤーは[n]５ターンの間[n]買収ができなくなる[n]",
-  "en": ""
+  "en": "The chosen player cannot buy anyone out for 5 turns"
  },
  {
   "id": "effect_009",
   "box": "effect",
   "ptr": "1573E8",
   "jp": "選んだプレイヤーは[n]５ターンの間[n]召喚戦ができなくなる[n]",
-  "en": ""
+  "en": "The chosen player cannot start summon battles for 5 turns"
  },
  {
   "id": "effect_010",
   "box": "effect",
   "ptr": "1573EC",
   "jp": "３ターンの間[n]備品使用料を徴収されない[n]",
-  "en": ""
+  "en": "You pay no equipment usage fees for 3 turns"
  },
  {
   "id": "effect_011",
   "box": "effect",
   "ptr": "1573F0",
   "jp": "選んだプレイヤーは[n]１ターンの間ルーレットと[n]カードを選べない[n]",
-  "en": ""
+  "en": "The chosen player cannot use the roulette or cards for 1 turn"
  },
  {
   "id": "effect_012",
   "box": "effect",
   "ptr": "1573F4",
   "jp": "選んだプレイヤーは[n]５ターンの間[n]カードを使用できない[n]",
-  "en": ""
+  "en": "The chosen player cannot use cards for 5 turns"
  },
  {
   "id": "effect_013",
   "box": "effect",
   "ptr": "1573F8",
   "jp": "全てのプレイヤーは[n]５ターンの間[n]カードを使用できない[n]",
-  "en": ""
+  "en": "No player can use cards for 5 turns"
  },
  {
   "id": "effect_014",
   "box": "effect",
   "ptr": "1573FC",
   "jp": "全員の次のルーレットの[n]出目が２倍になる[n]",
-  "en": ""
+  "en": "Everyone's next roulette number is doubled"
  },
  {
   "id": "effect_015",
   "box": "effect",
   "ptr": "157400",
   "jp": "全員３ターンの間、[n]買収ができなくなる[n]",
-  "en": ""
+  "en": "Nobody can buy anyone out for 3 turns"
  },
  {
   "id": "effect_016",
   "box": "effect",
   "ptr": "157404",
   "jp": "全員３ターンの間、[n]召喚戦ができなくなる[n]",
-  "en": ""
+  "en": "Nobody can start summon battles for 3 turns"
  },
  {
   "id": "effect_017",
   "box": "effect",
   "ptr": "157408",
   "jp": "全員にかかっている[n]効果が全て解消される[n]",
-  "en": ""
+  "en": "All effects on all players are removed"
  },
  {
   "id": "effect_018",
   "box": "effect",
   "ptr": "15740C",
   "jp": "自分の持っている備品の[n]グレードが１上がる[n]",
-  "en": ""
+  "en": "The grade of your equipment goes up by 1"
  },
  {
   "id": "effect_019",
   "box": "effect",
   "ptr": "157410",
   "jp": "自分の持っている備品の[n]グレードが３上がる[n]",
-  "en": ""
+  "en": "The grade of your equipment goes up by 3"
  },
  {
   "id": "effect_020",
   "box": "effect",
   "ptr": "157414",
   "jp": "選んだ備品の価格が[n]２倍になる[n]",
-  "en": ""
+  "en": "The price of the chosen equipment is doubled"
  },
  {
   "id": "effect_021",
   "box": "effect",
   "ptr": "157418",
   "jp": "選んだ備品の価格が[n]３倍になる[n]",
-  "en": ""
+  "en": "The price of the chosen equipment is tripled"
  },
  {
   "id": "effect_022",
   "box": "effect",
   "ptr": "15741C",
   "jp": "選んだ備品の価格が[n]半分になる[n]（端数切り上げ）[n]",
-  "en": ""
+  "en": "The price of the chosen equipment is halved (rounded up)"
  },
  {
   "id": "effect_023",
   "box": "effect",
   "ptr": "157420",
   "jp": "選んだ備品を[n]通常の半額で買収できる[n]",
-  "en": ""
+  "en": "Buy out the chosen equipment for half the usual price"
  },
  {
   "id": "effect_024",
   "box": "effect",
   "ptr": "157424",
   "jp": "自分の所持金が２倍になる[n]",
-  "en": ""
+  "en": "Your money is doubled"
  },
  {
   "id": "effect_025",
   "box": "effect",
   "ptr": "157428",
   "jp": "自分の得点が２倍になる[n]",
-  "en": ""
+  "en": "Your score is doubled"
  },
  {
   "id": "effect_026",
   "box": "effect",
   "ptr": "15742C",
   "jp": "選んだプレイヤーの[n]得点が半分になる[n]（端数切り上げ）[n]",
-  "en": ""
+  "en": "The chosen player's score is halved (rounded up)"
  },
  {
   "id": "effect_027",
   "box": "effect",
   "ptr": "157430",
   "jp": "全員の得点が[n]自分と同じになる[n]",
-  "en": ""
+  "en": "Everyone's score becomes the same as yours"
  },
  {
   "id": "effect_028",
   "box": "effect",
   "ptr": "157434",
   "jp": "得点が一番低いキャラは[n]得点が１００００になる[n]",
-  "en": ""
+  "en": "The character with the lowest score gets a score of 10000"
  },
  {
   "id": "effect_029",
   "box": "effect",
   "ptr": "157438",
   "jp": "全員を自分の位置に集める[n]",
-  "en": ""
+  "en": "Everyone is moved to where you are"
  },
  {
   "id": "effect_030",
   "box": "effect",
   "ptr": "15743C",
   "jp": "好きな備品マスに[n]移動できる[n]移動後はターン終了となる[n]",
-  "en": ""
+  "en": "Move to any equipment square. Your turn ends after the move"
  },
  {
   "id": "effect_031",
   "box": "effect",
   "ptr": "157440",
   "jp": "他の誰かがいる[n]位置に移動する[n]",
-  "en": ""
+  "en": "Move to where another player is"
  },
  {
   "id": "effect_032",
   "box": "effect",
   "ptr": "157444",
   "jp": "好きなチェックポイントに[n]移動できる[n]移動後はターン終了となる[n]",
-  "en": ""
+  "en": "Move to any checkpoint. Your turn ends after the move"
  },
  {
   "id": "effect_033",
   "box": "effect",
   "ptr": "157448",
   "jp": "学園長が出現する[n][n]",
-  "en": ""
+  "en": "The Principal appears"
  },
  {
   "id": "album_000",
   "box": "album",
   "ptr": "157650",
   "jp": "魅惑のティーチャー",
-  "en": ""
+  "en": "Bewitching Teachers"
  },
  {
   "id": "album_001",
   "box": "album",
   "ptr": "157654",
   "jp": "交渉",
-  "en": ""
+  "en": "Negotiations"
  },
  {
   "id": "album_002",
   "box": "album",
   "ptr": "157658",
   "jp": "話せばわかる",
-  "en": ""
+  "en": "Let's Talk This Over"
  },
  {
   "id": "album_003",
   "box": "album",
   "ptr": "15765C",
   "jp": "やりたいことがあるんです",
-  "en": ""
+  "en": "I've Got Plans"
  },
  {
   "id": "album_004",
   "box": "album",
   "ptr": "157660",
   "jp": "ことわれない笑顔",
-  "en": ""
+  "en": "The Irresistible Smile"
  },
  {
   "id": "album_005",
   "box": "album",
   "ptr": "157664",
   "jp": "お仕置き",
-  "en": ""
+  "en": "Punishment"
  },
  {
   "id": "album_006",
   "box": "album",
   "ptr": "157668",
   "jp": "楽しみはまた今度",
-  "en": ""
+  "en": "Good Things Can Wait"
  },
  {
   "id": "album_007",
   "box": "album",
   "ptr": "15766C",
   "jp": "人生かかってるんだ！",
-  "en": ""
+  "en": "My Life's at Stake!"
  },
  {
   "id": "album_008",
   "box": "album",
   "ptr": "157670",
   "jp": "逃げ道なし",
-  "en": ""
+  "en": "No Way Out"
  },
  {
   "id": "album_009",
   "box": "album",
   "ptr": "157674",
   "jp": "くいちがう双子",
-  "en": ""
+  "en": "Twins at Odds"
  },
  {
   "id": "album_010",
   "box": "album",
   "ptr": "157678",
   "jp": "サービスカット",
-  "en": ""
+  "en": "Fan Service Shot"
  },
  {
   "id": "album_011",
   "box": "album",
   "ptr": "15767C",
   "jp": "望みは大きく宇宙まで",
-  "en": ""
+  "en": "Dream Big, to Space"
  },
  {
   "id": "album_012",
   "box": "album",
   "ptr": "157680",
   "jp": "じゃあ…！",
-  "en": ""
+  "en": "In That Case...!"
  },
  {
   "id": "album_013",
   "box": "album",
   "ptr": "157684",
   "jp": "雄二のために",
-  "en": ""
+  "en": "For Yuji"
  },
  {
   "id": "album_014",
   "box": "album",
   "ptr": "157688",
   "jp": "完全勝利",
-  "en": ""
+  "en": "Total Victory"
  },
  {
   "id": "album_015",
   "box": "album",
   "ptr": "15768C",
   "jp": "どうしても欲しいもの",
-  "en": ""
+  "en": "A Prize Worth Anything"
  },
  {
   "id": "album_016",
   "box": "album",
   "ptr": "157690",
   "jp": "広がる世界（妄想）",
-  "en": ""
+  "en": "A Widening Daydream"
  },
  {
   "id": "album_017",
   "box": "album",
   "ptr": "157694",
   "jp": "気合十分",
-  "en": ""
+  "en": "All Fired Up"
  },
  {
   "id": "album_018",
   "box": "album",
   "ptr": "157698",
   "jp": "どうしてそうなるんです！？",
-  "en": ""
+  "en": "How Did It Come to This!?"
  },
  {
   "id": "album_019",
   "box": "album",
   "ptr": "15769C",
   "jp": "暴走",
-  "en": ""
+  "en": "Rampage"
  },
  {
   "id": "album_020",
   "box": "album",
   "ptr": "1576A0",
   "jp": "ＮＯ　ＤＡＴＡ",
-  "en": ""
+  "en": "NO DATA"
  },
  {
   "id": "scene_000",
   "box": "scene",
   "ptr": "1576A8",
   "jp": "全体ＯＰ",
-  "en": ""
+  "en": "Shared Opening"
  },
  {
   "id": "scene_001",
   "box": "scene",
   "ptr": "1576AC",
   "jp": "吉井明久",
-  "en": ""
+  "en": "Akihisa Yoshii"
  },
  {
   "id": "scene_002",
   "box": "scene",
   "ptr": "1576B0",
   "jp": "姫路瑞希",
-  "en": ""
+  "en": "Mizuki Himeji"
  },
  {
   "id": "scene_003",
   "box": "scene",
   "ptr": "1576B4",
   "jp": "島田美波",
-  "en": ""
+  "en": "Minami Shimada"
  },
  {
   "id": "scene_004",
   "box": "scene",
   "ptr": "1576B8",
   "jp": "坂本雄二",
-  "en": ""
+  "en": "Yuji Sakamoto"
  },
  {
   "id": "scene_005",
   "box": "scene",
   "ptr": "1576BC",
   "jp": "木下秀吉",
-  "en": ""
+  "en": "Hideyoshi Kinoshita"
  },
  {
   "id": "scene_006",
   "box": "scene",
   "ptr": "1576C0",
   "jp": "土屋康太",
-  "en": ""
+  "en": "Kota Tsuchiya"
  },
  {
   "id": "scene_007",
   "box": "scene",
   "ptr": "1576C4",
   "jp": "霧島翔子",
-  "en": ""
+  "en": "Shoko Kirishima"
  },
  {
   "id": "scene_008",
   "box": "scene",
   "ptr": "1576C8",
   "jp": "木下優子",
-  "en": ""
+  "en": "Yuko Kinoshita"
  },
  {
   "id": "scene_009",
   "box": "scene",
   "ptr": "1576CC",
   "jp": "清水美春",
-  "en": ""
+  "en": "Miharu Shimizu"
  },
  {
   "id": "scene_010",
   "box": "scene",
   "ptr": "1576D0",
   "jp": "全体ＥＤ",
-  "en": ""
+  "en": "Shared Ending"
  },
  {
   "id": "scene_011",
   "box": "scene",
   "ptr": "1576D4",
   "jp": "ＮＯ　ＤＡＴＡ",
-  "en": ""
+  "en": "NO DATA"
  },
  {
   "id": "sound_000",
   "box": "sound",
   "ptr": "1576D8",
   "jp": "波乱の幕開け",
-  "en": ""
+  "en": "A Stormy Opening"
  },
  {
   "id": "sound_001",
   "box": "sound",
   "ptr": "1576DC",
   "jp": "１ｓｔステージ",
-  "en": ""
+  "en": "1st Stage"
  },
  {
   "id": "sound_002",
   "box": "sound",
   "ptr": "1576E0",
   "jp": "２ｎｄステージ",
-  "en": ""
+  "en": "2nd Stage"
  },
  {
   "id": "sound_003",
   "box": "sound",
   "ptr": "1576E4",
   "jp": "３ｒｄステージ",
-  "en": ""
+  "en": "3rd Stage"
  },
  {
   "id": "sound_004",
   "box": "sound",
   "ptr": "1576E8",
   "jp": "学園長・藤堂カヲル",
-  "en": ""
+  "en": "Principal Kaoru Todo"
  },
  {
   "id": "sound_005",
   "box": "sound",
   "ptr": "1576EC",
   "jp": "試獣召喚",
-  "en": ""
+  "en": "Summon!"
  },
  {
   "id": "sound_006",
   "box": "sound",
   "ptr": "1576F0",
   "jp": "穏やかな時間",
-  "en": ""
+  "en": "A Quiet Moment"
  },
  {
   "id": "sound_007",
   "box": "sound",
   "ptr": "1576F4",
   "jp": "お騒がせします",
-  "en": ""
+  "en": "Pardon the Commotion"
  },
  {
   "id": "sound_008",
   "box": "sound",
   "ptr": "1576F8",
   "jp": "誰がいいかな？",
-  "en": ""
+  "en": "Who Will It Be?"
  },
  {
   "id": "sound_009",
   "box": "sound",
   "ptr": "1576FC",
   "jp": "結果発表",
-  "en": ""
+  "en": "The Results Are In"
  },
  {
   "id": "sound_010",
   "box": "sound",
   "ptr": "157700",
   "jp": "？？？？？？？？？？？？？？？？",
-  "en": ""
+  "en": "????????????????"
  },
  {
   "id": "players_000",
   "box": "players",
   "ptr": "157708",
   "jp": "プレイ人数を選択してください。[n]",
-  "en": ""
+  "en": "Choose the number of players."
  },
  {
   "id": "stage_000",
   "box": "stage",
   "ptr": "15770C",
   "jp": "新校舎側中庭[n][n]文月学園の新校舎の前にある中[n]庭を舞台としたステージ。中央[n]の噴水をぐるりと大きく囲むよ[n]うなマス配置が特徴。[n]",
-  "en": ""
+  "en": "New Building Courtyard[n][n]The courtyard in front of Fumizuki Academy's new building. The squares form one big ring around the central fountain."
  },
  {
   "id": "stage_001",
   "box": "stage",
   "ptr": "157710",
   "jp": "旧校舎側中庭[n][n]文月学園の旧校舎の前にある中[n]庭を舞台としたステージ。細か[n]く分岐するルートをどう攻略し[n]ていくかが鍵となる。[n]",
-  "en": ""
+  "en": "Old Building Courtyard[n][n]The courtyard in front of Fumizuki Academy's old building. The key is how you tackle its many small branching paths."
  },
  {
   "id": "stage_002",
   "box": "stage",
   "ptr": "157714",
   "jp": "屋上[n][n]新校舎と旧校舎が繋がっている[n]屋上を舞台としたステージ。そ[n]れぞれの校舎に設けられている[n]ワープマスを使いこなそう。[n]",
-  "en": ""
+  "en": "Rooftop[n][n]The roof that links the new and old buildings. Make good use of the warp squares on each building."
  },
  {
   "id": "stage_003",
   "box": "stage",
   "ptr": "157718",
   "jp": "廊下[n][n]新校舎と旧校舎の廊下を舞台と[n]したステージ。狭い廊下を行っ[n]たり来たりするため、キャラク[n]ター同士の遭遇率がアップ？[n]",
-  "en": ""
+  "en": "Hallways[n][n]The hallways of the new and old buildings. They are narrow and you go back and forth, so expect to run into each other a lot."
  },
  {
   "id": "stage_004",
   "box": "stage",
   "ptr": "15771C",
   "jp": "グラウンド[n][n]サッカーゴールや陸上用具が並[n]べられたグラウンドを舞台とし[n]たステージ。左右のルートが中[n]央で交差する。[n]",
-  "en": ""
+  "en": "Sports Field[n][n]A field lined with soccer goals and track gear. The left and right routes cross in the middle."
  },
  {
   "id": "stage_005",
   "box": "stage",
   "ptr": "157720",
   "jp": "プール[n][n]文月学園のプールを舞台とした[n]ステージ。プールの中と外を行[n]ったり来たりしながら攻略して[n]いこう。[n]",
-  "en": ""
+  "en": "Pool[n][n]Fumizuki Academy's swimming pool. Work your way around it, moving in and out of the water."
  },
  {
   "id": "stage_006",
   "box": "stage",
   "ptr": "157724",
   "jp": "サーバールーム[n][n]試験召喚システムを司る、サー[n]バールームを舞台としたステー[n]ジ。分断された廊下側のルート[n]をどう扱うかが鍵。[n]",
-  "en": ""
+  "en": "Server Room[n][n]The heart of the exam summoning system. The key is how you use the cut-off route along the hallway."
  },
  {
   "id": "stage_007",
   "box": "stage",
   "ptr": "157728",
   "jp": "校門前[n][n]文月学園の校門の正面を舞台に[n]したステージ。新システムのテ[n]ストのため、召喚フィールドの[n]展開可能エリアを広げている。[n]",
-  "en": ""
+  "en": "School Gate[n][n]In front of Fumizuki Academy's gate. The summoning field area reaches further than usual to test the new system."
  },
  {
   "id": "stage_008",
   "box": "stage",
   "ptr": "15772C",
   "jp": "？？エリア、？？マス・？型[n][n]ダウンロードしたステージ。[n]詳細はプレイして確かめてね。[n]さて、何が出るやら。[n]適正プレイヤー数：？人[n]",
-  "en": ""
+  "en": "Area ??, Squares ??, Type ?[n][n]A downloaded stage. Play it to find out more. Who knows what you'll get? Recommended players: ?"
  },
  {
   "id": "end_condition_000",
   "box": "end_condition",
   "ptr": "157730",
   "jp": "終了条件を設定してください。[n]",
-  "en": ""
+  "en": "Set the ending conditions."
  },
  {
   "id": "turn_order_000",
   "box": "turn_order",
   "ptr": "157734",
   "jp": "○ボタンで順番を決定します[n]",
-  "en": ""
+  "en": "Press ○ to draw your turn"
  },
  {
   "id": "profile_000",
   "box": "profile",
   "ptr": "157738",
   "jp": "日本史と世界史[n]２年Ｆクラス。バカの代名詞で[n]ある観察処分者だが、その反面[n]召喚獣の操作技術は高い。また[n]日本史と世界史だけは得意。[n]",
-  "en": ""
+  "en": "History[n]Class 2-F. The Punishment Inspector, a byword for idiot, but a skilled avatar pilot. Only good at history."
  },
  {
   "id": "profile_001",
   "box": "profile",
   "ptr": "15773C",
   "jp": "すべて[n]２年Ｆクラスだが、成績優秀、[n]品行方正で、学年主席にも匹敵[n]するほどの学力を持つ。ただし[n]料理の腕だけは絶望的。[n]",
-  "en": ""
+  "en": "Everything[n]Class 2-F, yet a model student who rivals the top of the year. Only her cooking is beyond all hope."
  },
  {
   "id": "profile_002",
   "box": "profile",
   "ptr": "157740",
   "jp": "数学[n]２年Ｆクラスで、ドイツ育ちの[n]帰国子女。勝気な性格だが、女[n]の子らしい一面もある。漢字が[n]読めないため数学以外は苦手。[n]",
-  "en": ""
+  "en": "Math[n]Class 2-F. Raised in Germany. Feisty, but with a girlish side. Can't read kanji, so math is all she's good at."
  },
  {
   "id": "profile_003",
   "box": "profile",
   "ptr": "157744",
   "jp": "特に無し[n]２年Ｆクラスの代表で、明久の[n]悪友。成績は良くないがもとも[n]と頭の回転は速い。翔子から一[n]方的に好意を寄せられている。[n]",
-  "en": ""
+  "en": "Nothing special[n]Class 2-F representative and Akihisa's partner in crime. Poor grades, quick mind. Shoko is after him."
  },
  {
   "id": "profile_004",
   "box": "profile",
   "ptr": "157748",
   "jp": "古典[n]２年Ｆクラス。古風な言葉遣い[n]が特徴で、れっきとした男子だ[n]が、可憐な外見のため男子扱い[n]されない。優子の双子の弟。[n]",
-  "en": ""
+  "en": "Classics[n]Class 2-F. Talks like an old man. Truly a boy, but too pretty to be treated as one. Yuko's twin."
  },
  {
   "id": "profile_005",
   "box": "profile",
   "ptr": "15774C",
   "jp": "保健体育[n]２年Ｆクラス。ムッツリーニの[n]異名を持つムッツリスケベで、[n]性的好奇心を満たすための努力[n]を厭わない。保健体育が得意。[n]",
-  "en": ""
+  "en": "Health & P.E.[n]Class 2-F. A closet pervert, hence \"Muttsulini\". Spares no effort to feed his curiosity."
  },
  {
   "id": "profile_006",
   "box": "profile",
   "ptr": "157750",
   "jp": "すべて[n]２年Ａクラスの代表で、学年首[n]席。寡黙で落ち着いた性格だが[n]雄二に思いを寄せており、積極[n]的かつ過激にアプローチする。[n]",
-  "en": ""
+  "en": "Everything[n]Class 2-A representative, top of the year. Quiet and calm, but woos Yuji by extreme means."
  },
  {
   "id": "profile_007",
   "box": "profile",
   "ptr": "157754",
   "jp": "ほぼすべて[n]２年Ａクラスで、秀吉の双子の[n]姉。短気で負けず嫌いな性格。[n]実はＢＬ好きな腐女子だが、表[n]向きにはそれを隠している。[n]",
-  "en": ""
+  "en": "Nearly everything[n]Class 2-A. Hideyoshi's twin sister, a hot-headed sore loser. Hides that she is a boys' love fan."
  },
  {
   "id": "profile_008",
   "box": "profile",
   "ptr": "157758",
   "jp": "特に無し[n]２年Ｄクラス。美波のことを心[n]から慕っている危険人物で、美[n]波を我が物にするためには手段[n]を選ばない。[n]",
-  "en": ""
+  "en": "Nothing special[n]Class 2-D. A dangerous girl who adores Minami and will do anything to make her her own."
  }
 ]

@@ -4,349 +4,349 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "ふふ……もうすぐ手に入る……[n]『オレとオマエの初恋嵐！　金色追想版』が、[n]ついにアタシの手に……！",
-  "en": ""
+  "en": "Heehee... Soon it'll be mine... 'You, Me, and the Storm of First Love! Golden Memories Edition', in my hands at last...!"
  },
  {
   "id": "s64_001",
   "box": "story",
   "speaker": "木下優子",
   "jp": "夢にまで見たその内容は、どんなのかしら？[n]あんなのとかこんなのとか……それとも……",
-  "en": ""
+  "en": "I've been dreaming of it! I wonder what's inside? Maybe this, maybe that... or maybe even..."
  },
  {
   "id": "s64_002",
   "box": "story",
   "speaker": "木下優子",
   "jp": "妄想中につきしばらくお待ちください。",
-  "en": ""
+  "en": "Daydream in progress. Please stand by."
  },
  {
   "id": "s64_003",
   "box": "story",
   "speaker": "木下優子",
   "jp": "……って、呆けてる場合じゃないわ！[n]早く学園長室に行かないと！",
-  "en": ""
+  "en": "...Wait, this is no time to space out! I have to get to the Principal's office!"
  },
  {
   "id": "s64_004",
   "box": "story",
   "speaker": "木下優子",
   "jp": "失礼します！[n]学園長、賞品を受け取りにきました！",
-  "en": ""
+  "en": "Excuse me! Principal, I'm here to collect my prize!"
  },
  {
   "id": "s64_005",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "何のことだい？[n]賞品なら、ついさっき渡したじゃないか。",
-  "en": ""
+  "en": "What are you talking about? I handed you your prize just a moment ago."
  },
  {
   "id": "s64_006",
   "box": "story",
   "speaker": "木下優子",
   "jp": "えっ？　アタシ、今ここに来たばかりで[n]まだ何も貰ってませんよ？",
-  "en": ""
+  "en": "Huh? But I only just got here. You haven't given me anything yet!"
  },
  {
   "id": "s64_007",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "こちとらまだボケちゃいないよ。[n]アンタは２年Ａクラスの木下優子。[n]賞品を受け取って出て行ったのが５分前。",
-  "en": ""
+  "en": "I'm not senile yet. You're Yuko Kinoshita of Class 2-A. You took your prize and walked out five minutes ago."
  },
  {
   "id": "s64_008",
   "box": "story",
   "speaker": "木下優子",
   "jp": "そんな、何かの間違いです！[n]誰かと勘違いしてるんじゃないですか？",
-  "en": ""
+  "en": "No, there must be some mistake! Are you sure you didn't mix me up with someone else?"
  },
  {
   "id": "s64_009",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "おかしいねぇ。[n]間違いなくアンタだったよ？",
-  "en": ""
+  "en": "That's odd. It was you, no doubt about it."
  },
  {
   "id": "s64_010",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "……ん？[n]そういえば……心なしかさっきの子の方が[n]華奢だったような……",
-  "en": ""
+  "en": "...Hm? Come to think of it... I fancy the one before was a bit daintier..."
  },
  {
   "id": "s64_011",
   "box": "story",
   "speaker": "木下優子",
   "jp": "華奢？",
-  "en": ""
+  "en": "Daintier?"
  },
  {
   "id": "s64_012",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ああ、特に腰周りなんかは[n]アンタよりもう少しくびれていたような[n]気がするねぇ。",
-  "en": ""
+  "en": "Yes, around the waist especially. I'd say it was a touch trimmer than yours."
  },
  {
   "id": "s64_013",
   "box": "story",
   "speaker": "木下優子",
   "jp": "秀吉ねっ！！",
-  "en": ""
+  "en": "HIDEYOSHI!!"
  },
  {
   "id": "s64_014",
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "何だい！？　急に大きな声出すんじゃないよ！",
-  "en": ""
+  "en": "What the...!? Don't go shouting out of the blue like that!"
  },
  {
   "id": "s64_015",
   "box": "story",
   "speaker": "木下優子",
   "jp": "学園長、さっきのアタシは[n]どこへ行きました！？",
-  "en": ""
+  "en": "Principal, where did the other me go!?"
  },
  {
   "id": "s64_016",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "……ふう……何とか上手くいったようじゃな。[n]一応、中身を確かめておくとするか。",
-  "en": ""
+  "en": "...Phew... It seems that went well enough. I suppose I had best check what's inside."
  },
  {
   "id": "s64_017",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "確か明久の話では、[n]ビーフ……それも霜降り和牛という話じゃが、[n]姉上がそんなものを頼むとは――",
-  "en": ""
+  "en": "According to Akihisa, 'tis beef... marbled wagyu, no less. But for Sister to ask for such a thing--"
  },
  {
   "id": "s64_018",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "何じゃこれは……[n]いつも姉上が読んでおるような本で――",
-  "en": ""
+  "en": "Good heavens, what is this...? It looks like one of those books Sister is always reading--"
  },
  {
   "id": "s64_019",
   "box": "story",
   "speaker": "木下優子",
   "jp": "秀吉っ！！",
-  "en": ""
+  "en": "HIDEYOSHI!!"
  },
  {
   "id": "s64_020",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "ああああ姉上っ！[n]は、は、背後からとは……！",
-  "en": ""
+  "en": "S-S-S-Sister! F-F-From behind, of all things...!"
  },
  {
   "id": "s64_021",
   "box": "story",
   "speaker": "木下優子",
   "jp": "自業自得よ。[n]人の物を、それもアタシの物を盗るなんて[n]言語道断だわ！",
-  "en": ""
+  "en": "You brought this on yourself. Stealing other people's things, and MY things at that, is unforgivable!"
  },
  {
   "id": "s64_022",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "うう……じゃが、もとはと言えば[n]姉上の暴言が……",
-  "en": ""
+  "en": "Ohh... But it was your insult, Sister, that started all this..."
  },
  {
   "id": "s64_023",
   "box": "story",
   "speaker": "木下優子",
   "jp": "だから、暴言でなく事実！　事実よ！",
-  "en": ""
+  "en": "I told you, it's not an insult, it's a fact! A fact!"
  },
  {
   "id": "s64_024",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "あ、姉上、落ち着くのじゃ！[n]何故両手両足を――ひい！？　後生じゃ！[n]せめて利き手だけは残してあああああああ！",
-  "en": ""
+  "en": "C-Calm yourself, Sister! Why both my arms and legs-- Eek!? Have mercy! At least spare my good haaaaaaand!"
  },
  {
   "id": "s64_025",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "秀吉、どう？　計画はうまく――",
-  "en": ""
+  "en": "Hideyoshi, how's it going? Did the plan work--"
  },
  {
   "id": "s64_026",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "……って、思いっきりバレてるっ！？",
-  "en": ""
+  "en": "...Whoa, we're totally busted!?"
  },
  {
   "id": "s64_027",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……作戦失敗。",
-  "en": ""
+  "en": "...Operation failed."
  },
  {
   "id": "s64_028",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "すまぬ、皆。[n]学園長から賞品を受け取るところまでは[n]うまくいったのじゃが……",
-  "en": ""
+  "en": "Forgive me, everyone. All went well up to the point where I collected the prize from the Principal, but..."
  },
  {
   "id": "s64_029",
   "box": "story",
   "speaker": "木下優子",
   "jp": "……なるほど、[n]あんたたちの入れ知恵というわけね。",
-  "en": ""
+  "en": "...I see. So you lot put him up to it."
  },
  {
   "id": "s64_030",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "雄二、どうする！？",
-  "en": ""
+  "en": "Yuji, what do we do!?"
  },
  {
   "id": "s64_031",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "どうするもなにも、バレちまった以上[n]諦めるしかないだろう。",
-  "en": ""
+  "en": "What do you mean, what? She caught us, so all we can do is give up."
  },
  {
   "id": "s64_032",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "そんな……！[n]極上の霜降りだよ！？[n]簡単には諦めきれないよ！",
-  "en": ""
+  "en": "No way...! It's top-grade marbled beef! I can't give up on that so easily!"
  },
  {
   "id": "s64_033",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "皆、そのことなのじゃが――",
-  "en": ""
+  "en": "Everyone, about that--"
  },
  {
   "id": "s64_034",
   "box": "story",
   "speaker": "木下優子",
   "jp": "……ちょっと待って。[n]いったい何の話をしてるの？",
-  "en": ""
+  "en": "...Wait a minute. What on earth are you talking about?"
  },
  {
   "id": "s64_035",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "その袋の中身の話だ！",
-  "en": ""
+  "en": "About what's in that bag!"
  },
  {
   "id": "s64_036",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ビーフ……それも極上の霜降り和牛を[n]学園長から貰ったということは、[n]調べがついている。とぼけても無駄だ！",
-  "en": ""
+  "en": "We know you got beef from the Principal... top-grade marbled wagyu, at that! It's no use playing dumb!"
  },
  {
   "id": "s64_037",
   "box": "story",
   "speaker": "木下優子",
   "jp": "え？　あ……",
-  "en": ""
+  "en": "Huh? Oh..."
  },
  {
   "id": "s64_038",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "計画が失敗に終わった今、さすがにもう[n]食べるのは無理だということは分かってる。[n]でも、お願いだから一目だけ見せてくれない？",
-  "en": ""
+  "en": "Now that our plan's failed, I know we can't eat it anymore. But please, won't you let us have just one little look?"
  },
  {
   "id": "s64_039",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "明久、それでいいのか……",
-  "en": ""
+  "en": "Akihisa, is that really enough for you...?"
  },
  {
   "id": "s64_040",
   "box": "story",
   "speaker": "木下優子",
   "jp": "あ、いや……その、だめよ。[n]これは絶対に見せられないわ！",
-  "en": ""
+  "en": "Oh, no... Um, you can't. I absolutely cannot show you this!"
  },
  {
   "id": "s64_041",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "ケチ！[n]食べたいって言ってるわけじゃないのに、[n]見せてくれたっていいじゃないか！",
-  "en": ""
+  "en": "Stingy! I'm not even asking to eat it! You could at least let us see it!"
  },
  {
   "id": "s64_042",
   "box": "story",
   "speaker": "木下優子",
   "jp": "とにかく駄目なの！！",
-  "en": ""
+  "en": "I said no, and that's final!!"
  },
  {
   "id": "s64_043",
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……人数はこちらが多い。",
-  "en": ""
+  "en": "...We have the numbers."
  },
  {
   "id": "s64_044",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "よし！　皆で木下さんを囲むんだ！",
-  "en": ""
+  "en": "All right! Everybody, surround Kinoshita-san!"
  },
  {
   "id": "s64_045",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "……アホらしい。[n]見たからって、それで腹が膨れる[n]わけじゃないだろう。",
-  "en": ""
+  "en": "...This is stupid. It's not like looking at it is gonna fill your stomach."
  },
  {
   "id": "s64_046",
   "box": "story",
   "speaker": "木下秀吉",
   "jp": "それに、そもそもアレは、[n]そういったモノではないのじゃが……",
-  "en": ""
+  "en": "Besides, that is not at all the sort of thing you think it is, I fear..."
  },
  {
   "id": "s64_047",
   "box": "story",
   "speaker": "吉井明久",
   "jp": "細かい話は後にして、[n]今はとにかくあの袋を……！",
-  "en": ""
+  "en": "Save the details for later! Right now, we've got to get that bag...!"
  },
  {
   "id": "s64_048",
   "box": "story",
   "speaker": "木下優子",
   "jp": "やめてってば！　寄らないで！！",
-  "en": ""
+  "en": "I said stop it! Stay away from me!!"
  },
  {
   "id": "s64_049",
   "box": "story",
   "speaker": "木下優子",
   "jp": "もう、どうしてこうなっちゃうのよ〜〜っ！",
-  "en": ""
+  "en": "Oh, why does it always end up like thiiiis!?"
  }
 ]

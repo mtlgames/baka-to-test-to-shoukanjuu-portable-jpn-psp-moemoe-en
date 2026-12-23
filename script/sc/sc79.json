@@ -4,650 +4,650 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…明久か。何をしてい[n]る？",
-  "en": ""
+  "en": "...Akihisa. What are you doing?"
  },
  {
   "id": "s79_001",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ムッツリーニには教え[n]られないよ！",
-  "en": ""
+  "en": "You're the last person I can tell, Muttsulini!"
  },
  {
   "id": "s79_002",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…今は満腹。差し入れ[n]無用。",
-  "en": ""
+  "en": "...Full right now. No food deliveries needed."
  },
  {
   "id": "s79_003",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "お腹が空いたら、いつ[n]でも言って下さいね。",
-  "en": ""
+  "en": "If you get hungry, please tell me anytime, okay?"
  },
  {
   "id": "s79_004",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…ここで何を？",
-  "en": ""
+  "en": "...What are you doing here?"
  },
  {
   "id": "s79_005",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "今は敵同士でしょ！？[n]あっち行って！",
-  "en": ""
+  "en": "We're enemies right now, remember!? Go away!"
  },
  {
   "id": "s79_006",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…雄二…絶対に負けな[n]い。",
-  "en": ""
+  "en": "...Yuji... I will not lose."
  },
  {
   "id": "s79_007",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "それは俺のセリフだ！",
-  "en": ""
+  "en": "Hey, that's my line!"
  },
  {
   "id": "s79_008",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…邪魔はしないほうが[n]賢明。",
-  "en": ""
+  "en": "...Wiser not to get in my way."
  },
  {
   "id": "s79_009",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "その言葉、そっくりお[n]主に返すぞ。",
-  "en": ""
+  "en": "I return those very words to you."
  },
  {
   "id": "s79_010",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…入荷次第連絡する。",
-  "en": ""
+  "en": "...Will contact you once it is in stock."
  },
  {
   "id": "s79_011",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…了解。",
-  "en": ""
+  "en": "...Understood."
  },
  {
   "id": "s79_012",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…秀吉じゃない。",
-  "en": ""
+  "en": "...Not Hideyoshi."
  },
  {
   "id": "s79_013",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "…秀吉じゃないなら、[n]何！？",
-  "en": ""
+  "en": "...And if I'm not Hideyoshi, then what!?"
  },
  {
   "id": "s79_014",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…清水…お前の趣味は[n]否定しない。",
-  "en": ""
+  "en": "...Shimizu... I do not condemn your tastes."
  },
  {
   "id": "s79_015",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "お姉さまの写真なら高[n]く買い取ります。",
-  "en": ""
+  "en": "If it's photos of Onee-sama, I'll pay a high price."
  },
  {
   "id": "s79_016",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…明久、勝負。",
-  "en": ""
+  "en": "...Akihisa. Fight me."
  },
  {
   "id": "s79_017",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ムッツリーニ、絶対に[n]負けないよ！",
-  "en": ""
+  "en": "I'm definitely not losing to you, Muttsulini!"
  },
  {
   "id": "s79_018",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…姫路、勝負。",
-  "en": ""
+  "en": "...Himeji. Fight me."
  },
  {
   "id": "s79_019",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "分かりました。よろし[n]くお願いします！",
-  "en": ""
+  "en": "All right. I look forward to our match!"
  },
  {
   "id": "s79_020",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…島田、備品はいただ[n]く。",
-  "en": ""
+  "en": "...Shimada. I will take that equipment."
  },
  {
   "id": "s79_021",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "できるものならね！",
-  "en": ""
+  "en": "If you can, that is!"
  },
  {
   "id": "s79_022",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "さあ、かかってきなさ[n]い！",
-  "en": ""
+  "en": "Come on, bring it!"
  },
  {
   "id": "s79_023",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…雄二、勝負。",
-  "en": ""
+  "en": "...Yuji. Fight me."
  },
  {
   "id": "s79_024",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "勝てると思うな。すぐ[n]に後悔させてやるぜ！",
-  "en": ""
+  "en": "Don't think you can win. I'll make you regret it fast!"
  },
  {
   "id": "s79_025",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…不戦敗という[n]選択もある。",
-  "en": ""
+  "en": "...Forfeiting is also an option."
  },
  {
   "id": "s79_026",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "それはお主が選ぶべき[n]じゃろう。",
-  "en": ""
+  "en": "I daresay that is the option you ought to choose."
  },
  {
   "id": "s79_027",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…やるしかない。",
-  "en": ""
+  "en": "...No choice but to fight."
  },
  {
   "id": "s79_028",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…負けない。",
-  "en": ""
+  "en": "...I will not lose."
  },
  {
   "id": "s79_029",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…倒す。",
-  "en": ""
+  "en": "...Will defeat you."
  },
  {
   "id": "s79_030",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "はあ？誰にものを言っ[n]ているのかしら？",
-  "en": ""
+  "en": "Excuse me? Just who do you think you're talking to?"
  },
  {
   "id": "s79_031",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…清水…負ける相手で[n]はない。",
-  "en": ""
+  "en": "...Shimizu... Not an opponent I would lose to."
  },
  {
   "id": "s79_032",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "豚に負けるほど落ちぶ[n]れてはいませんわ！",
-  "en": ""
+  "en": "I haven't sunk so low as to lose to a swine!"
  },
  {
   "id": "s79_033",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…明久、俺の勝利だ。",
-  "en": ""
+  "en": "...Akihisa. Victory is mine."
  },
  {
   "id": "s79_034",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ムッツリーニってこん[n]なに強かったんだ？",
-  "en": ""
+  "en": "Were you always this strong, Muttsulini?"
  },
  {
   "id": "s79_035",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "吉井、こっちに来い。[n]戦死者は補習だ。",
-  "en": ""
+  "en": "Yoshii, get over here. Casualties go to remedial class!"
  },
  {
   "id": "s79_036",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "地獄の始まりだ…",
-  "en": ""
+  "en": "And so the hell begins..."
  },
  {
   "id": "s79_037",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…姫路、[n]勝負はついた。",
-  "en": ""
+  "en": "...Himeji. The match is decided."
  },
  {
   "id": "s79_038",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "分かっています…はあ[n]…負けちゃいました…",
-  "en": ""
+  "en": "I know... Haah... I lost..."
  },
  {
   "id": "s79_039",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、悪いが補習を受[n]けてもらうぞ。",
-  "en": ""
+  "en": "Sorry, Himeji, but you're taking remedial class."
  },
  {
   "id": "s79_040",
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "…土屋くん、私の分ま[n]で頑張って下さいね。",
-  "en": ""
+  "en": "...Tsuchiya-kun, please do your best for me too."
  },
  {
   "id": "s79_041",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…島田…俺の勝ちだ。",
-  "en": ""
+  "en": "...Shimada... My win."
  },
  {
   "id": "s79_042",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "分かってるわよ！うう[n]…悔しいなあ…",
-  "en": ""
+  "en": "I know that! Ooh... This is so frustrating..."
  },
  {
   "id": "s79_043",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "島田、補習の時間だ。[n]こっちに来い。",
-  "en": ""
+  "en": "Shimada, time for remedial class. Get over here."
  },
  {
   "id": "s79_044",
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "あうう…土屋の鬼！悪[n]魔ーっ！",
-  "en": ""
+  "en": "Awww... Tsuchiya, you monster! You devilll!"
  },
  {
   "id": "s79_045",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…雄二…終わりだ。",
-  "en": ""
+  "en": "...Yuji... It is over."
  },
  {
   "id": "s79_046",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "くっ…まさかここで[n]負けるとは…！",
-  "en": ""
+  "en": "Ngh... Can't believe I lost here, of all places...!"
  },
  {
   "id": "s79_047",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "坂本、来るんだ！補習[n]を受けてもらうぞ。",
-  "en": ""
+  "en": "Sakamoto, come! You're taking remedial class."
  },
  {
   "id": "s79_048",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "クソッ、すぐに復活し[n]てやる！",
-  "en": ""
+  "en": "Damn it, I'll be back in no time!"
  },
  {
   "id": "s79_049",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…秀吉、これで決着は[n]ついた。",
-  "en": ""
+  "en": "...Hideyoshi. That settles it."
  },
  {
   "id": "s79_050",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "分かっておるわい。う[n]う…悔しいのう。",
-  "en": ""
+  "en": "I am well aware. Ohh... How vexing."
  },
  {
   "id": "s79_051",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "戦死者は補習！",
-  "en": ""
+  "en": "Casualties go to remedial class!"
  },
  {
   "id": "s79_052",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "はあ…悔やんでも悔や[n]みきれんのう。",
-  "en": ""
+  "en": "Alas... I shall never stop regretting this."
  },
  {
   "id": "s79_053",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…勝てた…霧島に…！",
-  "en": ""
+  "en": "...I won... Against Kirishima...!"
  },
  {
   "id": "s79_054",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…次は必ず勝つ。",
-  "en": ""
+  "en": "...Next time, I will win."
  },
  {
   "id": "s79_055",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "その前に補習だ！",
-  "en": ""
+  "en": "Remedial class comes first!"
  },
  {
   "id": "s79_056",
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…すぐに済ませます。",
-  "en": ""
+  "en": "...I will be done with it soon."
  },
  {
   "id": "s79_057",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…俺の勝ちだ。",
-  "en": ""
+  "en": "...My win."
  },
  {
   "id": "s79_058",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "分かってるわよ！うる[n]さいわねえ。",
-  "en": ""
+  "en": "I know that! Would you be quiet?"
  },
  {
   "id": "s79_059",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "なら補習があることも[n]分かっているな？",
-  "en": ""
+  "en": "Then you know you've got remedial class, too?"
  },
  {
   "id": "s79_060",
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "グッ…土屋、覚えてお[n]きなさい！",
-  "en": ""
+  "en": "Ngh... You'll pay for this, Tsuchiya!"
  },
  {
   "id": "s79_061",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…清水…勝負はこれま[n]で。",
-  "en": ""
+  "en": "...Shimizu... The match ends here."
  },
  {
   "id": "s79_062",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "まだです！美春はまだ[n]終わってません！",
-  "en": ""
+  "en": "Not yet! Miharu isn't finished yet!"
  },
  {
   "id": "s79_063",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "終わって無くても戦死[n]者は補習だ！",
-  "en": ""
+  "en": "Finished or not, casualties go to remedial class!"
  },
  {
   "id": "s79_064",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "うう…お姉さま、助け[n]てくださーい！",
-  "en": ""
+  "en": "Ooh... Onee-sama, please save meeee!"
  },
  {
   "id": "s79_065",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…引き分けか。負けな[n]かっただけ、良し。",
-  "en": ""
+  "en": "...A draw. Did not lose, so good enough."
  },
  {
   "id": "s79_066",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…学園長…戦いに[n]介入するか。",
-  "en": ""
+  "en": "...Principal... Interfering in the battle?"
  },
  {
   "id": "s79_067",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "人聞きの悪い。盛り上[n]げてやるだけさね。",
-  "en": ""
+  "en": "What a thing to say. I'm only livening things up for you."
  },
  {
   "id": "s79_068",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…やっと帰った…",
-  "en": ""
+  "en": "...Finally gone..."
  },
  {
   "id": "s79_069",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…ツイてる。",
-  "en": ""
+  "en": "...Lucky."
  },
  {
   "id": "s79_070",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…必要ない。",
-  "en": ""
+  "en": "...Not needed."
  },
  {
   "id": "s79_071",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…この勝負、負けられ[n]ない。",
-  "en": ""
+  "en": "...This match, I cannot lose."
  },
  {
   "id": "s79_072",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…終了まであと少し。",
-  "en": ""
+  "en": "...Almost over."
  },
  {
   "id": "s79_073",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…勝利が見えた。",
-  "en": ""
+  "en": "...Victory in sight."
  },
  {
   "id": "s79_074",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…不覚。このままでは[n]まずい。",
-  "en": ""
+  "en": "...Blunder. This is getting dangerous."
  },
  {
   "id": "s79_075",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…無念。",
-  "en": ""
+  "en": "...Regrettable."
  },
  {
   "id": "s79_076",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…エリア独占に成功。[n]さらに攻勢に出る。",
-  "en": ""
+  "en": "...Area monopolized. Pressing the attack."
  },
  {
   "id": "s79_077",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…戦況を読み違えた。",
-  "en": ""
+  "en": "...Misread the battle situation."
  },
  {
   "id": "s79_078",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…特定種確保。",
-  "en": ""
+  "en": "...Target type secured."
  },
  {
   "id": "s79_079",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…予想の範囲内。焦る[n]必要はない。",
-  "en": ""
+  "en": "...Within expectations. No need to panic."
  },
  {
   "id": "s79_080",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…おかしい。",
-  "en": ""
+  "en": "...Suspicious."
  },
  {
   "id": "s79_081",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…今日は…いける。",
-  "en": ""
+  "en": "...Today... I can do this."
  },
  {
   "id": "s79_082",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…休養も必要。",
-  "en": ""
+  "en": "...Rest is also necessary."
  },
  {
   "id": "s79_083",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…これは…シャッター[n]チャンス。",
-  "en": ""
+  "en": "...This is... a photo op."
  },
  {
   "id": "s79_084",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…ヤマが当たった。",
-  "en": ""
+  "en": "...Guessed the right questions."
  },
  {
   "id": "s79_085",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…これは…予想外。",
-  "en": ""
+  "en": "...This is... unexpected."
  },
  {
   "id": "s79_086",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…想定外。",
-  "en": ""
+  "en": "...Not in the plan."
  },
  {
   "id": "s79_087",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…計画を立て直す。",
-  "en": ""
+  "en": "...Will rework the plan."
  },
  {
   "id": "s79_088",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…まずい。",
-  "en": ""
+  "en": "...Not good."
  },
  {
   "id": "s79_089",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…かなり痛い。",
-  "en": ""
+  "en": "...That hurts a lot."
  },
  {
   "id": "s79_090",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…周囲を確認。",
-  "en": ""
+  "en": "...Checking surroundings."
  },
  {
   "id": "s79_091",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…しまった。",
-  "en": ""
+  "en": "...Careless."
  },
  {
   "id": "s79_092",
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…しまった。",
-  "en": ""
+  "en": "...Careless."
  }
 ]
