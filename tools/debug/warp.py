@@ -314,6 +314,8 @@ def base_state(d, base, states):
 
 
 def warp(d, row, states):
+    for f in Path(d.out).glob(row["name"] + "_f*.png"):   # frame numbers differ from run to run: an older run's shots would stay
+        f.unlink()
     d.load(base_state(d, row["base"], states))
     d.route(row["route"], row["name"])
     d.shot(row["name"] + ".png")

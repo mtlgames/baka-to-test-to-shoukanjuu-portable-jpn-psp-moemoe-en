@@ -2,11 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (in progress: final tour and its review are running).
-- **Next:** `python -X utf8 tools/tour.py run`, then `sheets`; `qa_gate.py init work/qa/manifest.tsv work/qa/tour/sheets --glob "*.png"
-  --build build/bakatest_en.iso` (its default glob misses these sheets), `todo --out-dir`, and one `vqa.py` run per chunk side by side
-  (it prepares its images one by one: 335 sheets in one run take over 20 minutes before the first answer). Fix, rebuild, repeat until
-  phase 8's check in `status.json` passes.
+- **Phase:** 9. Release (not started).
+- **Next:** write `tools/release.py` from the skill's `assets/release.py`, fill the README, and play every chapter turn by turn with
+  `play.py` on the release candidate (skill: `references/emulator-qa.md` §Agent playtest; not done yet). Then
+  `python -X utf8 tools/release.py --version X.Y` must exit 0. Never publish.
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -42,7 +41,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8, QA: `tools/tour.py` shoots all 228 scenes and 98 text units and makes the sheets; `cover` shows every string was on
     screen but the 50 in `docs/text_unshown.tsv` (words drawn as pictures, texts of the PSP's own dialogs, seen by nobody: they
     need a failed save or load). Found and fixed: centring by whole cells (board windows, card, tile, stage and profile titles, name
-    plates), the j's gap, the options row, save date, exam score box, "Skip a Turn" and "CARD GET!" banners, status tags, book cover.
+    plates), the j's gap, the options row, save date, exam score box, "Skip a Turn", "CARD GET!" and "Lap Clear!" banners, status
+    tags, book cover, install window. Prompt boxes measured with `inkbox.py`; maxed values are scenes `stress_board`, `stress_result`.
+    After a fix: `tour.py run` and `sheets`, `qa_gate.py init work/qa/manifest.tsv work/qa/tour/sheets --glob "*.png" --build
+    build/bakatest_en.iso` (the default glob misses these sheets), `todo --out-dir`, and one `vqa.py` run per chunk side by side
+    (one run prepares its images one by one: 335 sheets take over 20 minutes before the first answer). Scenes and text views
+    can be shot at the same time (`tour.py run --only "*"` beside `warp.py view --out work/qa/tour/en/view`).
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

@@ -53,6 +53,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - the opening film (`boot`): the title logo is Japanese only on spinning cards for a frame; pale names on the floor;
 - the publisher's logo 角川書店 at the start (`boot`);
 - `film_*`: one scene filmed over several sheets, so a sheet can stop in mid-battle; the original's frames don't line up with ours;
+- the subject on a CHECK POINT star is drawn at random each match, so it can differ from the original's shot; the paler
+  shape behind it is part of the star in the original too;
 - the board chatter bubble has one fixed width in the original too, so a short line leaves its right side empty;
 - the minimap panel covers and dims the squares behind it, as in the original; the panels' status tags (Card, Skip, Buy, Battle,
   FREE, x2) are too small in `card_use`: judge them in `card_tags`; the subject labels: judge them in `subjects`;
