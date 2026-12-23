@@ -53,7 +53,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "わしじゃ！ズボンを履[n]いとるじゃろう？",
-  "en": "'Tis I! You can see I am wearing trousers, no?"
+  "en": "'Tis I! Can you not see I am wearing trousers?"
  },
  {
   "id": "s76_008",
@@ -116,7 +116,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "アキ、このバトル、受[n]けてもらうわよ！",
-  "en": "Aki, you're gonna take me on in this battle!"
+  "en": "Aki, you're battling me, like it or not!"
  },
  {
   "id": "s76_017",
@@ -186,7 +186,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "霧島さんが相手か…で[n]も、今ならいける！",
-  "en": "I'm up against Kirishima-san... But I can do it now!"
+  "en": "I'm up against Kirishima-san... But right now, I can win!"
  },
  {
   "id": "s76_027",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "うわあああ！遠慮しま[n]ーす！",
-  "en": "Uwaaaah! No, thank youuu!"
+  "en": "Gwaaaah! No, thank youuu!"
  },
  {
   "id": "s76_036",
@@ -270,7 +270,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、今ので戦死だ。[n]補習を受けろ。",
-  "en": "Himeji, you're now a casualty. Go to remedial class."
+  "en": "Himeji, that makes you a casualty. Go to remedial class."
  },
  {
   "id": "s76_039",
@@ -347,7 +347,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…協力したつもりはな[n]い。",
-  "en": "...Never meant to help."
+  "en": "...Had no intention of helping."
  },
  {
   "id": "s76_050",
@@ -361,7 +361,7 @@
   "box": "chatter",
   "speaker": "土屋康太",
   "jp": "…そのつもりもない…[n]だが、無理か。",
-  "en": "...Never meant to do that, either... But no way out?"
+  "en": "...No intention of that, either... But no escape, it seems."
  },
  {
   "id": "s76_052",
@@ -592,7 +592,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "お姉さまったら…",
-  "en": "Oh, Onee-sama, you..."
+  "en": "Oh, Onee-sama, honestly..."
  },
  {
   "id": "s76_085",

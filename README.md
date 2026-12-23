@@ -13,10 +13,10 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Opening and ending movies | Not started |
+| Dialogue / story | Translated and reviewed, not yet tested in the game |
+| Menus, system messages | Translated and reviewed, not yet tested in the game |
+| Title screen, logos, graphics with text | Redrawn, not yet tested in the game |
+| Opening and ending movies | Redrawn, not yet tested in the game |
 
 ## What's here
 

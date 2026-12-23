@@ -18,6 +18,7 @@ import enfont
 import engine
 import gametext
 import gfx
+import gfx_xmb
 import sysmsg
 
 # box -> font size, pixels per line (or: of the first line, of the others), lines.
@@ -197,7 +198,7 @@ def edits(marked=False, override=None, script=None):
             for v in sites:
                 assert x >= 0 and elf[v + gametext.V + 3] == 0x34, f"{v:06x}: not ori rt, zero, x"
                 struct.pack_into("<H", elf, v + gametext.V, x)
-    out |= gfx.edits(elf)
+    out |= gfx.edits(elf) | gfx_xmb.edits(gfx.entry(1154))
     out["pr.bin", None] = sysmsg.insert(enfont.insert(disc[build.DATA + "pr.bin"], 14), elf)
     out[build.EBOOT, None] = bytes(elf)
 

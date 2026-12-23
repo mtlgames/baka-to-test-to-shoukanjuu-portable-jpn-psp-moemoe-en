@@ -697,7 +697,7 @@
   "box": "exam_wait",
   "ptr": "157294",
   "jp": "試験中…",
-  "en": "Testing..."
+  "en": "Exam time..."
  },
  {
   "id": "board_100",
@@ -732,7 +732,7 @@
   "box": "banner",
   "ptr": "1572A8",
   "jp": "試験科目が",
-  "en": "The exam subject has changed to"
+  "en": "The exam subject will be"
  },
  {
   "id": "board_105",
@@ -1075,7 +1075,7 @@
   "box": "card",
   "ptr": "15736C",
   "jp": "みんな倍速",
-  "en": "All at Double"
+  "en": "Double for All"
  },
  {
   "id": "card_015",
@@ -1152,7 +1152,7 @@
   "box": "card",
   "ptr": "157398",
   "jp": "特別補習",
-  "en": "Extra Lessons"
+  "en": "Remedial Class"
  },
  {
   "id": "card_026",
@@ -1425,7 +1425,7 @@
   "box": "effect",
   "ptr": "157434",
   "jp": "得点が一番低いキャラは[n]得点が１００００になる[n]",
-  "en": "The character with the lowest score gets a score of 10000"
+  "en": "The player with the lowest score gets a score of 10000"
  },
  {
   "id": "effect_029",
@@ -1495,7 +1495,7 @@
   "box": "album",
   "ptr": "157660",
   "jp": "ことわれない笑顔",
-  "en": "The Irresistible Smile"
+  "en": "A Smile You Can't Refuse"
  },
  {
   "id": "album_005",
@@ -1509,7 +1509,7 @@
   "box": "album",
   "ptr": "157668",
   "jp": "楽しみはまた今度",
-  "en": "Good Things Can Wait"
+  "en": "The Fun Will Have to Wait"
  },
  {
   "id": "album_007",
@@ -1544,7 +1544,7 @@
   "box": "album",
   "ptr": "15767C",
   "jp": "望みは大きく宇宙まで",
-  "en": "Dream Big, to Space"
+  "en": "Dream as Big as Space"
  },
  {
   "id": "album_012",
@@ -1572,7 +1572,7 @@
   "box": "album",
   "ptr": "15768C",
   "jp": "どうしても欲しいもの",
-  "en": "A Prize Worth Anything"
+  "en": "Something I Must Have"
  },
  {
   "id": "album_016",
@@ -1593,7 +1593,7 @@
   "box": "album",
   "ptr": "157698",
   "jp": "どうしてそうなるんです！？",
-  "en": "How Did It Come to This!?"
+  "en": "How Does That Follow!?"
  },
  {
   "id": "album_019",
@@ -1796,7 +1796,7 @@
   "box": "stage",
   "ptr": "157714",
   "jp": "屋上[n][n]新校舎と旧校舎が繋がっている[n]屋上を舞台としたステージ。そ[n]れぞれの校舎に設けられている[n]ワープマスを使いこなそう。[n]",
-  "en": "Rooftop[n][n]The roof that links the new and old buildings. Make good use of the warp squares on each building."
+  "en": "Rooftop[n][n]The roof that links the new and old buildings. Make good use of the jump squares on each building."
  },
  {
   "id": "stage_003",
@@ -1838,7 +1838,7 @@
   "box": "stage",
   "ptr": "15772C",
   "jp": "？？エリア、？？マス・？型[n][n]ダウンロードしたステージ。[n]詳細はプレイして確かめてね。[n]さて、何が出るやら。[n]適正プレイヤー数：？人[n]",
-  "en": "Area ??, Squares ??, Type ?[n][n]A downloaded stage. Play it to find out more. Who knows what you'll get? Recommended players: ?"
+  "en": "?? areas, ?? squares, type ?[n][n]A downloaded stage. Play it to find out more. Who knows what you'll get? Recommended players: ?"
  },
  {
   "id": "end_condition_000",
@@ -1859,7 +1859,7 @@
   "box": "profile",
   "ptr": "157738",
   "jp": "日本史と世界史[n]２年Ｆクラス。バカの代名詞で[n]ある観察処分者だが、その反面[n]召喚獣の操作技術は高い。また[n]日本史と世界史だけは得意。[n]",
-  "en": "History[n]Class 2-F. The Punishment Inspector, a byword for idiot, but a skilled avatar pilot. Only good at history."
+  "en": "Japanese History[n]Class 2-F. The Punishment Inspector (idiot, that is), but an ace with avatars. Good at world history too."
  },
  {
   "id": "profile_001",

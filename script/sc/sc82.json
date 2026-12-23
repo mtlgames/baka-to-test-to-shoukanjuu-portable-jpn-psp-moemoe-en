@@ -11,7 +11,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "ええっと…それ、もし[n]かして僕のことかな？",
-  "en": "Umm... Would that happen to be me?"
+  "en": "Umm... You don't mean me, by any chance?"
  },
  {
   "id": "s82_002",
@@ -46,7 +46,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "このバカ一味…目障り[n]過ぎます。",
-  "en": "You pack of idiots... Miharu cannot bear the sight of you."
+  "en": "You pack of idiots... I cannot bear the sight of you."
  },
  {
   "id": "s82_007",
@@ -74,7 +74,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "お姉さまの新作があれ[n]ば３枚ずつ買います。",
-  "en": "Miharu will buy three of each new photo of Onee-sama."
+  "en": "I will buy three of each new photo of Onee-sama."
  },
  {
   "id": "s82_011",
@@ -88,14 +88,14 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "くっ…足もとを見るつ[n]もりですか！",
-  "en": "Kh... You mean to exploit Miharu's weakness!"
+  "en": "Kh... You mean to exploit my weakness!"
  },
  {
   "id": "s82_013",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "霧島さん…あなたに用[n]はないです。",
-  "en": "Kirishima-san... Miharu has no business with you."
+  "en": "Kirishima-san... I have no business with you."
  },
  {
   "id": "s82_014",
@@ -277,7 +277,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "姫路、戦死者になった[n]からには補習だ。",
-  "en": "Himeji, now you're a casualty, it's remedial class for you."
+  "en": "Himeji, you're a casualty now, so it's remedial class."
  },
  {
   "id": "s82_040",
@@ -305,7 +305,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "島田、忙しいところ悪[n]いが、補習室行きだ。",
-  "en": "Shimada, I know you're busy, but it's remedial class."
+  "en": "Shimada, I know you're busy, but it's off to remedial class."
  },
  {
   "id": "s82_044",
@@ -403,7 +403,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "霧島さんに、勝ちまし[n]たー！",
-  "en": "Miharu wooon! She beat Kirishima-san!"
+  "en": "I beat Kirishima-san! I actually wooon!"
  },
  {
   "id": "s82_058",
@@ -494,14 +494,14 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "う…これは見なかった[n]ことにするです…",
-  "en": "Ugh... Miharu will pretend she never saw this..."
+  "en": "Ugh... I will pretend I never saw this..."
  },
  {
   "id": "s82_071",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "お姉さまのために頑張[n]るです！",
-  "en": "Miharu will do her best for Onee-sama!"
+  "en": "I will do my very best for Onee-sama!"
  },
  {
   "id": "s82_072",
@@ -515,28 +515,28 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "このままいけば、勝て[n]るはずです！",
-  "en": "At this rate, Miharu is sure to win!"
+  "en": "At this rate, I am sure to win!"
  },
  {
   "id": "s82_074",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "この程度ではくじけま[n]せん！",
-  "en": "This is not enough to break Miharu's spirit!"
+  "en": "This is not enough to break my spirit!"
  },
  {
   "id": "s82_075",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "あうう…助けてお姉さ[n]ま…！",
-  "en": "Awww... Save me, Onee-sama...!"
+  "en": "Uuugh... Save me, Onee-sama...!"
  },
  {
   "id": "s82_076",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "この勢いで、お姉さま[n]も独占します！",
-  "en": "Riding this wave, Miharu will have Onee-sama to herself too!"
+  "en": "I'm on a roll! Next, a monopoly on Onee-sama!"
  },
  {
   "id": "s82_077",
@@ -606,7 +606,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "そうです、休憩ついで[n]にご一泊しましょう！",
-  "en": "Yes, and while we're at it, let's make it a sleepover!"
+  "en": "Oh, I know! While we're at it, let's make it a sleepover!"
  },
  {
   "id": "s82_087",
@@ -620,7 +620,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "これならお姉さまも誉[n]めてくれるです！",
-  "en": "Onee-sama is sure to praise Miharu for this!"
+  "en": "Onee-sama is sure to praise me for this!"
  },
  {
   "id": "s82_089",
@@ -662,20 +662,20 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "どこですかここは！？[n]誰か教えてください！",
-  "en": "Where on earth is this!? Somebody please tell Miharu!"
+  "en": "Where on earth am I!? Somebody please tell me!"
  },
  {
   "id": "s82_095",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "もう、どうして勝手に[n]捨てるんですか！？",
-  "en": "Honestly, who said you could throw Miharu's card away!?"
+  "en": "Honestly, who said you could throw my card away!?"
  },
  {
   "id": "s82_096",
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "あーっ！そこ買おうと[n]思ってたのに！",
-  "en": "Aaah! Miharu was going to buy that one!"
+  "en": "Aaah! I was going to buy that one!"
  }
 ]

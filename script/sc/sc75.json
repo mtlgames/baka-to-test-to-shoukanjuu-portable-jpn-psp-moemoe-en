@@ -200,7 +200,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "木下さん、バトルをお[n]願いしていいですか？",
-  "en": "Kinoshita-san, may I ask you for a battle?"
+  "en": "Kinoshita-san, may I challenge you to a battle, please?"
  },
  {
   "id": "s75_029",
@@ -235,7 +235,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "勝負だし仕方ないよ。[n]気にしないで。",
-  "en": "It's a match, it can't be helped. Don't worry about it."
+  "en": "Hey, a match is a match. Don't worry about it."
  },
  {
   "id": "s75_034",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "うわああああ！忘れて[n]たーーーっ！",
-  "en": "Uwaaaaah! I forgot about thaaaaat!"
+  "en": "Gwaaaaah! I forgot about thaaaaat!"
  },
  {
   "id": "s75_036",
@@ -403,14 +403,14 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "やられたわ。でも次は[n]こうは行かないから。",
-  "en": "You got me. But next time won't be so easy."
+  "en": "I admit defeat. But next time won't be so easy."
  },
  {
   "id": "s75_058",
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "その前におまえは補習[n]だ、木下。",
-  "en": "Before that, you go to remedial class, Kinoshita."
+  "en": "There's remedial class before that, Kinoshita!"
  },
  {
   "id": "s75_059",
@@ -473,7 +473,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "あ…ようやくお帰りで[n]すか。",
-  "en": "Oh... Are you finally leaving?"
+  "en": "Oh... You're heading back at last, Principal?"
  },
  {
   "id": "s75_068",
@@ -543,7 +543,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "そんなあ…",
-  "en": "Oh, no..."
+  "en": "Awww, not that..."
  },
  {
   "id": "s75_078",
@@ -564,7 +564,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はう…運に見放されて[n]るようです…",
-  "en": "Awww... Luck seems to have abandoned me..."
+  "en": "Ohhh... Luck seems to have abandoned me..."
  },
  {
   "id": "s75_081",
@@ -620,7 +620,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "ええっ…そんな！？",
-  "en": "Whaaat...? But that's not fair!"
+  "en": "Whaaat...? But... that can't be!?"
  },
  {
   "id": "s75_089",
@@ -655,7 +655,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "カードを勝手に捨てら[n]れてしまいました…",
-  "en": "They threw away my card without even asking me..."
+  "en": "My card got thrown away, and nobody even asked me..."
  },
  {
   "id": "s75_094",

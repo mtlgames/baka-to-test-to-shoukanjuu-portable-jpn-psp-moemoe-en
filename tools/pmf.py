@@ -11,8 +11,11 @@ same size with a filler NAL (type 12) and trailing zeros. Same frame count, same
 the container stays valid on hardware as well as in PPSSPP.
 """
 import argparse
+import math
 import struct
+import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 PACK = 2048
 
@@ -113,6 +116,62 @@ def swap(data, new_aus):
         pos += n
     assert pos == len(stream)
     return bytes(out)
+
+
+def _x264(frames, qps):
+    """Access units of one closed keyframe group: H.264 Main 2.1 like the originals (1 reference, no B frames, no weighting)."""
+    n, h, w, _ = frames.shape
+    zones = "/".join(f"{i},{i},q={q}" for i, q in enumerate(qps))
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", "30000/1001", "-i", "-",
+                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "main", "-level", "2.1", "-bf", "0", "-refs", "1",
+                        "-preset", "slow", "-crf", str(qps[0]),   # -qp would clamp the zones; the keyframe goes by crf, not by its zone
+                        "-qmin", "1", "-qmax", "51", "-qdiff", "51",
+                        "-colorspace", "smpte170m", "-threads", "1", "-x264-params",
+                        f"keyint=9999:min-keyint=1:scenecut=0:aud=1:open-gop=0:weightp=0:mbtree=0:zones={zones}",
+                        "-bsf:v", "filter_units=remove_types=6", "-f", "h264", "-"], input=frames.tobytes(), capture_output=True, check=True)
+    aus = access_units(r.stdout)
+    assert len(aus) == n, f"{len(aus)} access units for {n} frames"
+    return aus
+
+
+def encode(frames, room, tries=30):
+    """Access units of one keyframe group, each at most room[i] bytes: every frame's quantizer is searched on its own. A frame
+    whose room is too small even for the coarsest one shows the picture before it."""
+    frames, qps, best = frames.copy(), [22] * len(room), None
+    for k in range(tries):
+        aus = _x264(frames, qps)
+        ratio = [len(a) / r for a, r in zip(aus, room)]
+        if max(ratio) <= 1:
+            if best is None or sum(map(len, aus)) > sum(map(len, best)):
+                best = aus
+            if k > 7:
+                break
+            new = [max(12, q - 1) if r < 0.8 else q for q, r in zip(qps, ratio)]
+        elif best and k > 7:
+            break
+        else:
+            for i, r in enumerate(ratio):
+                if r > 1 and qps[i] >= 48 and i:
+                    frames[i] = frames[i - 1]
+            new = [min(51, q + max(1, math.ceil(6 * math.log2(r)))) if r > 1 else q for q, r in zip(qps, ratio)]
+        qps = new
+    if best is None:
+        raise ValueError(f"no fit: frame, bytes, room {[(i, len(a), r) for i, (a, r) in enumerate(zip(aus, room)) if len(a) > r]}")
+    return best
+
+
+def replace(data, frames, changed):
+    """The movie with frames[i] (n, h, w, RGB) in place of its picture for every i in changed: the keyframe groups that hold
+    one are encoded again, the others keep their bytes. A frame the original stores as "same as before" (a few bytes) must be."""
+    old = access_units(es(data))
+    keys = [i for i, o in enumerate(old) if is_key(o)] + [len(old)]
+    groups = [(a, b) for a, b in zip(keys, keys[1:]) if any(a <= i < b for i in changed)]
+    with ThreadPoolExecutor(6) as pool:
+        done = list(pool.map(lambda g: encode(frames[g[0]:g[1]], [len(o) for o in old[g[0]:g[1]]]), groups))
+    new = list(old)
+    for (a, b), aus in zip(groups, done):
+        new[a:b] = aus
+    return swap(data, new)
 
 
 def main():

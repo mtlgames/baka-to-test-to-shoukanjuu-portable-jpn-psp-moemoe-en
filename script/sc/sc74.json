@@ -158,7 +158,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "秀吉、この備品、僕が[n]もらうよ！",
-  "en": "Hideyoshi, this equipment is mine now!"
+  "en": "Hideyoshi, I'm taking this equipment off your hands!"
  },
  {
   "id": "s74_023",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "姫路瑞希",
   "jp": "はい。宜しくお願いし[n]ます。",
-  "en": "Yes, sir. Thank you for having me."
+  "en": "Yes, sir. I'll do my best in there."
  },
  {
   "id": "s74_036",
@@ -431,7 +431,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "何てことするんですか[n]この豚野郎！",
-  "en": "How could you do such a thing, you swine!"
+  "en": "How could you do such a thing, you swine!?"
  },
  {
   "id": "s74_062",
@@ -459,14 +459,14 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "学園長！こんな所に出[n]てこなくていいよ！",
-  "en": "Principal! You don't have to come all the way out here!"
+  "en": "Principal! Nobody needs you showing up out here!"
  },
  {
   "id": "s74_066",
   "box": "chatter",
   "speaker": "藤堂カヲル",
   "jp": "なに、ちょっとした刺[n]激を与えるだけさね。",
-  "en": "Hmph, I'm just here to spice things up a little."
+  "en": "Hmph, just livening things up a little, brat."
  },
  {
   "id": "s74_067",
@@ -515,7 +515,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よし、このまま行けば[n]勝てる！",
-  "en": "All right, if I keep this up, I can win!"
+  "en": "Yes! If I keep this up, I can win!"
  },
  {
   "id": "s74_074",
@@ -543,14 +543,14 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "せっかく独占してたの[n]に…",
-  "en": "And I had the whole place to myself, too..."
+  "en": "And I had the whole area to myself, too..."
  },
  {
   "id": "s74_078",
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "よし、これでこの種類[n]の備品は揃ったぞ！",
-  "en": "All right, that's the full set of this equipment!"
+  "en": "Awesome, that completes this equipment set!"
  },
  {
   "id": "s74_079",

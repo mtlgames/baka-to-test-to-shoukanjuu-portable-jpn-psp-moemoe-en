@@ -86,10 +86,11 @@ def build(out=OUT, edits=None):
 
 if __name__ == "__main__":
     import english
+    import gfx_movies
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--marker", action="store_true", help="a marker text in every untranslated line -> build/marker.iso")
     ap.add_argument("--qa", action="append", default=[], metavar="ID=TEXT", help="other text for a line -> build/qa.iso")
     ap.add_argument("--out", type=Path)
     a = ap.parse_args()
     out = a.out or (OUT.with_name("marker.iso") if a.marker else OUT.with_name("qa.iso") if a.qa else OUT)
-    build(out, english.edits(a.marker, dict(q.split("=", 1) for q in a.qa)))
+    build(out, english.edits(a.marker, dict(q.split("=", 1) for q in a.qa)) | gfx_movies.edits())

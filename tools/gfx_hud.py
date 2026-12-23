@@ -39,7 +39,7 @@ RANK_SPRITE = (112, 168, 12, 12)
 BOXES = [
     ((290, 228, 35, 15), "Subject", "hud10"), ((328, 228, 35, 15), "Question", "hud10"),
 ]
-TAGS = ["Buyout", "Summon", None, "Card", "Rest"]   # sprites 162..166; the third is FREE
+TAGS = ["Buyout", "Summon", None, "Card", "Skip"]   # sprites 162..166; the third is FREE
 STAMPS = [
     ((0, 252, 84, 84), "Excellent\\nwork!", "hud-stamp-red"),
     ((86, 252, 78, 80), "Well\\ndone!", "hud-stamp-gold"),

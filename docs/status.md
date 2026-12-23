@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (graphics drawn; movies and the emulator pass over the pictures left).
+- **Phase:** 7. Insert, fit, check (not started; the findings of the phase 6 review are fixed).
+- **Next:** phase 7's check is in `status.json` and its tests exist (`tests/test_build.py`: the build changes only what it should;
+  `tests/test_gfx.py`: every survey row is drawn). Left to do: go through the phase's row in SKILL.md for what these miss, then
+  phase 8. Seen in the emulator so far with the new pictures: boot, opening, ending roll. Not seen: `MOV_PR.pmf` (prologue rules
+  scroll), the console menu's icon and picture, the subject labels (1160 set 7).
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -24,8 +28,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   does each picture set inside an entry: `cpkx.seal()` (`docs/re/containers.md`, `docs/re/graphics.md`). `build.pack()` seals
   whole entries; whoever edits a set inside one seals that set. A stale one is a black screen. Scenario files may grow by
   whole sectors; pictures must keep their sector count (`build.py` asserts both).
-  - Phase 6, translate: all 3,071 texts, each batch reviewed, all 23 chapters read by a story reviewer
-    (`work/qa/story/`), findings merged; `docs/polish.md` ticked. Fix text with a TSV and `tools/batches.py fix FILE`.
+  - Phase 6, translate: all 3,071 texts, each batch reviewed, all 22 chapters passed by a story reviewer
+    (`work/qa/story/`), `docs/polish.md` ticked. Fix text with a TSV and `tools/batches.py fix FILE` (one bad line rejects the whole
+    file), then `tools/review.py story` reviews the chapters that changed. Don't reopen matters of taste (D10).
+    Every picture, the console menu's pictures (`tools/gfx_xmb.py`) and the three movies are drawn in English. `tools/build.py` draws
+    a movie again when its inputs change (`tools/gfx_movies.py`, about 4 minutes for the opening; needs `ffmpeg` with libx264
+    on the PATH) and keeps it in `work/movies/en/`, outside git: it is the game's own footage.
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

@@ -32,21 +32,21 @@
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……そう思うなら、ちゃんとして。",
-  "en": "...If you mean that, then do it properly."
+  "en": "...If you mean that, then do right by me."
  },
  {
   "id": "s43_005",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "ちゃんと？　何をだ？[n]――てっ、お、おい！[n]俺をどこへ連れて行くつもりだ！？",
-  "en": "Properly? Do what? --Wha, h-hey! Where do you think you're taking me!?"
+  "en": "Do right by you? How? --Wha, h-hey! Where do you think you're taking me!?"
  },
  {
   "id": "s43_006",
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……誰もいないところ。[n]雄二、迷惑かけた責任を取って[n]既成事実を作って。",
-  "en": "...Somewhere with nobody around. Yuji, take responsibility for the trouble you caused and make us a done deal."
+  "en": "...Somewhere with nobody around. Yuji, take responsibility for the trouble you caused. We will make our marriage a done deal."
  },
  {
   "id": "s43_007",
@@ -88,6 +88,6 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "……まずは１勝。",
-  "en": "...That is one win."
+  "en": "...One win down. Two to go."
  }
 ]

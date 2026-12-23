@@ -11,7 +11,7 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "……やっぱり勝ち残ってやがったな。[n]翔子、ここで負けてもらうぞ。",
-  "en": "...Figures you'd still be winning. Shoko, this is where you lose."
+  "en": "...Figures you'd make it this far. Shoko, this is where you lose."
  },
  {
   "id": "s54_002",
@@ -60,14 +60,14 @@
   "box": "story",
   "speaker": "清水美春",
   "jp": "それを聞くとすごく不安になってきました。[n]このバカ豚野郎は外した方が……",
-  "en": "Hearing that makes Miharu terribly uneasy. Perhaps we should drop this idiot swine..."
+  "en": "Hearing that makes me terribly uneasy. Perhaps we should drop this idiot swine..."
  },
  {
   "id": "s54_009",
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "そんなことできるか！",
-  "en": "Like hell we can!"
+  "en": "Like hell we will!"
  },
  {
   "id": "s54_010",
@@ -109,6 +109,6 @@
   "box": "story",
   "speaker": "霧島翔子",
   "jp": "……いつでもいい。[n]私と雄二を邪魔するものは、[n]たとえ雄二でも許さない。",
-  "en": "...I am always ready. I will not forgive anyone who comes between Yuji and me. Not even Yuji."
+  "en": "...Whenever you like. I will not forgive anyone who comes between Yuji and me. Not even Yuji."
  }
 ]

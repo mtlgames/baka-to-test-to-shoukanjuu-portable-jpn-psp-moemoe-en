@@ -25,7 +25,7 @@
   "box": "story",
   "speaker": "坂本雄二",
   "jp": "あーそうかいそうかい。[n]分かったから、とっとと帰りやがれ。",
-  "en": "Yeah, yeah, sure. I get it, so go home already."
+  "en": "Yeah, yeah, sure. I get it, so get back to your own classes already."
  },
  {
   "id": "s49_004",
@@ -39,7 +39,7 @@
   "box": "story",
   "speaker": "島田美波",
   "jp": "言わないわよ。[n]坂本の言う通り、とっとと帰って。",
-  "en": "No, I won't. Sakamoto's right. Go home already."
+  "en": "No, I won't. Sakamoto's right. Get back to your own class already."
  },
  {
   "id": "s49_006",
@@ -109,7 +109,7 @@
   "box": "story",
   "speaker": "土屋康太",
   "jp": "…………ということを言っている。",
-  "en": "...That is what they are saying."
+  "en": "...End of report. Their exact words."
  },
  {
   "id": "s49_016",

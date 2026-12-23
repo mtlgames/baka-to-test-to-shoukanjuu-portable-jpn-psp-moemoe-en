@@ -58,6 +58,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 葉月 | Hazuki | | Minami's little sister | |
 | 姉上 | Sister | | Hideyoshi to Yuko | |
 | お姉さま | Onee-sama | | Miharu to Minami | |
+| 吉井玲 | Akira | | Akihisa's sister; only in the voice options | Rei |
 | 男子学生 | Male Student | | | |
 
 ## Places
@@ -98,6 +99,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ムッツリ商会 | Muttsulini & Co. | | Kota's photo business | |
 | 黒金の腕輪 | Black Gold Bracelet | | | |
 | 婚姻届 | marriage registration | | | |
+| 委任 | Auto Play / play for you | | board menu entry (picture) and its help line | |
+| 得意科目 | Best Subject | | character select (picture only) | |
+| 達成率 | Completion | | album, scene replay (picture only) | |
+| ＳＤ観賞 | Chibi Viewer | | extras menu (picture only) | |
+| 一回休み、休み | Skip a Turn / Skip | | the tag on the board has room for "Skip"; 休み as a chibi's pose is "Rest" | |
+| そこまで！ | Time's Up! / That's Enough! | | Time's Up! on the board (the turn limit is reached); That's Enough! when the teacher stops a battle | |
 | 優待券 | complimentary ticket / complimentary tickets | | for Kisaragi Highland | |
 | 小型衛星 | miniature satellite / mini satellite | | | |
 | パートナー制度 | partner system | | | |

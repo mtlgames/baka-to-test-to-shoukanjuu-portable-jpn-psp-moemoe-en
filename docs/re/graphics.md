@@ -65,6 +65,13 @@ marker tour (phase 5) must confirm that nothing else stays Japanese. `Set` = str
 | M2 | `ed.pmf` (51 s) | the whole staff and cast roll over CGs, © line | ending; D3: English |
 | M3 | `MOV_PR.pmf` (4 s) | long rules text scrolling past fast, white on black | prologue |
 
+English files: `gfx/out/ENTRY_SET.png`, `gfx/xmb/` (X1), `tools/sysmsg.py` (P1-P4), `tools/gfx_movies.py` (M1-M3);
+`tests/test_gfx.py` checks this table against them. Left on purpose:
+- 1152 set 11: "Hide-/yoshi" is on two lines, because a name's sprite is 26 px wide and the code steps 26 px from name to name.
+- M1: the pale names printed on the floor between two name cards, 2-4 moving frames each.
+- M2: names in the staff roll with no public romanization have their usual reading, unconfirmed: any of them may be wrong
+  except the cast (voice actors), Kenji Inoue and Yui Haga.
+
 Cards (1163) have a picture and no name or description text anywhere on the disc. Chapter cards don't exist: the game
 goes from story straight to the board (the banner 試召戦争開始 is in 1160 set 5).
 

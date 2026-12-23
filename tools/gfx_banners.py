@@ -124,30 +124,28 @@ def board():
 
 
 def subjects():
-    """1160_07: 32x32 cells, school over subject, row-major."""
+    """1160_07: 64x32 cells, school over subject, row-major. On the checkpoint tiles they show at 1:1."""
     idx, pal = gfx.original("1160_07")[0].copy(), gfx.original("1160_07")[1]
-    high = ["Japanese", "English", "Math", "Classics", "Biology", "Physics", "Chemistry", "Modern\nSociety", "World\nHistory",
-            "Japanese\nHistory", "Geography", "Politics &\nEconomics", "Health\n& P.E."]
-    cells = [("High", s) for s in high]
-    cells += [("Middle", s) for s in ["Japanese", "English", "Math", "Science", "Social\nStudies", "Health\n& P.E."]]
-    cells += [("Elementary", s) for s in ["Japanese", "Arithmetic", "Science", "Social\nStudies"]]
-    clear = gfx.blank_index(idx, pal, 0, 0, 1, 1)
+    high = ["Japanese", "English", "Math", "Classics", "Biology", "Physics", "Chemistry", "Modern Society", "World History",
+            "Japanese\nHistory", "Geography", "Politics &\nEconomics", "Health & P.E."]
+    cells = [("High School", s) for s in high]
+    cells += [("Middle School", s) for s in ["Japanese", "English", "Math", "Science", "Social Studies", "Health & P.E."]]
+    cells += [("Elementary\nSchool", s) for s in ["Japanese", "Arithmetic", "Science", "Social Studies"]]
     for n, (school, subject) in enumerate(cells):
-        x, y = n % 4 * 32, n // 4 * 32
-        lines = [(school, 8.5)] + [(s, 10) for s in subject.split("\n")]
-        heights = [9, 11] if len(lines) == 2 else [9, 10, 10]
-        mask = Image.new("L", (32 * SS, 32 * SS), 0)
+        x, y = n % 4 * 64, n // 4 * 32
+        lines = [(s, 9) for s in school.split("\n")] + [(s, 11 if "\n" not in school + subject else 10) for s in subject.split("\n")]
+        heights = [11, 14] if len(lines) == 2 else [10, 10, 10]
+        mask = Image.new("L", (64 * SS, 32 * SS), 0)
         top = (32 - sum(heights)) // 2
         for (text, size), h in zip(lines, heights):
-            size = min(size, size * 30 / (0.75 * gfx.font("ui.ttf", round(size * SS)).getlength(text) / SS))   # 32 px cells
-            m, left = chunk_mask(text, "ui.ttf", size, 30, h + 2, (0.74, 1))
+            size = min(size, size * 61 / (0.77 * gfx.font("ui-bold.ttf", round(size * SS)).getlength(text) / SS))
+            m, left = chunk_mask(text, "ui-bold.ttf", size, 61, h + 2, (0.75, 1))
             layer = Image.new("L", mask.size, 0)
-            layer.paste(m, (SS + left, (top - 1) * SS))
+            layer.paste(m, (SS + SS // 2 + left, (top - 1) * SS))
             mask = Image.fromarray(np.maximum(np.asarray(mask), np.asarray(layer)))
             top += h
-        idx[y:y + 32, x:x + 32] = clear
-        layer = style(mask, 32, 32, W, [(1, (70, 70, 100, 230))])
-        put(idx, pal, np.round(layer * 6) / 6, x, y)   # few levels: the set must fit its slot in the disc file
+        idx[y:y + 32, x:x + 64] = 0
+        put(idx, pal, style(mask, 64, 32, W, [(1.2, (78, 78, 78, 255))]), x, y)
     return {"1160_07": idx}
 
 
@@ -232,8 +230,8 @@ def cards():
     out["1163_24"] = idx
 
     idx, pal = gfx.original("1163_27")[0].copy(), gfx.original("1163_27")[1]   # 同点化
-    retile(idx, pal, (9, 30, 86, 58), box(14, 62, 26, 92), 10, 83)
-    text_on(idx, pal, [("TIED", 49, 44)], "ui-black.ttf", 31, W, [(1.8, (110, 70, 75, 255))], 72)
+    retile(idx, pal, (9, 29, 91, 59), box(14, 62, 26, 92), 10, 83)
+    text_on(idx, pal, [("TIED", 49, 44)], "ui-black.ttf", 31, W, [(1.8, (110, 70, 75, 255))], 66)
     out["1163_27"] = idx
     return out
 

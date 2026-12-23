@@ -17,3 +17,4 @@ D1-D8 are the owner's standing answers, given in the run prompt.
 | D7 | 2026-12-23 | Existing saves or savestates | - | None: build the debug tool. |
 | D8 | 2026-12-23 | Review agent | agent:model:effort | `claude:claude-opus-5-6:high` through `review_agent.py`. |
 | D9 | 2026-12-23 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change repo visibility; the run ends at a built, verified release zip. |
+| D10 | 2026-12-23 | When does the story polish stop? (decided by the agent, pre-approved) | every suggestion, a set number of rounds | After three rounds: each new review brings up new matters of taste and some undo the round before. The last round fixed the one Important finding and what was wrong or unclear; the rest is marked "Left: D10" in `docs/polish.md`. |

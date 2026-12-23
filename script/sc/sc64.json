@@ -88,7 +88,7 @@
   "box": "story",
   "speaker": "藤堂カヲル",
   "jp": "ああ、特に腰周りなんかは[n]アンタよりもう少しくびれていたような[n]気がするねぇ。",
-  "en": "Yes, around the waist especially. I'd say it was a touch trimmer than yours."
+  "en": "That's right, around the waist especially. A touch trimmer than you, if you ask me."
  },
  {
   "id": "s64_013",
@@ -207,7 +207,7 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "……なるほど、[n]あんたたちの入れ知恵というわけね。",
-  "en": "...I see. So you lot put him up to it."
+  "en": "...I see. So you're the ones who put him up to it."
  },
  {
   "id": "s64_030",
@@ -270,7 +270,7 @@
   "box": "story",
   "speaker": "吉井明久",
   "jp": "計画が失敗に終わった今、さすがにもう[n]食べるのは無理だということは分かってる。[n]でも、お願いだから一目だけ見せてくれない？",
-  "en": "Now that our plan's failed, I know we can't eat it anymore. But please, won't you let us have just one little look?"
+  "en": "Our plan's failed, so I know eating it is out of the question. But please, won't you let us have just one little look?"
  },
  {
   "id": "s64_039",
@@ -347,6 +347,6 @@
   "box": "story",
   "speaker": "木下優子",
   "jp": "もう、どうしてこうなっちゃうのよ〜〜っ！",
-  "en": "Oh, why does it always end up like thiiiis!?"
+  "en": "Oh, how did it turn out like thiiiis!?"
  }
 ]

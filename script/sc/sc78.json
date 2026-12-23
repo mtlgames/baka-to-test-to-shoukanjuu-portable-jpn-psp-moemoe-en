@@ -116,7 +116,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "何よ…アタシがいちゃ[n]迷惑なわけ？",
-  "en": "What? Is my being here such a nuisance to you?"
+  "en": "What...? Is my being here a problem for you?"
  },
  {
   "id": "s78_017",
@@ -312,7 +312,7 @@
   "box": "chatter",
   "speaker": "島田美波",
   "jp": "なし！今のなし！リセ[n]ットしてー！",
-  "en": "No! That one didn't count! Reset! Resettt!"
+  "en": "No! That one didn't count! Reset! Reseeeet!"
  },
  {
   "id": "s78_045",
@@ -403,7 +403,7 @@
   "box": "chatter",
   "speaker": "西村宗一",
   "jp": "後は補習しながら考[n]えろ。霧島、行くぞ。",
-  "en": "Do your thinking in remedial class. Let's go, Kirishima."
+  "en": "Save your regrets for remedial class. Let's go, Kirishima."
  },
  {
   "id": "s78_058",
@@ -417,7 +417,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "姉上に勝った…勝った[n]のじゃーっ！",
-  "en": "I beat my sister... I have truly beaten heeeer!"
+  "en": "I beat my sister... I actually beat heeeer!"
  },
  {
   "id": "s78_060",
@@ -445,7 +445,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "清水、わしの勝ちじゃ[n]な。",
-  "en": "Shimizu, it seems the win is mine."
+  "en": "Shimizu, I believe that is my win."
  },
  {
   "id": "s78_064",
@@ -494,7 +494,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "ふう…やっと帰ってく[n]れたようじゃな。",
-  "en": "Phew... It seems she has finally gone home."
+  "en": "Phew... At last, she has taken her leave."
  },
  {
   "id": "s78_071",
@@ -522,7 +522,7 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "そろそろ終わりのよう[n]じゃな。",
-  "en": "It would seem the end is drawing near."
+  "en": "The end draws near, I daresay."
  },
  {
   "id": "s78_075",
@@ -557,21 +557,21 @@
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "なんじゃと！？",
-  "en": "Good heavens, how can this be!?"
+  "en": "What!? How can this be!?"
  },
  {
   "id": "s78_080",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "よし、備品の種類を揃[n]えられたぞ。",
-  "en": "Splendid, I have the full set of this equipment."
+  "en": "Splendid! I have collected the full set of equipment."
  },
  {
   "id": "s78_081",
   "box": "chatter",
   "speaker": "木下秀吉",
   "jp": "むう…やられてしまっ[n]たようじゃの。",
-  "en": "Hmm... It would seem I have been had."
+  "en": "Hmm... Alas, they have got the better of me."
  },
  {
   "id": "s78_082",

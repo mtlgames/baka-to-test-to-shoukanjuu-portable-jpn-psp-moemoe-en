@@ -29,6 +29,7 @@ import unpics
 ROOT = Path(__file__).resolve().parents[1]
 GFX, OUT, FONTS = ROOT / "gfx", ROOT / "gfx/out", ROOT / "fonts"
 PALETTE = {"1160_05": 6, "1160_06": 8}   # else the set's number
+BPP4 = {"1160_07": 0x2400}   # 256 px wide, 4bpp: file offset of its 16 colours
 SS = 4   # supersampling
 
 # style: font file, size, fill (colour, or top..bottom gradient), outlines [(width, colour)] from the inside out, line gap,
@@ -66,8 +67,17 @@ def original(pic):
     pal = PALETTE.get(pic, min(s, max(pals - 1, 0)))
     w, linear = unpics.guess_layout(b, strips, pal)
     raw = b"".join(strips)
+    if pic in BPP4:
+        a = unpics.unswizzle(raw, 128)
+        colours = np.frombuffer(b[BPP4[pic]:BPP4[pic] + 64], np.uint8).reshape(16, 4)
+        return np.stack([a & 15, a >> 4], 2).reshape(len(a), -1), np.tile(colours, (16, 1)), at, [len(x) for x in strips]
     assert not linear
     return unpics.unswizzle(raw, w), unpics.palette(b, pal), at, [len(x) for x in strips]
+
+
+def pixels(pic, idx):
+    """The raw bytes of a set from its index array."""
+    return unpics.swizzle(idx[:, ::2] | idx[:, 1::2] << 4 if pic in BPP4 else idx)
 
 
 @functools.lru_cache(64)
@@ -232,7 +242,7 @@ def put_set(b, pic, idx):
     """Entry bytes b with the set's pixels replaced. The set keeps its offset (the EBOOT has them) and is sealed again."""
     n, s = map(int, pic.split("_"))
     _, _, at, sizes = original(pic)
-    raw, strips, k = unpics.swizzle(idx), [], 0
+    raw, strips, k = pixels(pic, idx), [], 0
     assert len(raw) == sum(sizes), pic
     for size in sizes:
         strip = struct.pack("<I12x", size) + deflate(raw[k:k + size])

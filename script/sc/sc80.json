@@ -109,7 +109,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "興味がありません！",
-  "en": "Miharu has no interest in him!"
+  "en": "I have no interest in him!"
  },
  {
   "id": "s80_016",
@@ -221,7 +221,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "渡しません！力ずくで[n]も阻止します！",
-  "en": "You can't have it! Miharu will stop you by force!"
+  "en": "You can't have it! I will stop you, by force if I must!"
  },
  {
   "id": "s80_032",
@@ -249,7 +249,7 @@
   "box": "chatter",
   "speaker": "吉井明久",
   "jp": "えええ遠慮しますー！",
-  "en": "Whaaat!? I'll paaass!"
+  "en": "N-N-No thank yooou!"
  },
  {
   "id": "s80_036",
@@ -403,7 +403,7 @@
   "box": "chatter",
   "speaker": "木下優子",
   "jp": "負けたわ、さすが代表[n]ね。",
-  "en": "I lost. That's our representative for you."
+  "en": "I lost. I'd expect no less from our representative."
  },
  {
   "id": "s80_058",
@@ -431,7 +431,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "嫌です！再戦を要求し[n]ます！",
-  "en": "No! Miharu demands a rematch!"
+  "en": "No! I demand a rematch!"
  },
  {
   "id": "s80_062",
@@ -445,7 +445,7 @@
   "box": "chatter",
   "speaker": "清水美春",
   "jp": "それが一番嫌ですー！",
-  "en": "That's the part Miharu hates mooost!"
+  "en": "That's the part I hate mooost!"
  },
  {
   "id": "s80_064",
@@ -557,7 +557,7 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…こういう時もある。",
-  "en": "...There are times like this."
+  "en": "...These things happen."
  },
  {
   "id": "s80_080",
@@ -592,14 +592,14 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…嘘。雄二は照れると[n]必ずそう言う。",
-  "en": "...That is a lie. Yuji always says so when he is shy."
+  "en": "...A lie. You always say that when you are shy, Yuji."
  },
  {
   "id": "s80_085",
   "box": "chatter",
   "speaker": "坂本雄二",
   "jp": "お前には俺が照れてる[n]ように見えるのか…",
-  "en": "Do I look like I'm being shy to you...?"
+  "en": "So to you, this looks like me being shy...?"
  },
  {
   "id": "s80_086",
@@ -613,7 +613,7 @@
   "box": "chatter",
   "speaker": "霧島翔子",
   "jp": "…残念。",
-  "en": "...That is a shame."
+  "en": "...Disappointing."
  },
  {
   "id": "s80_088",
