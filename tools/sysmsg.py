@@ -170,19 +170,44 @@ def messages(b, elf):
     return unpics.swizzle(a[..., 0] | a[..., 1] << 4)
 
 
-def label(px, x, y, w, h, text, size, outline, edge, white, top=0, align="l", font="ui-bold.ttf"):
-    """Empties a cell and letters it on a brightness ramp: 0..edge is the dark outline fading in, edge..white the letter on it."""
-    px[y:y + h, x:x + w] = 0
+# The greys of the two 8bpp textures' palettes, read off the screen with the indexes painted into the texture: the palettes
+# are not on the disc in plain form. Pinks and blues lie between them, so a ramp of indexes shows coloured specks.
+def palette(outline, alphas, greys):
+    """256 x RGBA: {index: alpha in %} of the outline's grey, {opaque index: grey}; every other index stays empty."""
+    pal = np.zeros((256, 4), np.uint8)
+    for i, a in alphas.items():
+        pal[i] = (outline, outline, outline, round(a * 2.55))
+    for i, g in greys.items():
+        pal[i] = (g, g, g, 255)
+    return pal
+
+
+PAL_P2 = palette(57, {10: 3, 12: 6, 15: 8, 16: 10, 17: 12, 18: 16, 20: 20, 21: 23, 22: 26, 23: 29, 25: 36, 26: 40, 28: 42, 30: 47, 32: 52,
+                       34: 57, 36: 61, 38: 66, 40: 71, 43: 78, 45: 80, 46: 88, 47: 90, 52: 98},
+                  {53: 57, 58: 70, 103: 83, 108: 96, 113: 110, 119: 124, 127: 136, 132: 149, 139: 162, 146: 175, 153: 188, 161: 201,
+                   167: 215, 173: 228, 178: 241, 182: 254})
+GREYS = {106: 121, 107: 124, 108: 125, 111: 128, 112: 131, 113: 134, 114: 135, 115: 140, 117: 143, 118: 148, 120: 153, 124: 159, 127: 162,
+         131: 166, 138: 171, 161: 180, 164: 183, 170: 187, 176: 192, 180: 195, 187: 199, 190: 203, 196: 208, 201: 212, 202: 215, 209: 219,
+         220: 227, 222: 231, 226: 236, 233: 243, 237: 245, 246: 254, 255: 255}
+PAL_P3 = palette(117, {68: 3, 69: 6, 70: 9, 71: 12, 73: 16, 75: 21, 77: 29, 80: 35, 82: 41, 85: 46, 87: 50, 88: 56, 90: 62, 91: 65, 93: 70,
+                        95: 75, 98: 81, 103: 89, 100: 93}, {104: 116, **GREYS})
+PAL_P4 = palette(76, {2: 5, 4: 10, 6: 13, 8: 19, 9: 21, 11: 24, 12: 27, 14: 32, 16: 39, 18: 44, 19: 48, 20: 55, 22: 63, 23: 69, 24: 72, 25: 78,
+                       26: 90, 27: 96}, {28: 76, 29: 83, 30: 88, 46: 100, 48: 106, 63: 112, **GREYS})
+
+
+def label(px, x, y, w, h, text, size, outline, pal, align="l", font="ui-bold.ttf"):
+    """Empties a cell and letters it in white with the outline grey of a palette above."""
+    edge = pal[pal[:, 3] == 255].min(0)
     t = gfx.text_layer((w, h), text, {"font": font, "size": size, "fill": (255, 255, 255, 255), "gap": 0, "squeeze": 0.7, "slant": 0,
-                                      "outline": [(outline, (0, 0, 0, 255))]}, align)
-    px[y:y + h, x:x + w] = np.rint(np.where(t[..., 0] > 0.02, edge + (white - edge) * t[..., 0], edge * t[..., 3]))
+                                      "outline": [(outline, tuple(edge))]}, align)
+    px[y:y + h, x:x + w] = gfx.to_index(t, pal)
 
 
 def prompts(b):
     """P2, the quick-save window: O OK, X Exit (256x128, 8bpp, at 0x10000)."""
     px = unswizzle(b[0x10000:], 256, 128).copy()
-    label(px, 56, 0, 32, 20, "OK", 12, 1.6, 53, 182)
-    label(px, 104, 0, 32, 20, "Exit", 12, 1.6, 53, 182)
+    label(px, 56, 0, 32, 20, "OK", 12, 1.6, PAL_P2)
+    label(px, 104, 0, 32, 20, "Exit", 12, 1.6, PAL_P2)
     return unpics.swizzle(px)
 
 
@@ -193,10 +218,10 @@ def buttons(b):
     assert px.size == size
     for x, y, w, t in ((66, 16, 34, "Shoot"), (118, 16, 66, "Window"), (184, 16, 36, "On"), (220, 16, 36, "Off"), (102, 36, 34, "Exit"),
                        (154, 36, 60, "Skip"), (214, 36, 34, "Next")):
-        label(px, x, y, w, 20, t, 12.5, 1.8, 104, 246)
-    line = np.zeros((16, 480), np.uint8)
-    label(line, 0, 0, 480, 16, "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Production Committee   © Kenji Inoue / Kadokawa Shoten",
-          9, 1, 104, 246, align="c", font="ui.ttf")
+        label(px, x, y, w, 20, t, 12.5, 1.8, PAL_P3)
+    line = np.zeros((16, 480), np.uint8)   # on the screen from edge to edge; the original keeps 4 px free
+    label(line, 4, 0, 472, 16, "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Production Committee   © Kenji Inoue / Kadokawa Shoten",
+          9, 1, PAL_P4, align="c", font="ui.ttf")
     px[0:16] = line[:, :256]
     px[158:174] = 0
     px[158:174, :224] = line[:, 256:]

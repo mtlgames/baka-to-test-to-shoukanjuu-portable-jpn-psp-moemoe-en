@@ -1,4 +1,5 @@
 """The English build changes what it means to change and nothing else, file by file on the disc."""
+import re
 import struct
 import sys
 from pathlib import Path
@@ -19,6 +20,7 @@ import gfx  # noqa: E402
 import gfx_movies  # noqa: E402
 import gfx_xmb  # noqa: E402
 import iso9660  # noqa: E402
+import scdump  # noqa: E402
 import sysmsg  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
@@ -55,6 +57,37 @@ def test_files(isos):
 def test_pictures(isos):
     old, new = (cpkx.entries(read(i, build.DATA + "union.cpk")) for i in isos)
     assert {n for n in old if old[n] != new[n]} == {int(f.stem[:4]) for f in gfx.OUT.glob("*.png")} | {1154}
+
+
+def shown(iso, strings):
+    """Every text the game can show, read back from a disc. strings(elf, lt.bin): (bytes, offset) of each EBOOT string."""
+    elf = eboot.decrypt(read(iso, build.EBOOT))
+    for n, b in cpkx.entries(read(iso, build.DATA + "sc.cpk")).items():
+        if n != 84:   # not a scenario file
+            a = scdump.words(b)
+            assert all(a[p // 2] == 0xFFFC for p in scdump.entry_points(a)), f"scenario {n}: an entry point is off"
+            for speaker, text in gt.messages(b):   # asserts that each message offset lands on a message
+                yield from (speaker, text)
+    for b, at in strings(elf, read(iso, build.DATA + "lt.bin")):
+        yield gt.decode(gt.glyphs(b, at - gt.V)[0])
+    yield from (gt.utf8(elf, v).decode() for v in gt.SYSTEM)
+    yield from (m[0].decode(errors="ignore") for m in re.finditer(rb"(?:[\xe3-\xe9][\x80-\xbf]{2}){2,}", elf))   # no list needed
+    sfo = read(iso, gt.SFO)
+    at, size = gt.sfo_title(sfo)
+    yield sfo[at:at + size].decode()
+
+
+def test_no_japanese_left(isos):
+    def original(elf, lt):
+        return [(elf, struct.unpack_from("<I", elf, p + gt.V)[0] + gt.V) for p in gt.pointers().values()]
+
+    def moved(elf, lt):
+        n, *table = struct.unpack_from(f"<{1 + 2 * len(gt.pointers())}I", lt, engine.STRINGS)
+        assert set(table[::2]) == set(gt.pointers().values())
+        return [(lt, at) for at in table[1::2]]
+    old, new = ([t for t in shown(iso, f) if re.search("[ぁ-ゖァ-ヺ一-鿿]", t)] for iso, f in zip(isos, (original, moved)))
+    assert len(old) > 5000   # the scan does see Japanese
+    assert not new, new[:20]
 
 
 def test_program(isos):

@@ -2,11 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started; the findings of both phase 6 reviews are fixed or recorded in `docs/re/graphics.md`).
-- **Next:** phase 7's check is in `status.json` and its tests exist (`tests/test_build.py`: the build changes only what it should;
-  `tests/test_gfx.py`: every survey row is drawn). Left to do: go through the phase's row in SKILL.md for what these miss, then
-  phase 8. Seen in the emulator so far with the new pictures: boot, opening, ending roll. Not seen: `MOV_PR.pmf` (prologue rules
-  scroll), the console menu's icon and picture, the subject labels (1160 set 7).
+- **Phase:** 8. QA in the emulator (not started).
+- **Next:** the visual QA tour of the English build. Set phase 8's check in `status.json` first: go through `tools/run_skill.py`,
+  `$SKILL` doesn't expand in the harness's shell. Look at small lettering zoomed (4x or more): the wrong colours of phase 7
+  could not be seen at normal size. Seen with the new pictures so far: boot, title, opening, ending roll, quick-save window,
+  skip prompt. Not seen: P3's prompts (Shoot, Window, On, Off, Exit, Skip, Next; their screens are still a guess, so find them
+  first), `MOV_PR.pmf` (prologue rules scroll), the console menu's icon and picture, the subject labels (1160 set 7).
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -34,6 +35,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Every picture, the console menu's pictures (`tools/gfx_xmb.py`) and the three movies are drawn in English. `tools/build.py` draws
     a movie again when its inputs change (`tools/gfx_movies.py`, about 4 minutes for the opening; needs `ffmpeg` with libx264
     on the PATH) and keeps it in `work/movies/en/`, outside git: it is the game's own footage.
+  - Phase 7, insert, fit, check: `tests/test_build.py` proves the build changes only what it should and reads every text back
+    from the built disc: no Japanese left in messages, EBOOT strings, system texts or title. Fixed: pink and blue specks in the title's
+    © line and in the P2 and P3 button prompts (`PAL_P2`-`PAL_P4` in `tools/sysmsg.py`).
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

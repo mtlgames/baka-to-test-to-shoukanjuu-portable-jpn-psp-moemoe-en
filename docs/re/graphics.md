@@ -15,7 +15,9 @@ Render everything: `python -X utf8 tools/unpics.py work/pics 1000 1001 ...`, the
   decoded: animation frames of chibis in an unswizzled layout. No text expected; look at them in the tour.
 - 1148, 1156: 2 KB, one palette and zeros. 1154: `ICON0.PNG` + `PIC1.PNG` for the save data, byte-identical to the disc's.
 - 1173-1178, 1188, 1189: GIM / OMG models (summon effects, the roulette). Digits only, no Japanese.
-- `pr.bin` atlas (P1, P2): 512 px wide, 4bpp, swizzled, no palette beside it.
+- `pr.bin` atlas (P1): 512 px wide, 4bpp, swizzled, no palette beside it. The 8bpp textures at 0x10000 (P2) and 0x19000 (P3, P4)
+  have none either, and it was not found in any file or in RAM: `PAL_P2`-`PAL_P4` in `tools/sysmsg.py` were measured on the
+  screen by painting every index into the texture. Pinks and blues lie between the greys, so never draw with a ramp of indexes.
 
 ## Survey: every picture with Japanese on it
 

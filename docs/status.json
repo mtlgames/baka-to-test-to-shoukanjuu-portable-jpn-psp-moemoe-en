@@ -47,8 +47,8 @@
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "python -X utf8 tools/check.py && python -X utf8 tools/run_skill.py qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md",
-      "passes": false
+      "check": "python -X utf8 tools/check.py && python -X utf8 tools/english.py boxes && python -X utf8 tools/run_skill.py qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md",
+      "passes": true
     },
     {
       "phase": 8,

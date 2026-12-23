@@ -2,6 +2,7 @@
 import re
 import struct
 import sys
+import zlib
 from pathlib import Path
 
 import numpy as np
@@ -13,6 +14,7 @@ import build  # noqa: E402
 import gfx  # noqa: E402
 import gfx_movies  # noqa: E402
 import gfx_xmb  # noqa: E402
+import sysmsg  # noqa: E402
 import unpics  # noqa: E402
 
 
@@ -40,6 +42,21 @@ def test_every_survey_row_is_drawn():
         assert (gfx_xmb.OUT / f).read_bytes() != build.disc(path)[path], f
     for name in gfx_movies.INPUTS:
         assert f"`{name}.pmf`" in survey and gfx_movies.movie(name) != gfx_movies.original(name).read_bytes(), name
+
+
+def test_prompts_keep_to_the_greys_of_the_originals():
+    """P2-P4 in pr.bin: their palettes have pinks and blues between the greys, so English uses only what the Japanese used there."""
+    path = build.DATA + "pr.bin"
+    old = build.disc(path)[path]
+
+    def p2(b):
+        return unpics.unswizzle(b[:0x8000], 256)[0:20, 56:136]
+
+    def p34(b):   # the (c) line, the prompts, the line's second half
+        px = unpics.unswizzle(zlib.decompressobj(31).decompress(b[0x20:]), 256)
+        return np.concatenate([px[0:16], px[16:56], px[158:174]])
+    for before, after in ((p2(old[0x10000:]), p2(sysmsg.prompts(old))), (p34(old[0x19000:]), p34(sysmsg.buttons(old)))):
+        assert (before != after).any() and set(np.unique(after)) <= set(np.unique(before))
 
 
 def test_ending_copyright_lines_stay_english():
