@@ -42,6 +42,16 @@ def test_every_survey_row_is_drawn():
         assert f"`{name}.pmf`" in survey and gfx_movies.movie(name) != gfx_movies.original(name).read_bytes(), name
 
 
+def test_ending_copyright_lines_stay_english():
+    """The original lines (y 228-264, still from frame 1320) are gone in every frame, up to the end of their fade-out."""
+    gfx_movies.movie("ed")
+    old, new = (gfx_movies.decode(f)[1320:1504, 228:264].max(3).astype(int) for f in (gfx_movies.original("ed"), gfx_movies.WORK / "en/ed.pmf"))
+    core = old[100] > 200   # frame 1420
+    for t, (a, b) in enumerate(zip(old, new), 1320):
+        ink, left = a[core].mean() - 46, np.abs(a - b)[core].mean()   # 46: the picture behind the letters
+        assert left > ink * 0.3, f"frame {t}: the Japanese lines show ({left:.1f} of {ink:.1f} changed)"
+
+
 def test_pictures_go_in():
     pngs = sorted(gfx.OUT.glob("*.png"))
     assert pngs

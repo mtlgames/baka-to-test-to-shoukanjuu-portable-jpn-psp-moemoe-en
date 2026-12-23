@@ -73,6 +73,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | バカとテストと召喚獣 | Baka and Test: Summon the Beasts | | | |
+| 製作委員会 | Production Committee | | staff roll and © lines: "Baka and Test 2 Production Committee" | |
 | 召喚獣 | avatar / Summon the Beasts | | official English; the second only inside the title | beast, summoned being |
 | 試獣召喚 | Summon! | | the call that brings an avatar out | |
 | 試召戦争 | Summoner Test War | | official English | |

@@ -61,14 +61,16 @@ marker tour (phase 5) must confirm that nothing else stays Japanese. `Set` = str
 | 1171 | set 4 | gate sign 学校法人文月学園 | board map 8 |
 | 1172 | set 1 | リトライしますか？ | game over |
 | X1 | `ICON0.PNG`, `PIC1.PNG` (3 places each: `PSP_GAME/`, `INSDIR/`, `USRDIR/DATA/`) and entry 1154 | game logo, © line | XMB, save data |
-| M1 | `op.pmf` (77 s) | name cards of 9 characters with CV names, logo twice | opening |
+| M1 | `op.pmf` (77 s) | name cards of 9 characters with CV names, logo twice, and on the backs of two spinning cards | opening |
 | M2 | `ed.pmf` (51 s) | the whole staff and cast roll over CGs, © line | ending; D3: English |
 | M3 | `MOV_PR.pmf` (4 s) | long rules text scrolling past fast, white on black | prologue |
 
 English files: `gfx/out/ENTRY_SET.png`, `gfx/xmb/` (X1), `tools/sysmsg.py` (P1-P4), `tools/gfx_movies.py` (M1-M3);
 `tests/test_gfx.py` checks this table against them. Left on purpose:
 - 1152 set 11: "Hide-/yoshi" is on two lines, because a name's sprite is 26 px wide and the code steps 26 px from name to name.
-- M1: the pale names printed on the floor between two name cards, 2-4 moving frames each.
+- M1: the pale names printed on the floor between two name cards, 2-4 moving frames each; the Japanese logo, sideways, on the backs of two
+  spinning cards (about frames 1584-1587 and 1792-1799), sharp for a frame or two; bits of the old letters beside the giant words
+  for a few frames (frames 124 and 130).
 - M2: names in the staff roll with no public romanization have their usual reading, unconfirmed: any of them may be wrong
   except the cast (voice actors), Kenji Inoue and Yui Haga.
 

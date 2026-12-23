@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started; the findings of the phase 6 review are fixed).
+- **Phase:** 7. Insert, fit, check (not started; the findings of both phase 6 reviews are fixed or recorded in `docs/re/graphics.md`).
 - **Next:** phase 7's check is in `status.json` and its tests exist (`tests/test_build.py`: the build changes only what it should;
   `tests/test_gfx.py`: every survey row is drawn). Left to do: go through the phase's row in SKILL.md for what these miss, then
   phase 8. Seen in the emulator so far with the new pictures: boot, opening, ending roll. Not seen: `MOV_PR.pmf` (prologue rules

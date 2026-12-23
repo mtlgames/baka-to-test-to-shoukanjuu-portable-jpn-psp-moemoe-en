@@ -195,7 +195,7 @@ def buttons(b):
                        (154, 36, 60, "Skip"), (214, 36, 34, "Next")):
         label(px, x, y, w, 20, t, 12.5, 1.8, 104, 246)
     line = np.zeros((16, 480), np.uint8)
-    label(line, 0, 0, 480, 16, "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Committee   © Kenji Inoue / Kadokawa Shoten",
+    label(line, 0, 0, 480, 16, "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Production Committee   © Kenji Inoue / Kadokawa Shoten",
           9, 1, 104, 246, align="c", font="ui.ttf")
     px[0:16] = line[:, :256]
     px[158:174] = 0

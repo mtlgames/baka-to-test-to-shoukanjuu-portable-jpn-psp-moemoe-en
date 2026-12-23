@@ -78,7 +78,7 @@ def rules(old):
 
 
 # --- ed: the staff roll, 8/3 px a frame, over dimmed pictures; then logos with two copyright lines under them ---
-SPEED, ROLL_END, LINES = 8 / 3, 1232, (1302, 1480)
+SPEED, ROLL_END, LINES = 8 / 3, 1232, (1302, 1521)   # LINES: up to the first black frame
 # middles of the roll's 65 lines (heading and names; a role shares the line of its first name), measured on the unrolled movie
 ROWS = """297 345 639 687 735 783 831 879 927 975 1023 1071 1119 1167 1461 1509 1533 1557 1581 1605 1629 1653 1676 1724 1772 1796 1820
 1868 1892 1940 1988 2012 2060 2084 2132 2156 2180 2204 2228 2252 2276 2300 2348 2396 2443 2492 2539 2587 2636 2660 2707 2755 2803 2827
@@ -152,17 +152,17 @@ def credits(old):
     still = old[1420, 228:264]
     ink = cv2.dilate((still.max(2) > 105).astype(np.uint8), np.ones((3, 3), np.uint8))
     page = Image.new("RGB", (W * SS, 36 * SS), 0)
-    first, second = "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Committee", "© Kenji Inoue / Kadokawa Shoten"
+    first, second = "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Production Committee", "© Kenji Inoue / Kadokawa Shoten"
     put_line(page, first, 10, 11, WHITE, centre=240, room=464)
     put_line(page, second, 28, 11, WHITE, centre=240, room=464)
     text = np.asarray(page).reshape(36, SS, W, SS, 3).mean((1, 3)) / 255
-    logo = old[1420, 30:75].max(2) > 250   # white parts of the first logo: how far the fade is
+    core = still.max(2) > 200   # the old letters go from 233 down to the picture behind them (46): how far the fade is
     for t in range(*LINES):
-        y = 228 + max(0, round(SPEED * (1319.5 - t)))
+        y = 228 + max(0, round(SPEED * (1320 - t)))
         n = min(H - y, 36)
         if n <= 0:
             continue
-        fade = 1 if t < 1425 else np.clip((old[t, 30:75].max(2)[logo].mean() - 50) / 205, 0, 1)
+        fade = 1 if t < 1425 else np.clip((old[t, 228:264].max(2)[core].mean() - 46) / 187, 0, 1)
         area = np.zeros((H, W), np.uint8)
         area[y:y + n] = ink[:n]
         clean = cv2.inpaint(old[t][y - 8:].copy(), area[y - 8:], 3, cv2.INPAINT_TELEA)[8:8 + n]

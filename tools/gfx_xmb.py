@@ -15,7 +15,7 @@ import gfx
 
 OUT = gfx.ROOT / "gfx/xmb"
 FOLDERS = ("/PSP_GAME/", "/PSP_GAME/INSDIR/", "/PSP_GAME/USRDIR/DATA/")
-COPYRIGHT = "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Committee   © Kenji Inoue / Kadokawa Shoten"
+COPYRIGHT = "© 2011 Kenji Inoue / PUBLISHED BY ENTERBRAIN, INC. / Baka and Test 2 Production Committee  © Kenji Inoue / Kadokawa Shoten"
 
 
 def scaled(name, k):
