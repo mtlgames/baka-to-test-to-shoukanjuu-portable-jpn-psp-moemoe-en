@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done 2026-12-24. `release/BakaTest_Portable_EN_v1.0.zip` passed every gate of `tools/release.py`; not
-  published. Build SHA-1 92b17567a3e2104002f510f08aebfaae44082887; all 228 scenes and 98 text units were shot on that build.
+- **Phase:** 9. Release: 1.1 done 2026-12-24, not published. It replaces 1.0 (never published either) and differs in 13 dialogue
+  lines (D12). `release/BakaTest_Portable_EN_v1.1.zip` passed every gate of `tools/release.py`. Build SHA-1
+  57be3f76f1b3fa17102f631adb2dd0659b5e286e; all 228 scenes and 98 text units were shot on that build. The phase 9 check in
+  `docs/status.json` still says `--version 1.0` (a passed check is never edited): run it with a new version instead.
 - **Next:** the user's choice whether to publish (`gh release create`, repo visibility); agents never do either. After any change:
   build, re-tour what changed, `qa_gate.py`, then `python -X utf8 tools/release.py --version X.Y` with a new version.
 - **Done:**
@@ -54,7 +56,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).
 - **Emulator slots:** 8 machine-wide; runs queue when other projects hold them. The full scene run took 5 minutes
-  with 6 jobs on free slots, 13 when other projects held some: start it in the background, use `--only` for a part. Its log
+  with 6 jobs on free slots, 13 when other projects held some, over 30 when they held all (give it a 2-hour limit): start it in the background, use `--only` for a part. Its log
   prints one worker at a time, so a MISS list is not the whole picture until the run ends.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) press Space and Esc in `tools/ppsspp/PPSSPPWindows64.exe` with the game
