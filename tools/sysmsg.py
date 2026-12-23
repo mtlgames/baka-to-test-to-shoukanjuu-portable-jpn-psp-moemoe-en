@@ -48,7 +48,7 @@ PAUSE = ["Save", "Load", "Options", "Screenshot", "Back to Title", "Back to Extr
 # of text for the width ("000" = the digits), pixels the callee adds to x
 KEEP_IN = ("Do not remove the ", MEDIA, "or turn off the power.")
 SPACE = ("Saving needs at least", "000", " KB of free space.")
-INSTALL = ("Installing the game data needs", "at least ", "00", " MB of free space.")
+INSTALL = ("Installing the game data", "needs at least ", "00", " MB", "of free space.")   # three lines: the window is made for them
 EXTRA = [
     ([(0x83C24, 0x10, KEEP_IN[0]), (0x83C3C, 0x24, KEEP_IN[1]), (0x83C60, 0x25, KEEP_IN[2])],
      [(0x84010, 0x78), (0x842D8, 0x78)], [KEEP_IN[:2], KEEP_IN[2:]], 0),
@@ -56,8 +56,8 @@ EXTRA = [
       (0x83BD4, 0x27, None)],
      [(0x84064, 0x6E), (0x840A4, 0x6E), (0x840F4, 0x6E), (0x8415C, 0x6E)], [SPACE[:1], SPACE[1:]], 5),
     ([(0x83CAC, 0x3F, INSTALL[0]), (0x83CD4, 0x10, INSTALL[1]), (0x83CE8, 0x29, None), (0x83D10, 0x2C, INSTALL[3]), (0x83D24, 0x2D, None),
-      (0x83D48, 0x2E, None), (0x83D5C, 0x27, None)],
-     [(0x841F0, 0x7D), (0x84244, 0x7D)], [INSTALL[:1], INSTALL[1:]], 0),
+      (0x83D48, 0x2E, INSTALL[4]), (0x83D5C, 0x27, None)],
+     [(0x841F0, 0x7D), (0x84244, 0x7D)], [INSTALL[:1], INSTALL[1:4], INSTALL[4:]], 0),
     ([(0x83DAC, 0x42, DELETE), (0x83DC4, 0x3D, "game data"), (0x83DD8, 0x43, None),
       (0x83DFC, 0x44, "and install it again?"), (0x83E10, 0x3E, None), (0x83E24, 0x16, None)],
      [(0x84284, 0x89)], [(DELETE, "game data"), ("and install it again?",)], 0),

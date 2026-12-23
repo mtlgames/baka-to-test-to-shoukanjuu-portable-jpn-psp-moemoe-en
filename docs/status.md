@@ -2,12 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (not started).
-- **Next:** the visual QA tour of the English build. Set phase 8's check in `status.json` first: go through `tools/run_skill.py`,
-  `$SKILL` doesn't expand in the harness's shell. Look at small lettering zoomed (4x or more): the wrong colours of phase 7
-  could not be seen at normal size. Seen with the new pictures so far: boot, title, opening, ending roll, quick-save window,
-  skip prompt. Not seen: P3's prompts (Shoot, Window, On, Off, Exit, Skip, Next; their screens are still a guess, so find them
-  first), `MOV_PR.pmf` (prologue rules scroll), the console menu's icon and picture, the subject labels (1160 set 7).
+- **Phase:** 8. QA in the emulator (in progress: final tour and its review are running).
+- **Next:** `python -X utf8 tools/tour.py run`, then `sheets`; `qa_gate.py init work/qa/manifest.tsv work/qa/tour/sheets --glob "*.png"
+  --build build/bakatest_en.iso` (its default glob misses these sheets), `todo --out-dir`, and one `vqa.py` run per chunk side by side
+  (it prepares its images one by one: 335 sheets in one run take over 20 minutes before the first answer). Fix, rebuild, repeat until
+  phase 8's check in `status.json` passes.
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -40,6 +39,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     © line and in the P2 and P3 button prompts (`PAL_P2`-`PAL_P4` in `tools/sysmsg.py`). `english.wrap()` balances the lines
     (as few as fit, broken at the narrowest width that keeps that number; never inside Himeji-san or W-Wait), and the lint
     judges the wrapped lines. Changing the wrap makes every QA sheet out of date.
+  - Phase 8, QA: `tools/tour.py` shoots all 228 scenes and 98 text units and makes the sheets; `cover` shows every string was on
+    screen but the 50 in `docs/text_unshown.tsv` (words drawn as pictures, texts of the PSP's own dialogs, seen by nobody: they
+    need a failed save or load). Found and fixed: centring by whole cells (board windows, card, tile, stage and profile titles, name
+    plates), the j's gap, the options row, save date, exam score box, "Skip a Turn" and "CARD GET!" banners, status tags, book cover.
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
   again, else they see the original pictures (`docs/re/containers.md`).

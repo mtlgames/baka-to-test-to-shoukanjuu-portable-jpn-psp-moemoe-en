@@ -121,16 +121,16 @@ def cover():
     img = load(pic)
     rgb = img[..., :3].astype(np.uint8)
     lum = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    paper = cv2.morphologyEx(lum, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (19, 19)))
+    paper = cv2.morphologyEx(lum, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13)))
     zone = np.zeros(lum.shape, np.uint8)
-    quads = [[(465, 520), (890, 190), (1000, 260), (590, 610)],
-             [(630, 530), (990, 310), (1085, 395), (770, 660), (660, 640)],
-             [(925, 515), (1190, 430), (1235, 495), (955, 590)]]
+    quads = [[(465, 520), (890, 170), (1030, 230), (590, 610)],
+             [(630, 530), (970, 290), (1085, 395), (770, 660), (660, 640)],
+             [(925, 500), (1190, 405), (1235, 490), (955, 590)]]
     for q in quads:
         cv2.fillPoly(zone, [np.array([(x // 4 + 90, y // 4 + 60) for x, y in q])], 1)
     mask = zone & (paper.astype(int) - lum > 22).astype(np.uint8)
-    mask = cv2.dilate(mask, np.ones((3, 3), np.uint8), iterations=2) & cv2.dilate(zone, np.ones((5, 5), np.uint8))
-    img[..., :3] = cv2.inpaint(rgb, mask, 5, cv2.INPAINT_TELEA)
+    mask = cv2.dilate(mask, np.ones((3, 3), np.uint8))
+    img[..., :3] = cv2.inpaint(rgb, mask, 3, cv2.INPAINT_NS)
 
     page = Image.new("RGBA", (180, 60), (0, 0, 0, 0))
     ink, edge = (66, 45, 22, 255), [(1.3, (255, 244, 214, 255))]

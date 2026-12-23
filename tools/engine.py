@@ -34,7 +34,10 @@ STRINGS, LT_SIZE = 0x4E7B0, 0x57800   # (LT_SIZE: 0x50000 + at most 0x7800) lt.b
 VARS = {"pen_story": 2, "pen_chat": 2, "last": 2, "first": 2, "board": 1}   # bytes, at the start of the first free range
 WORDS = {   # vaddr: (original instruction, new one)
     0x15C7C: (0x2484E800, 0x24840000 | LT_SIZE & 0xFFFF), 0x153E98: (0x4E800, LT_SIZE), 0x153E9C: (157, LT_SIZE // 2048),   # lt.bin's buffer, load size
-    0x5847C: (0xA2040000, 0xA2030000),   # sb a0 -> sb v1: chat_name's cells, not the name's length
+    0x5847C: (0xA2040000, 0xA2030000),   # sb a0 -> sb v1: chat_name's pixels, not the name's length
+    # chatter name plates, right and left speaker: x + (81 - pixels) / 2 (was (6 - length) * 7), always 8 cells (the rest is empty)
+    **{at + i: w for at in (0x597E0, 0x59838) for i, w in ((0, (0x34040006, 0x34040051)), (8, (0x000428C0, 0x00042043)),
+                                                          (12, (0x00A42023, 0)), (32, (0x323100FF, 0x34110008)))},
     # copy(): most characters, + 0x100 for the 14 px font, + 0x200 for cells without overlap (sound list)
     **{v: (0x34070000 | old, 0x340700FF) for v, old in {0x6CB80: 15, 0x6CC10: 15, 0x6F5E8: 15, 0x6F688: 15, 0x771B0: 20,
                                                         0x7968C: 20, 0x79E38: 100}.items()},

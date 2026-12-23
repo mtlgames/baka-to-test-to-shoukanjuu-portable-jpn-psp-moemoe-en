@@ -48,7 +48,7 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `prompts*` and `cg_*`: the debug tool forces the prompt or picture; "Shoot / Exit" and the © line belong to the
   screenshot screen;
 - the names in option and character lists are given names on purpose (they don't fit in full); the © line at the bottom;
-- "Move 0 more", "x-Lap Clear!" whose letters drop in one by one, letters of a banner still fading in;
+- "Move 0 more", "1 Lap Clear!" whose letters drop in one by one, letters of a banner still fading in;
 - English that stays English in the original (PLAYER, VS, START, GAME OVER, STAGE RESULT, SAVE, LOAD, OPTION, min, max);
 - the opening film (`boot`): the title logo is Japanese only on spinning cards for a frame; pale names on the floor;
 - the publisher's logo 角川書店 at the start (`boot`);

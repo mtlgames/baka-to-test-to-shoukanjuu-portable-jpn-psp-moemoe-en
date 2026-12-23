@@ -101,8 +101,8 @@ def board():
     # 一回休み
     banner(idx, pal, (184, 116), (48, 48), 50, 50, [("Ski", "r"), ("p  a ", "l"), (" Tu", "r"), ("rn", "l")], "ui-black.ttf", 25, 5,
            fill=[(225, 232, 255, 255), (195, 208, 250, 255), (145, 162, 215, 255)], outline=EDGED)
-    # 周達成！ (follows the lap digits)
-    banner(idx, pal, (54, 166), (54, 54), 56, 54, ["-La", "p C", "lea", ("r!", "l")], "ui-black.ttf", 36, 4,
+    # 周達成！ (follows the lap digits; the gap after a narrow 1 is wide, so no hyphen)
+    banner(idx, pal, (54, 166), (54, 54), 56, 54, [("La", "r"), "p C", "lea", ("r!", "l")], "ui-black.ttf", 36, 4,
            fill=[W, W, (255, 225, 240, 255), (255, 160, 212, 255)], outline=[(2.5, (208, 48, 110, 255)), (4, W)])
     # チェックポイント通過！ / エリアを独占しました / エリア独占が崩れました
     whole((208, 254), (204, 24), "Checkpoint Passed!", 17, "ui-bold.ttf", 3, **small)

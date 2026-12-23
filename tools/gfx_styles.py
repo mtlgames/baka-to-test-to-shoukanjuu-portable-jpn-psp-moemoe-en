@@ -10,7 +10,7 @@ STYLES = {
     "hud-equip": dict(font="ui-bold.ttf", size=11.5, fill=W, outline=[(1.2, (40, 40, 40, 255))]),
     "hud-score": dict(font="ui-bold.ttf", size=10, fill=(74, 74, 74, 255)),
     "hud-points": dict(font="ui-bold.ttf", size=12, fill=(74, 74, 74, 255)),
-    "hud-tag": dict(font="ui-bold.ttf", size=7.5, fill=(175, 12, 12, 255), squeeze=0.68),
+    "hud-tag": dict(font="ui-bold.ttf", size=7.5, fill=(175, 12, 12, 255), squeeze=0.6),
     "hud-stamp-red": dict(font="hand.ttf", size=13, fill=(170, 20, 20, 255), outline=[(0.3, (170, 20, 20, 255))]),
     "hud-stamp-gold": dict(font="hand.ttf", size=15, fill=(170, 115, 0, 255), outline=[(0.3, (170, 115, 0, 255))]),
     "hud-stamp-blue": dict(font="hand.ttf", size=12, fill=(0, 90, 170, 255), outline=[(0.3, (0, 90, 170, 255))]),

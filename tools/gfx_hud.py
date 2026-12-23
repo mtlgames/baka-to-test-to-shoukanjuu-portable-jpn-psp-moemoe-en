@@ -73,7 +73,7 @@ def hud():
         if text:
             x = 320 + 24 * i
             idx[309:319, x + 2:x + 23] = src[309:319, x + 2:x + 3]
-            put(idx, pal, (x + 2, 308, 21, 12), text, "hud-tag")
+            put(idx, pal, (x + 2, 308, 20, 12), text, "hud-tag")   # one pixel of margin on the right
     rgba = pal[src].astype(int)
     white = int(gfx.to_index(np.ones((1, 1, 4)), pal)[0, 0])
     for (x, y, w, h), text, style in STAMPS:

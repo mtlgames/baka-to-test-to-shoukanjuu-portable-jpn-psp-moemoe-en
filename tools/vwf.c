@@ -145,7 +145,7 @@ void chat_glyph(u32 g, const u8 *font) {
     chat[0xD] = cells(pen_chat, 12) - 1;   /* the caller adds 1 */
 }
 
-/* called for 0x82344 by 0x583D8: copy the speaker name of board chatter. v0 = its length, v1 = its cells */
+/* called for 0x82344 by 0x583D8: copy the speaker name of board chatter. v0 = its length, v1 = its pixels */
 unsigned long long chat_name(const u16 *s, u16 *dst) {
     const u8 *font = section(9);
     u32 n = 0, pen = 0, open = 1;
@@ -158,7 +158,7 @@ unsigned long long chat_name(const u16 *s, u16 *dst) {
         }
     }
     *dst = END;
-    return n | (unsigned long long)cells(pen, 12) << 32;
+    return n | (unsigned long long)pen << 32;
 }
 
 /* 0x8212C: a whole string; contiguous (0 in the original): cells are shown SIZE px apart */
