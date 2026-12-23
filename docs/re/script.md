@@ -1,8 +1,23 @@
+# Where the text is
+
+| Text | Count | On the disc | In `script/` |
+|---|---|---|---|
+| story and board chatter | 2,755 messages | `sc.cpk` entries 0-83 | `sc/scNN.json`, speaker names in `names.json` |
+| menus, board, cards, profiles | 274 strings | EBOOT, glyph numbers | `eboot.json` |
+| save, load and install dialogs | 21 strings | EBOOT, UTF-8 | `system.json` |
+| game title in the PSP menu | 1 | `PARAM.SFO` | `system.json` |
+
+`tools/gametext.py` extracts them and turns them back into bytes; `tests/test_text.py` holds the roundtrip and the coverage:
+every pointer in the EBOOT's relocation table that leads to Japanese leads to an extracted string, and the string ranges
+have no gaps. **Verified**: a scan of every other file of the disc for glyph-number, Shift-JIS and UTF-8 runs, all
+`union.cpk` entries included, found only picture and font data (streams, `UPDATE/` and the encrypted `0000.DNS`, a copy of
+`union.cpk`, were not scanned). Text drawn as pictures: `graphics.md`.
+
 # Scenario files (`sc.cpk` entries 0-83)
 
-Lister: `python -X utf8 tools/scdump.py N` (needs `tools/cpkx.py recon`). 2,755 messages, about 73,000 characters of
-text. All text the font draws is here: a scan of the EBOOT, `pr.bin` and the odd `union.cpk` entries for glyph-number
-runs, Shift-JIS and UTF-8 found only the system-dialog strings below. **Verified** by decoding every file.
+Lister with all opcodes: `python -X utf8 tools/scdump.py N` (needs `tools/cpkx.py recon`). `gametext.rebuild()` writes a file
+with other messages and moves both offset tables. Every message has the same shape: name, `FFFF`, 1-3 lines each ended by
+`FFFE`, then `FFFB` or `FFFD`; no codes inside the text. So one message is one page.
 
 ## Entry layout
 
@@ -58,12 +73,24 @@ handlers' program-counter steps). Meanings:
 `FFF0` ids are local to the file. Some speaker names carry a cast note, e.g. みんな（吉井明久＆坂本雄二＆...）: check in the
 marker build whether the game draws the part in parentheses.
 
+Not text: the lone `：` (6) or `；` (7) that follows 96 of the 175 `FF6A` in the listing. It is outside any message, so by its
+place an argument; guess.
+
+## EBOOT strings (glyph numbers, `FFFF`-terminated)
+
+274 strings, 4-aligned, end to end in four ranges at vaddr 0x139870-0x13C7B0. Each has exactly one pointer, a relocated
+word in a table at vaddr 0x157108-0x15744C or 0x157650-0x15775C (`TABLES` in `gametext.py`), so a longer string can move
+anywhere in the ELF by changing that word. `FFFE` breaks lines; effects, stages and profiles also use it for blank lines.
+The strings `０`-`９` are in table `board`.
+
+The relocation table (program header 0x700000A0 of the decrypted ELF) lists every pointer: words (type 2) and lui/addiu
+pairs (types 5 and 6).
+
 ## EBOOT strings (UTF-8, NUL-terminated)
 
-About 20 strings at file offsets 0x137F68 and 0x13AF50-0x13B7E0 of the decrypted ELF: save-data and install-data titles
-and details, and system-dialog messages (no free space, load/save/install failures). ` \n` breaks lines, `%d` stays,
-three contain `UMD®` (`C2 AE`: a scanner that stops there cuts the string in half, e.g. 0x13AFE0, 0x13B0B0, 0x13B118).
-The rest of the Japanese UI is pictures (`graphics.md`). Speaker names in story boxes come from the script, not from
-the EBOOT.
+21 strings at vaddr 0x137EA8 and 0x13AE90-0x13B6F0 of the decrypted ELF: save-data and install-data titles and details, and
+system-dialog messages (no free space, load/save/install failures). ` \n` breaks lines, `%d` stays, three contain `UMD®`.
+Code loads their addresses with lui/addiu, so English stays in the slot (`max` bytes in `system.json`: about three ASCII
+letters per Japanese character). Speaker names in story boxes come from the script, not from the EBOOT.
 
 `PARAM.SFO` TITLE is バカとテストと召喚獣 ポータブル (128-byte slot).

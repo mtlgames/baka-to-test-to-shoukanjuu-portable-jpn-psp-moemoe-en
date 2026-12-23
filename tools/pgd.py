@@ -44,6 +44,22 @@ def mac_with(data, vkey):
     return e(KEY38, xor(bbmac(data), vkey))
 
 
+def block_macs(data, size, vkey):
+    """mac_with() of every `size` bytes of data, joined: the CMACs of all whole blocks advance together, 16 bytes a step."""
+    ecb = AES.new(KEY38, AES.MODE_ECB)
+    k = int.from_bytes(ecb.encrypt(bytes(16)), "big")
+    k1 = (k << 1 & (1 << 128) - 1 ^ (0x87 if k >> 127 else 0)).to_bytes(16, "big")   # CMAC subkey of a full last block
+    n, rest = divmod(len(data), size)
+    lanes = np.frombuffer(data, np.uint8, n * size).reshape(n, size // 16, 16)
+    state = np.zeros((n, 16), np.uint8)
+    for j in range(size // 16):
+        if j == size // 16 - 1:
+            state = state ^ np.frombuffer(k1, np.uint8)
+        state = np.frombuffer(ecb.encrypt((state ^ lanes[:, j]).tobytes()), np.uint8).reshape(n, 16)
+    macs = ecb.encrypt((state ^ np.frombuffer(xor(LOC_CD4, vkey), np.uint8)).tobytes())
+    return macs + (mac_with(data[n * size:], vkey) if rest else b"")
+
+
 def vkey_from(data, mac):
     return xor(bbmac(data), d(KEY38, mac))
 
@@ -110,7 +126,7 @@ def build(head, plain):
     step = 1 << 24
     for off in range(0, len(data), step):
         data[off:off + step] = cipher(bytes(data[off:off + step]), p.key, (off >> 4) + 1)
-    table = b"".join(mac_with(bytes(data[i:i + p.block_size]), p.vkey) for i in range(0, len(data), p.block_size))
+    table = block_macs(bytes(data), p.block_size, p.vkey)
     desc = bytearray(p.desc)
     struct.pack_into("<I", desc, 0x14, len(plain))
     h = bytearray(head[:0x90])

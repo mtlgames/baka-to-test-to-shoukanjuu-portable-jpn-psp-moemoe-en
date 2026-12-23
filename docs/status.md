@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (not started). Last build: no edits yet, so byte-identical to the dump (2026-12-23).
+- **Phase:** 5. Engine spike and marker build (not started). Last build: no edits yet, so byte-identical to the dump (2026-12-23).
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -14,11 +14,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build: `tools/build.py` unpacks and repacks `sc.cpk`, `union.cpk`, `lt.bin`, `pr.bin` and `0000.DNS`;
     with no edits the ISO is the dump (`tests/test_identity.py`). `build.pack(edits)` takes `{(file, id): bytes}`, redoes
     checksums, CPK index and `0000.DNS`, and when a scenario file changes size the EBOOT's position table, then signs the EBOOT.
+  - Phase 4, extract: `script/` holds all 3,071 texts (2,755 messages, 20 speaker names, 274 EBOOT strings, 22 system
+    texts; 73,000 characters), English empty. `tools/gametext.py` made it; `dump` never overwrites a file. Roundtrip and
+    coverage: `tests/test_text.py`. Where each text lives and its pointers: top of `docs/re/script.md`.
 - **Know before building:** scenario files, picture entries, `lt.bin` and `pr.bin` carry a checksum the game checks, and so
   does each picture set inside an entry: `cpkx.seal()` (`docs/re/containers.md`, `docs/re/graphics.md`). `build.pack()` seals
   whole entries; whoever edits a set inside one seals that set. A stale one is a black screen. Scenario files may grow by
   whole sectors; pictures must keep their sector count (`build.py` asserts both).
-- **Next:** phase 4, extract the scenario text and the EBOOT strings to `script/`, with a roundtrip test.
+- **Next:** phase 5. (1) Font: narrow glyphs or VWF; start at the callers of vaddr 0x29D98 (`docs/re/font.md`).
+  (2) Teach `gametext.encode()` ASCII and make `build.py` read `script/` (today it doesn't): scenario files through
+  `gametext.rebuild()` (tested on bytes, not yet run in the game), EBOOT strings moved to free space with their one pointer
+  changed, system texts and the `PARAM.SFO` title in their slots. (3) Marker build, then measure every `box` for `boxes.py`.
+- **`tools/batches.py`:** adapter fitted for the text format only. Still to set: pixel widths (phase 5), `HONORIFICS`, `story()` for
+  the story pass and glyphs beyond ASCII (phase 6).
 - **Not settled** (each marked in `docs/re/`): most opcode meanings; the load buffer size for longer scenario files (4 KB
   more per file works); the per-glyph advance code; menu chibis 1179-1187 undecoded.
 - **For the release README:** players who installed the Japanese data and set Options > インストールデータ to オン must install
