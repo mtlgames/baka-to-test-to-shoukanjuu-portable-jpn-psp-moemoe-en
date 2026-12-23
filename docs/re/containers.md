@@ -15,18 +15,30 @@ Tools: `tools/cpkx.py recon` rebuilds everything below under `work/` (disc files
 | `USRDIR/DATA/pr.bin` | resident data: system-message atlas, quick-save UI, 14-row font, tables: below | verified |
 | `USRDIR/DATA/se.acx` | sound effects (ACX) | guess (name, big-endian offset table) |
 | `USRDIR/DATA/{op,ed,MOV_PR}.pmf` | movies: `graphics.md` | verified |
-| `INSDIR/0000.DNS` | PGD (drm_type 1, block 0x400, data_off 0x90) holding a byte-identical `union.cpk`: the data-install copy | verified (decrypted with gloria-union-en `tools/pgd.py`, `cmp` equal) |
+| `INSDIR/0000.DNS` | PGD (drm_type 1, block 0x400, data_off 0x90) holding a byte-identical `union.cpk`: the data-install copy | verified (decrypted with `tools/pgd.py`, `cmp` equal; `pgd.build()` gives the disc's file back) |
 
-An installed copy would show the original pictures, so the build must also re-encrypt the new `union.cpk` into
-`0000.DNS`, and the README must tell players who installed the Japanese data to delete it (guess: the game prefers the
-installed copy, as other games do).
+**Installed copy:** the game reads it only while Options > インストールデータ is オン (default オフ); until then it opens the
+disc's `union.cpk`, even with a complete install. **Verified** by the emulator's file log and by breaking the installed
+file: option off, no difference; option on, black screen instead of the first scene, and fine again with a good copy. So
+the build re-encrypts the new `union.cpk` into `0000.DNS`, and the README must tell players who installed the Japanese
+data to install again (or leave the option off), else they see the original pictures.
 
 ## CPK
 
 ITOC-only (no names, files are read by ID), Align 2048, nothing compressed (size = csize for every entry). The `@UTF`
 tables of the header and the ITOC are XORed with CRI's keystream (`m = 0x655F; b ^= m; m *= 0x4115`), so stock tools
-fail on `1F 9E F3 F5`; `cpkx.plain()` clears them and the skill's `cpk.py` then lists and rebuilds. **Verified** by the
-listing and by decoding the entries.
+fail on `1F 9E F3 F5`; `cpkx.plain()` clears them, `tools/cpk.py` lists them, `cpkx.rebuild()` packs new entries and encrypts
+again. **Verified:** a rebuild with no edits is the original (`tests/test_identity.py`).
+
+**The game ignores the CPK index.** It finds entries by tables in the EBOOT, one per archive: per entry u16 first sector
+(from the CPK's ContentOffset) and u16 sector count. The archive list is at file offset 0x154A70: name[16], u32 entry
+count, u32 first id (`vo.cpk` 2,755; `sc.cpk` 85; `union.cpk` 1,190, then again in parts: 1,000 from id 0, 105 from 1000,
+42 from 1105, 26 from 1147, 6 from 1173, ...).
+
+- `sc.cpk`: table at file offset 0x145000. `eboot.scenarios()` rewrites it, `eboot.sign()` signs the EBOOT again.
+  **Verified:** with every scenario file 4 KB longer, each scenario load hung until this table was rewritten.
+- `union.cpk`, `vo.cpk`: tables not mapped (a part of the `union.cpk` one is at 0x12D798). `build.py` refuses a picture that changes its
+  sector count, so they stay right. To lift that, map them first, and mind `0000.DNS`: moved entries re-encrypt.
 
 ## 16-byte trailer
 
@@ -37,7 +49,8 @@ two u64, the wrapping sums of the even and the odd u64 words before the trailer,
 **The game checks it. Reseal every edited file.** Verified: `seal()` reproduces all 277 trailers of the dump
 (`tests/test_script_format.py` covers `sc.cpk`), and flipping one trailer byte of entry 1103 leaves a black screen where
 that picture should come up, for good. The sets inside a multi-set picture entry have trailers of their own too
-(`graphics.md`). Edited `sc.cpk` and `lt.bin` files with new trailers haven't been seen on screen yet: phase 3 or 5.
+(`graphics.md`). Edited `lt.bin`, `pr.bin` (a bar under every glyph) and longer scenario files with new trailers load and
+show on screen.
 
 ## In memory
 
@@ -46,8 +59,8 @@ prologue (verified: RAM dump against the files, savestate `work/states/prologue.
 
 ## Free space
 
-- **Files:** no limit from the containers. CPK entries can grow through the ITOC and the ISO is rebuilt anyway. The limit
-  is the game's load buffers, not measured yet: check in phase 5 with an enlarged scenario entry.
+- **Files:** scenario files can grow by whole sectors (table above). 4 KB more in each one works; the load buffer's end is
+  not measured yet (phase 5). Pictures must keep their sector count.
 - **EBOOT:** no real free block. Zero runs of 512+ bytes are candidates only, to be trap-tested before use: vaddr
   0x157A18 (2,077 bytes), 0x159B45 (2,075), 0x1339FF (1,977), 0x15392E (1,110), 0x15D2B4 (1,058). All are in data.
 - Segment 1 (code + read-only data) is vaddr 0-0x15F2C4 with file size = memory size; segment 2 (data + bss) is

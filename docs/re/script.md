@@ -18,7 +18,8 @@ The first words at 0x2000 are the entry-point table: u32 byte offsets from 0x200
 Files 0-73 have one entry; 74-83 have 85, one per conversation slot, each pointing at an `FFFC` (unused slots point at an
 empty conversation `FFFC FFF7 8 FFFC FFFF`). A build that changes text length must rewrite the
 message table **and** this table. Free space inside an entry after the bytecode: 12-4,080 bytes, so longer English
-needs bigger entries (the ITOC allows it; the game's load buffer size is still to be checked in phase 5).
+needs bigger entries: `build.py` takes them, whole sectors with the trailer last. 4 KB more per file works; the game's
+load buffer size is still to be measured in phase 5.
 
 ## Files
 

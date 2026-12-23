@@ -78,7 +78,7 @@ offset in the decrypted ELF: 1147 0x14466C, 1149 0x1446A0, 1150 and 1151 0x1446B
 1166 0x144CE0, 1167 0x144D80, 1168 0x144E10, 1169 0x144EA0, 1170 0x144F30, 1171 0x144FB0, 1172 0x144FF8. In the files,
 sets start on 2,048-byte steps, with 192-1,984 zero bytes free after each. So a redrawn set must fit its old slot (strip
 sizes may change inside it), or its table must be patched and the entry rebuilt larger. An entry
-with one set (CGs 1000-1104) has no table and can grow through the ITOC.
+with one set (CGs 1000-1104) has no such table, but must keep its sector count too (`containers.md` §CPK).
 
 **Checksums at two levels** (`cpkx.seal`, `containers.md`): in the 21 entries with several sets, each set is a sealed
 file of its own, from its header to the last 16 bytes before the next set (verified: all 308 sets reseal to the same

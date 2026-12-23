@@ -5,14 +5,13 @@
 
 recon writes work/disc/ (every disc file), work/sc/NNN.bin, work/un/NNNN.bin (entries by ID) and work/eboot.elf.
 crypt() is its own inverse. File data is never touched."""
+import io
 import struct
 import sys
-import tempfile
 from pathlib import Path
 
-from skill import SCRIPTS
+import cpk
 
-sys.path.append(SCRIPTS)
 ROOT = Path(__file__).resolve().parents[1]
 TAGS = (b"CPK ", b"TOC ", b"ITOC", b"ETOC", b"GTOC")
 
@@ -46,13 +45,23 @@ def plain(data):
 
 def entries(data):
     """{id: bytes} of a CPK as it is on the disc."""
-    import cpk
     clear, _ = plain(data)
-    with tempfile.TemporaryDirectory() as d:
-        p = Path(d) / "a.cpk"
-        p.write_bytes(clear)
-        _, ents = cpk.open_cpk(str(p))
-        return {e.id: clear[e.off:e.off + e.csize] for e in ents}
+    _, _, ents = cpk.parse(clear[:0x800], io.BytesIO(clear))
+    return {e.id: clear[e.off:e.off + e.csize] for e in ents}
+
+
+def rebuild(data, new):
+    """The CPK `data` (as on the disc) with the entries of `new` ({id: bytes}) in it, tables encrypted again."""
+    clear, found = plain(data)
+    assert [t for t, _, _ in found] == ["CPK ", "ITOC"], found
+    f = io.BytesIO(clear)
+    info, _, ents = cpk.parse(clear[:0x800], f)
+    assert not set(new) - {e.id for e in ents}, "id not in the CPK"
+    out = bytearray(cpk.rebuild_itoc(f, info, ents, {str(i): b for i, b in new.items()}))
+    for _, off, _ in found:
+        end = off + 16 + struct.unpack_from("<Q", out, off + 8)[0]
+        out[off + 16:end] = crypt(out[off + 16:end])
+    return bytes(out)
 
 
 def recon():

@@ -6,4 +6,7 @@ One line each: reference file it belongs in, then the fact.
 - `emulator-qa.md` (`--selfcheck`): the default press at frame 900 lands on boot logos that ignore input and reads as a failure; `--frames 1500 --mash-key start` passed.
 - `setup.md`: PPSSPP v2.0.2's window ignored keys sent with `keybd_event`, even Esc for its own menu, so the GUI keyboard check needs a person.
 - `emulator-qa.md` (PPSSPP warps): the memory stick outlives a state load, so a save or data install written by one scene changes the next ones (an installed copy may replace the build's files); empty `<out>/memstick/PSP/SAVEDATA` before each scene.
+- `platform-psp.md` (CPK): a second game keeps (first sector, sector count) tables per CPK in the EBOOT and ignores the ITOC: longer entries hung on load. Search the ELF for the entries' sector counts before the first resize.
+- `platform-psp.md` (`cpk.py`): `rebuild_itoc` divides by zero when the ITOC's DataL or DataH table is empty (no-value columns, row length 0). Fixed in this repo's `tools/cpk.py` `_subtable`; the skill's copy still has it.
+- `platform-psp.md` (PGD install): some games read the installed copy only while an option is on (off by default here), so check with a broken installed file, not by assumption.
 - `SKILL.md` Step 0: harnesses run `status.json` checks through the system shell, where `$SKILL` and `$(...)` don't expand on Windows; `tools/run_skill.py SCRIPT ARGS` works from any shell.
