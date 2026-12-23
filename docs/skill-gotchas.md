@@ -21,3 +21,7 @@ One line each: reference file it belongs in, then the fact.
 - `emulator-qa.md` (`vqa.py`): it zooms and pairs every image, one by one, before the first reviewer call: over 10 minutes for 335 sheets. Run one process per chunk.
 - `emulator-qa.md` (string viewers): a viewer that reads a fixed number of words per message takes the longer English for an empty slot and skips it; only `textcover.py` showed it.
 - `fonts.md` (VWF): whatever the game centres by cells leaves English up to half a cell off, and visual reviewers flag every one. Patch windows, titles and name plates to pixel widths in phase 5.
+- `platform-psp.md` / `patchaudit.py` (PMF): filler NALs that pad re-encoded frames are FF bytes, so the audit counts them as carried data (13.6 of 28.3 MB here); pad with zero bytes (Annex B trailing_zero_8bits), and don't let the quantizer search go finer than about 24 to fill the room.
+- `assets/release.py`: xdelta3 `-C 8,1,4,65536,8192,1024,1024` had written 1.8 MB of this 400 MB PSP disc after 15 minutes of CPU; plain `-9` takes one minute and passes `patchaudit.py`.
+- `assets/release.py`: a zip README under `docs/release/` is caught by the template's `release/` ignore rule and never committed; this repo uses `docs/zip/`.
+- `emulator-qa.md` §Agent playtest (PSP, no cheat hook): poke the near-win into RAM once with the warp tool, save a state per match, and start one `play.py` session from each: the route from every match's end to the next board plays without pokes.

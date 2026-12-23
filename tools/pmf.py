@@ -7,7 +7,7 @@ A PMF is a 0x800-byte PSMF header (stream info, EP map) + 2048-byte MPEG-PS pack
 PSP's own per-pack tables are private stream 2 (0xBF). Re-muxing from scratch would have to rebuild all of that, so
 `swap` keeps every pack, PES header, timestamp and table byte for byte and only overwrites the 0xE0 payload bytes:
 the new stream must have the same access units (frames) with each one no bigger than the original's, padded to the
-same size with a filler NAL (type 12) and trailing zeros. Same frame count, same keyframes (EP map), same sizes ->
+same size with trailing zeros. Same frame count, same keyframes (EP map), same sizes ->
 the container stays valid on hardware as well as in PPSSPP.
 """
 import argparse
@@ -87,13 +87,11 @@ def is_key(au):
 
 
 def pad(au, size):
-    """au padded to exactly size bytes: filler NAL (00 00 01 0C FF.. 80) then zero bytes."""
-    room = size - len(au)
-    if room < 0:
+    """au padded to exactly size bytes with zeros (H.264 Annex B trailing_zero_8bits). A filler NAL's FF bytes would count as
+    data the patch carries (patchaudit.py)."""
+    if len(au) > size:
         raise ValueError(f"frame {len(au)} > {size}")
-    if room >= 6:
-        return au + b"\x00\x00\x01\x0c" + b"\xff" * (room - 5) + b"\x80"
-    return au + b"\x00" * room
+    return au.ljust(size, b"\x00")
 
 
 def swap(data, new_aus):
@@ -134,30 +132,23 @@ def _x264(frames, qps):
     return aus
 
 
+FINEST = 24   # quantizer; a finer one only makes the release patch bigger (docs/decisions.md D11)
+
+
 def encode(frames, room, tries=30):
-    """Access units of one keyframe group, each at most room[i] bytes: every frame's quantizer is searched on its own. A frame
+    """Access units of one keyframe group, each at most room[i] bytes: a frame that is too big gets a coarser quantizer. A frame
     whose room is too small even for the coarsest one shows the picture before it."""
-    frames, qps, best = frames.copy(), [22] * len(room), None
-    for k in range(tries):
+    frames, qps = frames.copy(), [FINEST] * len(room)
+    for _ in range(tries):
         aus = _x264(frames, qps)
         ratio = [len(a) / r for a, r in zip(aus, room)]
         if max(ratio) <= 1:
-            if best is None or sum(map(len, aus)) > sum(map(len, best)):
-                best = aus
-            if k > 7:
-                break
-            new = [max(12, q - 1) if r < 0.8 else q for q, r in zip(qps, ratio)]
-        elif best and k > 7:
-            break
-        else:
-            for i, r in enumerate(ratio):
-                if r > 1 and qps[i] >= 48 and i:
-                    frames[i] = frames[i - 1]
-            new = [min(51, q + max(1, math.ceil(6 * math.log2(r)))) if r > 1 else q for q, r in zip(qps, ratio)]
-        qps = new
-    if best is None:
-        raise ValueError(f"no fit: frame, bytes, room {[(i, len(a), r) for i, (a, r) in enumerate(zip(aus, room)) if len(a) > r]}")
-    return best
+            return aus
+        for i, r in enumerate(ratio):
+            if r > 1 and qps[i] >= 48 and i:
+                frames[i] = frames[i - 1]
+        qps = [min(51, q + max(1, math.ceil(6 * math.log2(r)))) if r > 1 else q for q, r in zip(qps, ratio)]
+    raise ValueError(f"no fit: frame, bytes, room {[(i, len(a), r) for i, (a, r) in enumerate(zip(aus, room)) if len(a) > r]}")
 
 
 def replace(data, frames, changed):
