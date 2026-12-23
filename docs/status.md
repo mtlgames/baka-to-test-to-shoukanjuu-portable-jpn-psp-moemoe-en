@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress: no zip yet. Playtest fixes are in; the re-tour of the fixed build is running.
-- **Next:** `tour.py sheets`, `qa_gate.py init`/`todo`, `vqa.py` on what changed, then `python -X utf8 tools/release.py --version 1.0`.
+- **Phase:** 9. Release: done 2026-12-24. `release/BakaTest_Portable_EN_v1.0.zip` passed every gate of `tools/release.py`; not
+  published. Build SHA-1 92b17567a3e2104002f510f08aebfaae44082887; all 228 scenes and 98 text units were shot on that build.
+- **Next:** the user's choice whether to publish (`gh release create`, repo visibility); agents never do either. After any change:
+  build, re-tour what changed, `qa_gate.py`, then `python -X utf8 tools/release.py --version X.Y` with a new version.
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with
@@ -37,7 +39,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (as few as fit, broken at the narrowest width that keeps that number; never inside Himeji-san or W-Wait), and the lint
     judges the wrapped lines. Changing the wrap makes every QA sheet out of date.
   - Phase 8, QA: `tools/tour.py` shoots all 228 scenes and 98 text units and makes the sheets; `cover` shows every string was on
-    screen but the 50 in `docs/text_unshown.tsv` (words drawn as pictures, texts of the PSP's own dialogs, seen by nobody: they
+    screen but 22, waived in `docs/text_unshown.tsv` (words drawn as pictures, texts of the PSP's own dialogs, seen by nobody: they
     need a failed save or load). Found and fixed: centring by whole cells (board windows, card, tile, stage and profile titles, name
     plates), the j's gap, the options row, save date, exam score box, "Skip a Turn", "CARD GET!" and "Lap Clear!" banners, status
     tags, book cover, install window. Prompt boxes measured with `inkbox.py`; maxed values are scenes `stress_board`, `stress_result`.
