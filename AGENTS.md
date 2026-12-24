@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_skill.py emu.py build/bakatest_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (`run_skill.py` runs any skill script from any shell)
 - Scenes:   `python -X utf8 tools/debug/warp.py regen --jobs 6 --states work/states/scenes [--iso ISO] [--only "board_*"]` (debug tool: any scene, menu, message or chatter line from a cold boot; `docs/re/debug.md`). Never ask the user for a save.
+- Human QA: `python -X utf8 tools/pspqa.py play`, then `watch` in the background (the user plays; F2 files a report in `work/qa/human/`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

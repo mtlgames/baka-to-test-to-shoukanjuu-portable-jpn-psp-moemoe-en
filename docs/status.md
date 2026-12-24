@@ -2,12 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: 1.1 done 2026-12-24, not published. It replaces 1.0 (never published either) and differs in 13 dialogue
+- **Phase:** 9. Release: 1.1 published 2026-12-24 (D13). It replaces 1.0 (never published) and differs in 13 dialogue
   lines (D12). `release/BakaTest_Portable_EN_v1.1.zip` passed every gate of `tools/release.py`. Build SHA-1
   57be3f76f1b3fa17102f631adb2dd0659b5e286e; all 228 scenes and 98 text units were shot on that build. The phase 9 check in
   `docs/status.json` still says `--version 1.0` (a passed check is never edited): run it with a new version instead.
-- **Next:** the user's choice whether to publish (`gh release create`, repo visibility); agents never do either. After any change:
+- **Next:** bug reports (GitHub issues). Publishing another version needs the user's word again. After any change:
   build, re-tour what changed, `qa_gate.py`, then `python -X utf8 tools/release.py --version X.Y` with a new version.
+- **After `clean.py`:** `build/`, savestates and QA shots may be gone; it says how to get each back. The user plays with
+  `tools/pspqa.py` (F2 files a report).
 - **Done:**
   - Phase 0, setup. Cold boot -> title is `tools/routes/boot.txt`.
   - Phase 1, recon: `docs/re/` covers containers, script, font, graphics survey and free space. Start with

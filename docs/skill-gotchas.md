@@ -27,3 +27,4 @@ One line each: reference file it belongs in, then the fact.
 - `emulator-qa.md` §Agent playtest (PSP, no cheat hook): poke the near-win into RAM once with the warp tool, save a state per match, and start one `play.py` session from each: the route from every match's end to the next board plays without pokes.
 - `emulator-qa.md` §Agent playtest: playtesters running side by side share one scratchpad and overwrote each other's helper script four times; tell each to keep helpers in its own session folder.
 - `pipeline.md` §Release: write "release done" in `docs/status.md` only after `release.py` exits 0; a session that wrote it beforehand died mid-tour and left a status naming a zip that did not exist.
+- `human-qa.md` "PSP is out": it needs no Lua. PPSSPP's F2 quick save writes a state and a screenshot; a file watcher (`tools/pspqa.py`) files each press, and PPSSPPHeadless loads the state of the GUI v2.0.2.
