@@ -1,7 +1,8 @@
 # Bugs
 
-Reports of the agent playtest on the release candidate (2026-12-23/24, image SHA-1 e1a72661). Sessions and shots:
-`work/playtest/` (`rN_*` = route of character N, `n_*` = a new player's start, `e_*` = finale and extras).
+Reports of the agent playtest on the release candidate (2026-12-23/24, image SHA-1 e1a72661). Names below are
+sessions and steps (`rN_*` = route of character N, `n_*` = a new player's start, `e_*` = finale and extras); their shots,
+saves and reports were deleted after the 1.1 release.
 
 ## Fixed
 
